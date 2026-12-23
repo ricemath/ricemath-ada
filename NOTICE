@@ -1,0 +1,1850 @@
+ricemath for Ada: notices of the libraries in this crate.
+
+==== acoustics ====
+
+ricemath-acoustics
+Copyright (c) 2026 Kevin J. Rice
+Licensed under MIT OR Apache-2.0 (see LICENSE-MIT and LICENSE-APACHE).
+
+Third-party material used to design and check this crate. No third-party code is in this
+repository: the Rust code is written new from the mathematical relations.
+
+1. The formulas are the relations of acoustics as the standards and the textbooks give them
+   (the decibel, the base-10 fractional-octave bands, the A and C weighting equations, the
+   equivalent and exposure levels, the Sabine, Eyring and Millington formulas, the Schroeder
+   backward integration and the ISO 3382 energy ratios, the ideal gas, the mass law). No
+   text source was read for the seed: IEC 61260-1, IEC 61672-1 and ISO 3382-1 are cited in
+   spec/*.yaml as not read.
+
+2. acoustics (Python package, python-acoustics), version 0.2.6, BSD-3-Clause, archived
+   Called only for route X values of the fixtures. Its source was not read and no code of it
+   is in this repository.
+
+3. mpmath (Python package), version 1.4.1, BSD-3-Clause
+   Used only to compute the oracle values of the fixtures (routes O and S). No code of it is
+   in this repository; the generator imports it.
+
+4. numpy (Python package), version 2.5.5, BSD-3-Clause
+   Used only by the generator, for route X values and for the float64 and float32 mirror of
+   the methods that sets the tolerance factors of the fixtures. No code of it is in this
+   repository.
+
+5. scipy (Python package), version 1.18.1, BSD-3-Clause
+   Imported by the package acoustics; the generator calls no scipy function itself.
+
+6. libm (Rust crate), the only dependency, MIT OR Apache-2.0 (its own licence files ship with
+   the crate).
+
+==== activity ====
+
+ricemath-activity
+Copyright (c) 2026 Kevin J. Rice
+Licensed under MIT OR Apache-2.0 (see LICENSE-MIT and LICENSE-APACHE).
+
+Third-party material used to design and check this crate. No third-party code is in this
+repository: the Rust code is written new from the model equations.
+
+1. The equations of the Wilson, NRTL, UNIQUAC, UNIFAC (original and Dortmund), regular
+   solution (Scatchard-Hildebrand, Flory-Huggins), Margules and van Laar models and of the
+   modified Raoult law, as the seed author recalls them from the published literature. No
+   paper or book was read for the seed (every citation is read: none). No table of published
+   model or group parameters is in this repository.
+
+2. mpmath (Python package), version 1.4.1, BSD-3-Clause
+   Used only to compute the oracle values of the fixtures (routes O and S). No code of it is
+   in this repository; the generator imports it.
+
+3. numpy (Python package), version 2.5.5, BSD-3-Clause
+   Used only by the generator, for the float mirror of the methods that sets the tolerance
+   factors of the fixtures, and for the random test inputs. No code of it is in this
+   repository.
+
+4. libm (Rust crate), the only dependency, MIT OR Apache-2.0 (its own licence files ship with
+   the crate).
+
+==== aero_basic ====
+
+ricemath-aero-basic
+Copyright (c) 2026 Kevin J. Rice
+Licensed under MIT OR Apache-2.0 (see LICENSE-MIT and LICENSE-APACHE).
+
+Third-party material used to design and check this crate. No third-party code is in this
+repository: the Rust code is written new from the mathematics.
+
+1. The methods are the textbook relations of incompressible potential flow: the NACA 4-digit
+   and 5-digit section definitions, thin-airfoil theory, the Joukowski map, the Hess-Smith
+   panel method, Prandtl's lifting-line theory and the horseshoe vortex lattice. No text source
+   was read for the seed; the specs cite the NACA reports, the books of Katz and Plotkin, of
+   Abbott and von Doenhoff and of Anderson with `read: none`.
+
+2. The NACA section coefficients (0.2969, -0.1260, -0.3516, 0.2843, -0.1015 or -0.1036) are the
+   definition of the 4-digit family in NACA reports of the United States government (public
+   domain). No airfoil database, measured section data or atmosphere table is in this repository.
+
+3. No code of AeroSandbox (MIT), XFOIL (GPL), AVL (GPL), XFLR5 or another aerodynamics program
+   was read or copied.
+
+4. mpmath (Python package), version 1.4.1, BSD-3-Clause
+   Used only to compute the oracle values of the fixtures (routes O and S). No code of it is
+   in this repository; the generator imports it.
+
+5. numpy (Python package), version 2.5.5, BSD-3-Clause
+   Used only by the generator: the float64 and float32 mirror of the methods that sets the
+   tolerance factors of the fixtures, and route X values. No code of it is in this repository.
+
+6. scipy (Python package), version 1.18.1, BSD-3-Clause
+   Used only for route X values (scipy.integrate.quad, scipy.optimize.brentq). No code of it
+   is in this repository; its source was not read.
+
+7. libm (Rust crate), the only dependency, MIT OR Apache-2.0 (its own licence files ship with
+   the crate).
+
+==== algebras ====
+
+ricemath-algebras
+Copyright (c) 2026 Kevin J. Rice
+Licensed under MIT OR Apache-2.0 (see LICENSE-MIT and LICENSE-APACHE).
+
+Third-party material used to design and check this crate. No third-party code is in this
+repository: the Rust code is written new from the mathematical definitions.
+
+1. The formulas are the definitions of the Cayley-Dickson construction (the doubling rule,
+   the conjugate, the norm), the closed forms of exp and ln in a quadratic algebra, and the
+   derivatives of the elementary functions, as the textbooks and papers give them. No text
+   source was read for the seed: the sources are cited in spec/*.yaml as not read.
+
+2. mpmath (Python package), version 1.3.0, BSD-3-Clause
+   Used only to compute oracle values of the fixtures (routes O and S). No code of it is in
+   this repository; the generator imports it.
+
+3. sympy (Python package), version 1.14.0, BSD-3-Clause
+   Used only by the generator, for route X values (algebras.Quaternion, symbolic expansion).
+
+4. numpy (Python package), version 2.3.5, BSD-3-Clause
+   Used only by the generator, for the float64 and float32 mirror that sets the tolerance
+   factors.
+
+5. scipy (Python package), version 1.16.3, BSD-3-Clause
+   Imported by the generator only to record its version in the fixture header.
+
+6. libm (Rust crate), the only dependency, MIT OR Apache-2.0 (its own licence files ship with
+   the crate).
+
+==== arch_geom ====
+
+ricemath-arch-geom
+Copyright (c) 2026 Kevin J. Rice
+Licensed under MIT OR Apache-2.0 (see LICENSE-MIT and LICENSE-APACHE).
+
+Third-party material used to design and check this crate. No third-party code is in this
+repository: the Rust code is written new from the mathematics.
+
+1. The methods are relations of elementary plane and solid geometry and trigonometry: roof
+   pitch and rafter lengths, the intersection of two roof planes, stair and ramp layouts,
+   the shoelace (Green's theorem) sums of a polygon, the prismoidal and frustum volumes, the
+   spherical cap, the shadow angles of the sun on a wall and the circular segment. No text
+   source was read for the seed; the specs cite their subjects with `read: none`.
+
+2. No building code or design standard (IBC, IRC, ADA standards, AISC, ACI, Eurocode,
+   ASCE 7, ISO) was read or used: the crate holds no limit, factor, clause or table of one
+   (owner decision D13).
+
+3. No code of a CAD, BIM, takeoff, stair, roof or solar program or library was read or
+   copied.
+
+4. mpmath (Python package), version 1.4.1, BSD-3-Clause
+   Used only to compute the oracle values of the fixtures (routes O and S). No code of it is
+   in this repository; the generator imports it.
+
+5. numpy (Python package), version 2.5.5, BSD-3-Clause
+   Used only by the generator: the float64 and float32 mirror of the methods that sets the
+   tolerance factors of the fixtures, and route X values. No code of it is in this repository.
+
+6. libm (Rust crate), the only dependency, MIT OR Apache-2.0 (its own licence files ship with
+   the crate).
+
+==== astro_obs ====
+
+ricemath-astro-obs
+Copyright (c) 2026 Kevin J. Rice
+Licensed under MIT OR Apache-2.0 (see LICENSE-MIT and LICENSE-APACHE).
+
+Third-party material used to design and check this crate. No third-party code is in this
+repository: the Rust code is written new from the mathematical relations.
+
+1. The formulas are the relations of spherical astronomy (the haversine and atan2 forms of
+   the zenith distance and the parallactic angle), atmospheric optics (the chord of a shell,
+   the line integral of an exponential atmosphere, Snell's law), photometry (Bouguer's law,
+   the magnitude scale, the AB and ST definitions, the CCD equation) and geometrical optics
+   (the gnomonic focal plane, the Airy pattern) as the textbooks give them. No text source
+   was read for the seed. The plan of the crate names papers and the Python package astropy
+   (BSD-3-Clause) as sources; they are cited in spec/*.yaml as not read, and no astropy code
+   was read or copied.
+
+2. mpmath (Python package), version 1.4.1, BSD-3-Clause
+   Used only to compute the oracle values of the fixtures (routes O and S). No code of it is
+   in this repository; the generator imports it.
+
+3. numpy (Python package), version 2.5.5, BSD-3-Clause
+   Used only by the generator, for the route X values (float64 of the textbook forms). No
+   code of it is in this repository.
+
+4. scipy (Python package), version 1.18.1, BSD-3-Clause
+   Used only for route X values (scipy.integrate.quad of the exponential-atmosphere integral).
+   No code of it is in this repository; its source was not read.
+
+5. libm (Rust crate), the only dependency, MIT OR Apache-2.0 (its own licence files ship with
+   the crate).
+
+==== beams ====
+
+ricemath-beams
+Copyright (c) 2026 Kevin J. Rice
+Licensed under MIT OR Apache-2.0 (see LICENSE-MIT and LICENSE-APACHE).
+
+Third-party material used to design and check this crate. Notices are kept as the licences require.
+
+1. mpmath (Python package), version 1.3.0, BSD-3-Clause
+   Used only to compute the reference values of the fixtures (route O, and the roots of the
+   exact polynomials of route S). No code of it is in this repository; the generator imports it.
+
+2. sympy (Python package), version 1.14.0, BSD-3-Clause
+   Used only by the generator, for the exact rational arithmetic of route S (piecewise
+   integration of the load, the linear system of the support conditions). No code of it is in
+   this repository.
+
+3. numpy (Python package), version 2.3.5, BSD-3-Clause
+   Used only by the generator, to evaluate the checked forms in float64 and float32 (the
+   tolerance factor k) and for the coarse finite-difference check (route X). No code of it is
+   in this repository.
+
+4. libm (Rust crate), the only dependency, MIT OR Apache-2.0 (its own licence files ship with
+   the crate).
+
+The formulas are textbook mechanics (Euler-Bernoulli beam theory, singularity functions,
+superposition, the three-moment equation). No text and no code of a textbook, of another beam
+library or of a design code is in this repository.
+
+==== cgt ====
+
+ricemath-cgt
+Copyright (c) 2026 Kevin J. Rice
+Licensed under MIT OR Apache-2.0 (see LICENSE-MIT and LICENSE-APACHE).
+
+Third-party material used to design and check this crate. No third-party code is in this
+repository: the Rust code is written new from the mathematical definitions.
+
+1. The formulas are the definitions of combinatorial game theory as the books and papers
+   give them (Conway's nim product, the Sprague-Grundy theory, the octal periodicity
+   theorem of Guy and Smith, Bouton's and Moore's rules, Wythoff's pairs, Berlekamp's rule
+   and the colon principle of Hackenbush, the simplicity rule of surreal numbers, the
+   scaffold construction of thermographs). No text source was read for the seed: the
+   sources are cited in spec/*.yaml as not read.
+
+2. mpmath (Python package), version 1.3.0, BSD-3-Clause
+   Used only by the generator, for the route X values of the Wythoff pairs. No code of it
+   is in this repository; the generator imports it.
+
+3. CGSuite (GPL) is named as the only other combinatorial game library. Its code and
+   documentation were not read, run or copied.
+
+==== cheb ====
+
+ricemath-cheb
+Copyright (c) 2026 Kevin J. Rice
+Licensed under MIT OR Apache-2.0 (see LICENSE-MIT and LICENSE-APACHE).
+
+Third-party material used to design and check this crate. No third-party code is in this
+repository: the Rust code is written new from the mathematical definitions of the Chebyshev
+polynomials (T_k(cos s) = cos(k s), the three-term recurrence, discrete orthogonality).
+
+1. mpmath (Python package), version 1.3.0, BSD-3-Clause
+   Used only to compute the oracle values of the fixtures (route O). No code of it is in this
+   repository; the generator imports it.
+
+2. sympy (Python package), version 1.14.0, BSD-3-Clause
+   Used only by the generator for exact rational Chebyshev coefficients (route S). No code of it
+   is in this repository.
+
+3. numpy (Python package), version 2.3.5, BSD-3-Clause
+   Used only by the generator: numpy.polynomial.chebyshev and numpy.linalg in float64 as a coarse
+   check (route X), and the straight float64 and float32 implementations that set the tolerance
+   factors. No code of it is in this repository; its source was not read.
+
+4. libm (Rust crate), the only dependency, MIT OR Apache-2.0 (its own licence files ship with
+   the crate).
+
+chebfun (BSD-3-Clause, MATLAB) and chebpy (BSD-3-Clause, Python) are named in the plan as
+behaviour references. They are not installed, and their source was not read or copied.
+
+==== chem_props ====
+
+ricemath-chem-props
+Copyright (c) 2026 Kevin J. Rice
+Licensed under MIT OR Apache-2.0 (see LICENSE-MIT and LICENSE-APACHE).
+
+Third-party material used to design and check this crate. No third-party code and no
+third-party data is in this repository: the Rust code is written new from the equations, and
+every coefficient in the tests is an invented test input.
+
+1. The equations of the Antoine, Wagner, Lee-Kesler, Ambrose-Walton, Rackett (Spencer-Danner),
+   COSTALD (Hankinson-Thomson), Letsou-Stiel, Chapman-Enskog (Neufeld collision integral),
+   Sato-Riedel, Eucken, Watson, Pitzer, Riedel and Chen correlations, the DIPPR equation forms,
+   the NASA 7-term and 9-term and Shomate polynomials, and the Joback, Lydersen and
+   Constantinou-Gani methods, as the seed author recalls them from the published literature. No
+   paper, report or book was read for the seed (every citation is read: none). No coefficient or
+   group table of any source is in this repository.
+
+2. mpmath (Python package), version 1.4.1, BSD-3-Clause
+   Used only to compute the oracle values of the fixtures (routes O and S). No code of it is in
+   this repository; the generator imports it.
+
+3. numpy (Python package), version 2.5.5, BSD-3-Clause
+   Used only by the generator, for the float mirror of the methods that sets the tolerance
+   factors of the fixtures. No code of it is in this repository.
+
+4. libm (Rust crate), the only dependency, MIT OR Apache-2.0 (its own licence files ship with
+   the crate).
+
+A later data table adds its line here (source, licence, citation) before it is embedded: see
+PLAN.md, section "Data rules".
+
+==== combustion ====
+
+ricemath-combustion
+Copyright (c) 2026 Kevin J. Rice
+Licensed under MIT OR Apache-2.0 (see LICENSE-MIT and LICENSE-APACHE).
+
+Third-party material used to design and check this crate. No third-party code is in this
+repository: the Rust code is written new from the mathematics.
+
+1. The methods are those of the reports and books named in spec/*.yaml (Gordon and McBride,
+   NASA RP-1311; McBride, Zehe and Gordon, NASA TP-2002-211556; Turns; Sutton and Biblarz;
+   Golub and Van Loan). No text source was read for the seed; each source is cited as not
+   read. No code of NASA CEA, Cantera or another equilibrium program was read.
+
+2. No species data. The test species in tests/fixtures/species.tsv are synthetic (elements
+   X, Y, Z), made by the generator; they are not data of a real substance.
+
+3. mpmath (Python package), version 1.4.1, BSD-3-Clause
+   Used only to compute the oracle values of the fixtures (routes O and S). No code of it is
+   in this repository; the generator imports it.
+
+4. numpy and scipy (Python packages), versions 2.5.5 and 1.18.1, BSD-3-Clause
+   Their public functions (numpy.linalg.solve, scipy.optimize.root) were called by the
+   generator for the route X values. Their source was not read, and no code of them is in
+   this repository.
+
+5. libm (Rust crate), the only dependency, MIT OR Apache-2.0 (its own licence files ship
+   with the crate).
+
+==== conjunction ====
+
+ricemath-conjunction
+Copyright (c) 2026 Kevin J. Rice
+Licensed under MIT OR Apache-2.0 (see LICENSE-MIT and LICENSE-APACHE).
+
+Third-party material used to design and check this crate. No third-party code is in this
+repository: the Rust code is written new from the mathematical relations.
+
+1. The formulas are the relations of linear relative motion and of the bivariate normal
+   distribution (its principal axes, the Mahalanobis distance, its integral over a disk, the
+   noncentral chi-square series of the isotropic case). No text source was read for the seed.
+   The plan of the crate names the Foster method, the Chan series and the Alfano maximum
+   probability; the report of Foster, the book of Chan, the paper of Alfano and the book of
+   Vallado are cited in spec/*.yaml as not read.
+
+2. mpmath (Python package), version 1.4.1, BSD-3-Clause
+   Used only to compute the oracle values of the fixtures (routes O and S). No code of it is
+   in this repository; the generator imports it.
+
+3. numpy (Python package), version 2.5.5, BSD-3-Clause
+   Used only by the generator, for the route X values (float64 of the textbook forms). No
+   code of it is in this repository.
+
+4. scipy (Python package), version 1.18.1, BSD-3-Clause
+   Used only for route X values (scipy.special.ndtr, scipy.integrate.quad,
+   scipy.stats.ncx2). No code of it is in this repository; its source was not read.
+
+5. libm (Rust crate), the only dependency, MIT OR Apache-2.0 (its own licence files ship with
+   the crate).
+
+==== cosmo ====
+
+ricemath-cosmo
+Copyright (c) 2026 Kevin J. Rice
+Licensed under MIT OR Apache-2.0 (see LICENSE-MIT and LICENSE-APACHE).
+
+Third-party material used to design and check this crate. No third-party code is in this
+repository: the Rust code is written new from the mathematical definitions.
+
+1. The formulas are the standard integrals of a Friedmann-Lemaitre-Robertson-Walker model as
+   the textbooks give them. No text source was read for the seed. The plan of the crate names
+   Hogg, D. W. (1999), "Distance measures in cosmology", and astropy.cosmology (BSD-3-Clause)
+   as sources; the paper is cited in spec/*.yaml as not read, and no astropy code was read or
+   copied.
+
+2. mpmath (Python package), version 1.3.0, BSD-3-Clause
+   Used only to compute the oracle values of the fixtures (route O), the constants and the
+   nodes of the integration rule. No code of it is in this repository; the generator imports it.
+
+3. scipy (Python package), version 1.16.3, BSD-3-Clause
+   Used only to compute the reference values of route X (scipy.integrate.quad). No code of it
+   is in this repository; its source was not read.
+
+4. numpy (Python package), version 2.3.5, BSD-3-Clause
+   Used only by the generator, for the float64 and float32 mirror of the methods that sets the
+   tolerance factors of the fixtures. No code of it is in this repository.
+
+5. libm (Rust crate), the only dependency, MIT OR Apache-2.0 (its own licence files ship with
+   the crate).
+
+==== cubic_eos ====
+
+ricemath-cubic-eos
+Copyright (c) 2026 Kevin J. Rice
+Licensed under MIT OR Apache-2.0 (see LICENSE-MIT and LICENSE-APACHE).
+
+Third-party material used to design and check this crate. No third-party code is in this
+repository: the Rust code is written new from the formulas.
+
+1. The formulas are the generic cubic equation of state, the SRK, PR and PR78 alpha
+   functions, the van der Waals one-fluid mixing rules, the fugacity coefficient and the
+   departure functions from the residual Helmholtz energy, the Peneloux volume shift, the
+   Wilson K-value estimate and the Rachford-Rice equation, as the seed author recalls them.
+   No book or paper was read for the seed (every citation is read: none). No component data
+   table of a book or database is in this repository.
+
+2. mpmath (Python package), version 1.4.1, BSD-3-Clause
+   Used only to compute the oracle values of the fixtures (routes O and S). No code of it is
+   in this repository; the generator imports it.
+
+3. numpy (Python package), version 2.5.5, BSD-3-Clause
+   Used only by the generator: the float64 and float32 mirror of the methods that sets the
+   tolerance factors, and the route X values. No code of it is in this repository.
+
+4. scipy (Python package), version 1.18.1, BSD-3-Clause
+   Used only by the generator for the route X values (brentq, optimize.root). No code of it
+   is in this repository.
+
+5. libm (Rust crate), the only dependency, MIT OR Apache-2.0 (its own licence files ship with
+   the crate).
+
+==== descriptive_stats ====
+
+ricemath-descriptive-stats
+Copyright (c) 2026 Kevin J. Rice
+Licensed under MIT OR Apache-2.0 (see LICENSE-MIT and LICENSE-APACHE).
+
+Third-party material used to design and check this crate. No third-party code is in this
+repository: the Rust code is written new from the mathematical definitions.
+
+1. The formulas are the definitions of the estimators and the tests (sample quantiles,
+   moments, trimmed and winsorized means, the Hodges-Lehmann estimator, the median absolute
+   deviation, Sn and Qn, ranks, the Mann-Whitney, Wilcoxon signed-rank and Fisher tests, the
+   Pearson, Spearman and Kendall coefficients). No text source was read for the seed. The
+   papers are cited in spec/*.yaml as not read.
+
+2. mpmath (Python package), version 1.4.1, BSD-3-Clause
+   Used only to compute the oracle values of the fixtures and the generated constants (routes
+   O and S). No code of it is in this repository; the generator imports it.
+
+3. numpy (Python package), version 2.5.5, BSD-3-Clause
+   Used only by the generator: the random samples (PCG64) and route X values. No code of it is
+   in this repository; its source was not read.
+
+4. scipy (Python package), version 1.18.1, BSD-3-Clause
+   Used only for route X values (scipy.stats). No code of it is in this repository; its source
+   was not read.
+
+5. libm (Rust crate), the only dependency, MIT OR Apache-2.0 (its own licence files ship with
+   the crate).
+
+==== dynamics ====
+
+ricemath-dynamics
+Copyright (c) 2026 Kevin J. Rice
+Licensed under MIT OR Apache-2.0 (see LICENSE-MIT and LICENSE-APACHE).
+
+Third-party material used to design and check this crate. No third-party code is in this
+repository: the Rust code is written new from the mathematics.
+
+1. The methods are the textbook relations of linear structural dynamics: the free vibration of
+   a damped single-degree-of-freedom system, the harmonic steady state, the Duhamel integral of
+   a step, a pulse and a ramp, the Newmark-beta and central difference methods, the exact
+   solution for a load linear between samples, the elastic response spectrum, Rayleigh damping,
+   the logarithmic decrement and half-power relations, the Cholesky factor and the cyclic
+   Jacobi method for the generalized eigenproblem, participation factors, and the SRSS and CQC
+   combinations. No text source was read for the seed; the specs cite the book of Chopra and
+   the papers with `read: none`.
+
+2. No code of OpenSees, OpenSeesPy or another structural dynamics program was read or copied.
+
+3. mpmath (Python package), version 1.4.1, BSD-3-Clause
+   Used only to compute the oracle values of the fixtures (routes O and S). No code of it is
+   in this repository; the generator imports it.
+
+4. numpy (Python package), version 2.5.5, BSD-3-Clause
+   Used only by the generator: the float64 and float32 mirror of the methods that sets the
+   tolerance factors of the fixtures, and route X values. No code of it is in this repository.
+
+5. scipy (Python package), version 1.18.1, BSD-3-Clause
+   Used only for route X values (scipy.linalg.expm and eigh, scipy.signal.lsim,
+   scipy.integrate.solve_ivp, scipy.optimize.minimize_scalar). No code of it is in this
+   repository; its source was not read.
+
+6. libm (Rust crate), the only dependency, MIT OR Apache-2.0 (its own licence files ship with
+   the crate).
+
+==== elliptic_modular ====
+
+ricemath-elliptic-modular
+Copyright (c) 2026 Kevin J. Rice
+Licensed under MIT OR Apache-2.0 (see LICENSE-MIT and LICENSE-APACHE).
+
+Third-party material used to design and check this crate. No third-party code is in this
+repository: the Rust code is written new from the mathematical definitions.
+
+1. The formulas are the standard ones of the elliptic and modular functions as the textbooks
+   give them (the AGM, the descending Landen transformation, the addition formulas, the theta
+   series, the q-series and the eta product). No text source was read for the seed. The plan
+   of the crate names the NIST Digital Library of Mathematical Functions, chapters 20 to 23,
+   and mpmath (BSD-3-Clause) as sources; DLMF is cited in spec/*.yaml as not read, and no
+   mpmath code was read or copied.
+
+2. mpmath (Python package), version 1.3.0, BSD-3-Clause
+   Used only to compute the oracle values of the fixtures (routes O and S). No code of it is
+   in this repository; the generator imports it.
+
+3. scipy (Python package), version 1.16.3, BSD-3-Clause
+   Used only to compute the reference values of route X (scipy.special ellipk, ellipe,
+   ellipj). No code of it is in this repository; its source was not read.
+
+4. numpy (Python package), version 2.3.5, BSD-3-Clause
+   Used only by the generator, for the float64 and float32 mirror of the methods that sets the
+   tolerance factors of the fixtures. No code of it is in this repository.
+
+5. libm (Rust crate), the only dependency, MIT OR Apache-2.0 (its own licence files ship with
+   the crate).
+
+==== energy_basic ====
+
+ricemath-energy-basic
+Copyright (c) 2026 Kevin J. Rice
+Licensed under MIT OR Apache-2.0 (see LICENSE-MIT and LICENSE-APACHE).
+
+Third-party material used to design and check this crate. No third-party code is in this
+repository: the Rust code is written new from the mathematics of the methods.
+
+1. The methods are those of the public method descriptions and papers named in spec/*.yaml
+   (the UK Met Office degree-day method, the single and double sine methods of Baskerville
+   and Emin and of Allen, the monthly degree days of Erbs, Klein and Beckman, the infiltration
+   model of Sherman and Grimsrud, the enhanced model and the power law of building air
+   leakage, the superposition of Walker and Wilson). No text source was read for the seed;
+   each source is cited as not read. No table of a handbook or standard is in this
+   repository.
+
+2. mpmath (Python package), version 1.4.1, BSD-3-Clause
+   Used only to compute the oracle values of the fixtures (routes O and S). No code of it is
+   in this repository; the generator imports it.
+
+3. numpy (Python package), version 2.5.5, BSD-3-Clause
+   Used only by the generator: the float64 and float32 mirror of the methods that sets the
+   tolerance factors, and route X values (polyfit, linalg). No code of it is in this
+   repository.
+
+4. scipy (Python package), version 1.18.1, BSD-3-Clause
+   Its public functions (integrate.quad, integrate.solve_ivp, linalg.expm) were called by the
+   generator for route X values. Its source was not read, and no code of it is in this
+   repository.
+
+5. libm (Rust crate), the only dependency, MIT OR Apache-2.0 (its own licence files ship
+   with the crate).
+
+==== expmath ====
+
+ricemath-expmath
+Copyright (c) 2026 Kevin J. Rice
+Licensed under MIT OR Apache-2.0 (see LICENSE-MIT and LICENSE-APACHE).
+
+Third-party material used to design and check this crate. No third-party code is in this
+repository: the Rust code is written new from the mathematics.
+
+1. The methods are the Euclid algorithm and the theory of simple continued fractions, the
+   defining linear system of Pade approximants, the PSLQ algorithm of Ferguson, Bailey and Arno,
+   the LLL algorithm of Lenstra, Lenstra and Lovasz, and the definitions of the constants. No
+   text source was read for the seed; the specs cite the papers and books as not read.
+   No code of mpmath, PARI/GP, fplll or another package was read or copied.
+
+2. mpmath (Python package), version 1.4.1, BSD-3-Clause
+   Used only to compute the oracle values of the fixtures (routes O and S, among them
+   mpmath.pslq and mpmath.pade). No code of it is in this repository; its source was not read.
+
+3. numpy (Python package), version 2.5.5, BSD-3-Clause
+   Used only by the generator, for route X values and the float model of the stated
+   operations. No code of it is in this repository.
+
+4. scipy (Python package), version 1.18.1, BSD-3-Clause
+   Used only for route X values (scipy.interpolate.pade). No code of it is in this
+   repository; its source was not read.
+
+5. libm (Rust crate), the only dependency, MIT OR Apache-2.0 (its own licence files ship with
+   the crate).
+
+==== extreme ====
+
+ricemath-extreme
+Copyright (c) 2026 Kevin J. Rice
+Licensed under MIT OR Apache-2.0 (see LICENSE-MIT and LICENSE-APACHE).
+
+Third-party material used to design and check this crate. No third-party code is in this
+repository: the Rust code is written new from the mathematical definitions.
+
+1. The formulas are the definitions of the GEV and GPD distributions, their moments and
+   L-moments, the unbiased probability-weighted moments, the PWM estimators and the
+   likelihood. No text source was read for the seed. The book of Coles (2001) and the papers
+   of Hosking on L-moments and probability-weighted moments are cited in spec/*.yaml as not
+   read.
+
+2. mpmath (Python package), version 1.4.1, BSD-3-Clause
+   Used only to compute the oracle values of the fixtures (routes O and S). No code of it is
+   in this repository; the generator imports it.
+
+3. numpy (Python package), version 2.5.5, BSD-3-Clause
+   Used only by the generator: the random samples (PCG64) and route X values of the mean
+   excess. No code of it is in this repository; its source was not read.
+
+4. scipy (Python package), version 1.18.1, BSD-3-Clause
+   Used only for route X values (scipy.stats.genextreme, genpareto and lmoment). No code of
+   it is in this repository; its source was not read.
+
+5. libm (Rust crate), the only dependency, MIT OR Apache-2.0 (its own licence files ship with
+   the crate).
+
+==== finite_fields_codes ====
+
+ricemath-finite-fields-codes
+Copyright (c) 2026 Kevin J. Rice
+Licensed under MIT OR Apache-2.0 (see LICENSE-MIT and LICENSE-APACHE).
+
+Third-party material used to design and check this crate. No third-party code is in this
+repository: the Rust code is written new from the mathematical definitions.
+
+1. The formulas and methods are the definitions and textbook methods of finite fields and
+   coding theory (GF(p) and GF(p^m) arithmetic, Euclid, Rabin's irreducibility test, Yun's
+   square-free method, distinct-degree and Cantor-Zassenhaus factoring, Hamming, Reed-Muller,
+   Reed-Solomon and BCH codes, Berlekamp-Massey, Chien search, Forney's formula, Krawtchouk
+   polynomials, the MacWilliams identity, the code-size bounds). No text source was read for
+   the seed: the sources are cited in spec/*.yaml as not read.
+
+2. sympy (Python package), version 1.14.0, BSD-3-Clause
+   Used only by the fixture generator, for route X values (ntheory, galoistools). No code of
+   it is in this repository, and its source was not read.
+
+3. The library has no dependency.
+
+==== fluid_channel ====
+
+ricemath-fluid-channel
+Copyright (c) 2026 Kevin J. Rice
+Licensed under MIT OR Apache-2.0 (see LICENSE-MIT and LICENSE-APACHE).
+
+Third-party material used to design and check this crate. No third-party code is in this
+repository: the Rust code is written new from the mathematical relations.
+
+1. The relations are the geometry of the sections, the energy and momentum equations of
+   open-channel flow, Manning's and Chezy's equations and the weir equations as the hydraulics
+   textbooks commonly give them. No text source was read for the seed; the books are cited in
+   spec/*.yaml as not read.
+
+2. mpmath (Python package), version 1.4.1, BSD-3-Clause
+   Used only to compute the oracle values of the fixtures (routes O and S). No code of it is
+   in this repository; the generator imports it.
+
+3. numpy (Python package), version 2.5.5, BSD-3-Clause
+   Used only by the generator, for route X values and for the float64 and float32 mirror of the
+   methods that sets the tolerance factors of the fixtures. No code of it is in this repository.
+
+4. scipy (Python package), version 1.18.1, BSD-3-Clause
+   Used only for route X values (scipy.optimize.brentq for the roots). No code of it is in this
+   repository; its source was not read.
+
+5. libm (Rust crate), the only dependency, MIT OR Apache-2.0 (its own licence files ship with
+   the crate).
+
+==== fluid_compressible ====
+
+ricemath-fluid-compressible
+Copyright (c) 2026 Kevin J. Rice
+Licensed under MIT OR Apache-2.0 (see LICENSE-MIT and LICENSE-APACHE).
+
+Third-party material used to design and check this crate. No third-party code is in this
+repository: the Rust code is written new from the mathematical relations.
+
+1. The formulas are the relations of one-dimensional flow of a perfect gas (the energy,
+   mass and momentum equations and the isentropic relations) as the textbooks give them. No
+   text source was read for the seed. The plan of the crate names NACA Report 1135 (public
+   domain) and the Python package fluids (MIT) as sources; the report is cited in
+   spec/*.yaml as not read, and no fluids code was read or copied.
+
+2. mpmath (Python package), version 1.3.0, BSD-3-Clause
+   Used only to compute the oracle values of the fixtures (routes O and S). No code of it is
+   in this repository; the generator imports it.
+
+3. sympy (Python package), version 1.14.0, BSD-3-Clause
+   Used only for route S of the oblique wave angle (the roots of a cubic). No code of it is
+   in this repository; its source was not read.
+
+4. numpy (Python package), version 2.3.5, BSD-3-Clause
+   Used only by the generator, for the route X values and for the float64 and float32
+   mirror of the methods that sets the tolerance factors of the fixtures. No code of it is
+   in this repository.
+
+5. scipy (Python package), version 1.16.3, BSD-3-Clause
+   Used only for the route X values of the inverse functions (scipy.optimize.brentq). No
+   code of it is in this repository; its source was not read.
+
+6. libm (Rust crate), the only dependency, MIT OR Apache-2.0 (its own licence files ship with
+   the crate).
+
+==== fluid_fittings ====
+
+ricemath-fluid-fittings
+Copyright (c) 2026 Kevin J. Rice
+Licensed under MIT OR Apache-2.0 (see LICENSE-MIT and LICENSE-APACHE).
+
+Third-party material used to design and check this crate. No third-party code is in this
+repository: the Rust code is written new from the formulas.
+
+1. The formulas are the definitions of the loss coefficient and of the flow coefficients, the
+   Borda-Carnot loss, the correlations of Rennels and Hudson and of Idelchik for fittings, and
+   the equations of ISO 5167-1, -2 and -3, as the seed author recalls them. No book, paper or
+   standard was read for the seed (every citation is read: none). No constant table of a book
+   is in this repository.
+
+2. fluids (Python package by Caleb Bell), version 1.3.1, MIT
+   Used only to compute the reference values of route X (float64), by calls of its public
+   functions. Its source code and its docstrings were not read. No code of it is in this
+   repository.
+
+3. mpmath (Python package), version 1.4.1, BSD-3-Clause
+   Used only to compute the oracle values of the fixtures (routes O and S). No code of it is
+   in this repository; the generator imports it.
+
+4. numpy (Python package), version 2.5.5, BSD-3-Clause
+   Used only by the generator, for the float64 and float32 mirror of the methods that sets the
+   tolerance factors of the fixtures. No code of it is in this repository.
+
+5. libm (Rust crate), the only dependency, MIT OR Apache-2.0 (its own licence files ship with
+   the crate).
+
+==== fluid_friction ====
+
+ricemath-fluid-friction
+Copyright (c) 2026 Kevin J. Rice
+Licensed under MIT OR Apache-2.0 (see LICENSE-MIT and LICENSE-APACHE).
+
+Third-party material used to design and check this crate. Notices are kept as the licences require.
+
+1. fluids (Python package, "Chemical Engineering Design Library (ChEDL)") by Caleb Bell
+   Version:     git commit 7737f7051109d4de62cfccfc38af37a9214c3103 of
+                https://github.com/CalebBell/fluids (read 2026-11-29)
+   Licence:     MIT (text below, from LICENSE.txt of that commit)
+   Used for:    the formulas, the constants, the stated ranges and the reference lists of the
+                friction factor functions in fluids/friction.py (friction_laminar, Colebrook,
+                Clamond, Blasius, Prandtl_von_Karman_Nikuradse, von_Karman, the 28 explicit
+                correlations, friction_factor, one_phase_dP); the formula text (LaTeX) of
+                their docstrings, quoted in spec/*.yaml; computed values in the fixtures
+                (route X). Citations of papers taken from fluids are marked `read: via`.
+                No fluids source file is copied into this repository; the Rust functions are
+                written new from the formulas.
+   Its notice, quoted as the licence requires:
+
+     Copyright (C) 2016-2025, Caleb Bell <Caleb.Andrew.Bell@gmail.com>
+
+     Permission is hereby granted, free of charge, to any person obtaining a copy
+     of this software and associated documentation files (the "Software"), to deal
+     in the Software without restriction, including without limitation the rights
+     to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+     copies of the Software, and to permit persons to whom the Software is
+     furnished to do so, subject to the following conditions:
+
+     The above copyright notice and this permission notice shall be included in all
+     copies or substantial portions of the Software.
+
+     THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+     IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+     FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+     AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+     LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+     OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+     SOFTWARE.
+
+2. mpmath (Python package), version 1.3.0, BSD-3-Clause
+   Used only to compute the oracle values of the fixtures (route O). No code of it is in this
+   repository; the generator imports it.
+
+3. numpy (Python package), version 2.3.5, BSD-3-Clause
+   Used only by the generator, to evaluate the formulas in float64 and float32 (the
+   tolerance factor k of the fixtures). No code of it is in this repository.
+
+4. libm (Rust crate), the only dependency, MIT OR Apache-2.0 (its own licence files ship with
+   the crate).
+
+==== fluid_network ====
+
+ricemath-fluid-network
+Copyright (c) 2026 Kevin J. Rice
+Licensed under MIT OR Apache-2.0 (see LICENSE-MIT and LICENSE-APACHE).
+
+Third-party material used to design and check this crate. No third-party code is in this
+repository: the Rust code is written new from the mathematics.
+
+1. The head loss laws (Hazen-Williams, Darcy-Weisbach with Swamee-Jain, Chezy-Manning, minor
+   losses), pump curves and the affinity laws, emitters, pressure-driven demand (Wagner, Shamir
+   and Marks 1988), the global gradient method (Todini and Pilati 1988) and the explicit
+   extended-period simulation, as the seed author recalls the general textbook form. No book
+   or paper was read for the seed (every citation is read: none).
+
+2. The EPANET input file format (OpenWaterAnalytics/EPANET, MIT; licence recorded in the plan
+   audit of 2026-11-21). The reader handles a subset written from memory and defined by the
+   module doc of src/inp.rs. No EPANET or WNTR code was read, run or ported.
+
+3. The LDL^T solver follows the solver of the ricemath-frame seed (same author).
+
+4. mpmath (Python package), version 1.4.1, BSD-3-Clause
+   Used only to compute the oracle values of the fixtures. No code of it is in this
+   repository; the generator imports it.
+
+5. numpy 2.5.5, scipy 1.18.1 (BSD-3-Clause) and fluids 1.3.1 (MIT) (Python packages)
+   Used only by the generator: the float64 and float32 mirror of the methods that sets the
+   tolerance factors of the fixtures, and the float64 values of route X. Their source code was
+   not read; no code of them is in this repository.
+
+6. libm (Rust crate), the only dependency, MIT OR Apache-2.0 (its own licence files ship with
+   the crate).
+
+==== fluid_twophase ====
+
+ricemath-fluid-twophase
+Copyright (c) 2026 Kevin J. Rice
+Licensed under MIT OR Apache-2.0 (see LICENSE-MIT and LICENSE-APACHE).
+
+Third-party material used to design and check this crate. No third-party code is in this
+repository: the Rust code is written new from the mathematical relations.
+
+1. The formulas are the two-phase flow relations as the literature commonly quotes them. No
+   text source was read for the seed; the papers and books are cited in spec/*.yaml as not
+   read.
+
+2. fluids (Python package), version 1.3.1, MIT
+   Named by the plan of the crate as a source. Its functions were called only to compute route X
+   values of the fixtures (homogeneous, Zivi, Smith, Chisholm_voidage, Armand,
+   Lockhart_Martinelli_Xtt, gas_liquid_viscosity, Steiner, Muller_Steinhagen_Heck,
+   friction_factor). Its source was not read, and no code of it is in this repository.
+
+3. mpmath (Python package), version 1.4.1, BSD-3-Clause
+   Used only to compute the oracle values of the fixtures (routes O and S). No code of it is
+   in this repository; the generator imports it.
+
+4. numpy (Python package), version 2.5.5, BSD-3-Clause
+   Used only by the generator, for route X values and for the float64 and float32 mirror of the
+   methods that sets the tolerance factors of the fixtures. No code of it is in this repository.
+
+5. libm (Rust crate), the only dependency, MIT OR Apache-2.0 (its own licence files ship with
+   the crate).
+
+==== frame ====
+
+ricemath-frame
+Copyright (c) 2026 Kevin J. Rice
+Licensed under MIT OR Apache-2.0 (see LICENSE-MIT and LICENSE-APACHE).
+
+Third-party material used to design and check this crate. No third-party code is in this
+repository: the Rust code is written new from the mathematics.
+
+1. The direct stiffness method of plane frames and trusses (Euler-Bernoulli element, rotation
+   to global axes, static condensation of end releases, fixed-end forces as work-equivalent
+   loads of the Hermite shape functions, LDL^T factorisation), as the seed author recalls the
+   general textbook form. No book or paper was read for the seed (every citation is read: none).
+   No code of another frame analysis library (PyNite, anaStruct, OpenSees or other) was read.
+
+2. mpmath (Python package), version 1.4.1, BSD-3-Clause
+   Used only to compute the oracle values of the fixtures. No code of it is in this
+   repository; the generator imports it.
+
+3. numpy (Python package), version 2.5.5, BSD-3-Clause, and scipy (Python package), version
+   1.18.1, BSD-3-Clause
+   Used only by the generator: the float64 and float32 mirror of the methods that sets the
+   tolerance factors of the fixtures, and the float64 values of route X. Their source code was
+   not read; no code of them is in this repository.
+
+4. libm (Rust crate), the only dependency, MIT OR Apache-2.0 (its own licence files ship with
+   the crate).
+
+==== graph_invariants ====
+
+ricemath-graph-invariants
+Copyright (c) 2026 Kevin J. Rice
+Licensed under MIT OR Apache-2.0 (see LICENSE-MIT and LICENSE-APACHE).
+
+Third-party material used to design and check this crate. No third-party code is in this
+repository: the Rust code is written new from the mathematical definitions.
+
+1. The formulas are the definitions of graph invariants as the textbooks and papers give
+   them (Kirchhoff's matrix-tree theorem, deletion-contraction, the Faddeev-LeVerrier
+   recursion, Polya and Otter counting, the Jacobi method). No text source was read for the
+   seed: the sources are cited in spec/*.yaml as not read.
+
+2. mpmath (Python package), version 1.3.0, BSD-3-Clause
+   Used only to compute oracle values of the fixtures (routes O and S). No code of it is in
+   this repository; the generator imports it.
+
+3. sympy (Python package), version 1.14.0, BSD-3-Clause
+   Used only by the generator, for route X values (Matrix.charpoly, Matrix.det).
+
+4. numpy (Python package), version 2.3.5, BSD-3-Clause
+   Used only by the generator, for route X values (linalg.eigvalsh, trace), seeded random
+   graphs and the float64 and float32 mirror that sets the tolerance factors.
+
+5. scipy (Python package), version 1.16.3, BSD-3-Clause
+   Used only by the generator, for route X values (sparse.csgraph).
+
+6. libm (Rust crate), the only dependency, MIT OR Apache-2.0 (its own licence files ship with
+   the crate).
+
+==== gum ====
+
+ricemath-gum
+Copyright (c) 2026 Kevin J. Rice
+Licensed under MIT OR Apache-2.0 (see LICENSE-MIT and LICENSE-APACHE).
+
+Third-party material used to design and check this crate. No third-party code is in this
+repository: the Rust code is written new from the mathematical relations.
+
+1. The methods are the relations of the evaluation of measurement uncertainty as JCGM 100
+   (GUM) and JCGM 101 (its Monte Carlo supplement) and the statistics textbooks give them
+   (the law of propagation of uncertainty, the Welch-Satterthwaite formula, the t
+   distribution, the incomplete beta function, the propagation of distributions). No text
+   source was read for the seed: JCGM 100 and JCGM 101 are cited in spec/*.yaml as not read.
+
+2. mpmath (Python package), version 1.3.0, BSD-3-Clause
+   Used only to compute the oracle values of the fixtures (routes O and S). No code of it is
+   in this repository; the generator imports it.
+
+3. sympy (Python package), version 1.14.0, BSD-3-Clause
+   Used only for the exact derivatives of the test models in the oracle. No code of it is in
+   this repository.
+
+4. numpy (Python package), version 2.3.5, BSD-3-Clause
+   Used only by the generator, for route X values (float64 textbook forms, the complex-step
+   derivative, the float64 sampling mirror) and for the float64 and float32 mirror that sets
+   the tolerance factors of the fixtures. No code of it is in this repository.
+
+5. scipy (Python package), version 1.16.3, BSD-3-Clause
+   Called only for route X values (scipy.stats.norm and scipy.stats.t). Its source was not
+   read and no code of it is in this repository.
+
+6. libm (Rust crate), the only dependency, MIT OR Apache-2.0 (its own licence files ship with
+   the crate).
+
+==== helmholtz ====
+
+ricemath-helmholtz
+Copyright (c) 2026 Kevin J. Rice
+Licensed under MIT OR Apache-2.0 (see LICENSE-MIT and LICENSE-APACHE).
+
+Third-party material used to design and check this crate. No third-party code and no
+third-party data are in this repository: the Rust code is written new from the formulas.
+
+1. The formulas are the reduced Helmholtz energy of multiparameter equations of state: the
+   ideal-gas part with Planck-Einstein terms, the polynomial, exponential, Gaussian bell-shaped
+   and non-analytic residual terms and their derivatives, the property relations, the Akasaka
+   saturation method and the ancillary equation forms, as the seed author recalls them. No
+   book or paper was read for the seed (every citation is read: none). No fluid coefficient
+   set of a paper, of CoolProp or of any database is in this repository; the coefficient sets
+   of the tests are made up.
+
+2. mpmath (Python package), version 1.4.1, BSD-3-Clause
+   Used only to compute the oracle values of the fixtures (routes O and S). No code of it is
+   in this repository; the generator imports it.
+
+3. numpy (Python package), version 2.5.5, BSD-3-Clause
+   Used only by the generator: the float64 and float32 mirror of the methods that sets the
+   tolerance factors, and the route X values. No code of it is in this repository.
+
+4. scipy (Python package), version 1.18.1, BSD-3-Clause
+   Used only by the generator for the route X values (brentq, fsolve). No code of it is in
+   this repository.
+
+5. libm (Rust crate), the only dependency, MIT OR Apache-2.0 (its own licence files ship with
+   the crate).
+
+==== ht_conv ====
+
+ricemath-ht-conv
+Copyright (c) 2026 Kevin J. Rice
+Licensed under MIT OR Apache-2.0 (see LICENSE-MIT and LICENSE-APACHE).
+
+Third-party material used to design and check this crate. No third-party code is in this
+repository: the Rust code is written new from the correlations.
+
+1. The correlations are those of the heat transfer textbooks and of the papers named in
+   spec/*.yaml (Dittus and Boelter, Gnielinski, Petukhov, Sieder and Tate, Colburn, Hausen,
+   Churchill and Ozoe, Churchill and Bernstein, Zukauskas, Whitaker, Churchill and Chu,
+   Churchill, McAdams, Hollands et al., Globe and Dropkin, Catton, MacGregor and Emery,
+   Raithby and Hollands). No text source was read for the seed; each source is cited as not
+   read. The plan of the crate names Incropera et al., Fundamentals of Heat and Mass
+   Transfer, as a source.
+
+2. mpmath (Python package), version 1.4.1, BSD-3-Clause
+   Used only to compute the oracle values of the fixtures (routes O and S). No code of it is
+   in this repository; the generator imports it.
+
+3. numpy (Python package), version 2.5.5, BSD-3-Clause
+   Used only by the generator, for the float64 and float32 mirror of the methods that sets
+   the tolerance factors and the range column of the fixtures. No code of it is in this
+   repository.
+
+4. ht (Python package), version 1.2.0, MIT
+   Its public functions were called by the generator for the route X values. Its source
+   was not read, and no code of it is in this repository. It calls fluids 1.3.1 (MIT) and
+   scipy 1.18.1 (BSD-3-Clause) internally; their source was not read either.
+
+5. libm (Rust crate), the only dependency, MIT OR Apache-2.0 (its own licence files ship
+   with the crate).
+
+==== ht_hx ====
+
+ricemath-ht-hx
+Copyright (c) 2026 Kevin J. Rice
+Licensed under MIT OR Apache-2.0 (see LICENSE-MIT and LICENSE-APACHE).
+
+Third-party material used to design and check this crate. No third-party code is in this
+repository: the Rust code is written new from the mathematical relations.
+
+1. The formulas are the effectiveness-NTU and LMTD relations of two-stream heat exchangers as
+   the heat transfer textbooks give them. No text source was read for the seed. The plan of
+   the crate names the book of Shah and Sekulic, Fundamentals of Heat Exchanger Design, and
+   the Python package ht (MIT) as sources; the book is cited in spec/*.yaml as not read, and
+   no ht code was read or copied.
+
+2. mpmath (Python package), version 1.3.0, BSD-3-Clause
+   Used only to compute the oracle values of the fixtures (routes O and S). No code of it is
+   in this repository; the generator imports it.
+
+3. numpy (Python package), version 2.3.5, BSD-3-Clause
+   Used only by the generator, for the route X values and for the float64 and float32
+   mirror of the methods that sets the tolerance factors of the fixtures. No code of it is
+   in this repository.
+
+4. scipy (Python package), version 1.16.3, BSD-3-Clause
+   Used only for route X values (scipy.special.gammainc for the crossflow series,
+   scipy.optimize.brentq for its inverse). No code of it is in this repository; its source
+   was not read.
+
+5. libm (Rust crate), the only dependency, MIT OR Apache-2.0 (its own licence files ship with
+   the crate).
+
+==== interp ====
+
+ricemath-interp
+Copyright (c) 2026 Kevin J. Rice
+Licensed under MIT OR Apache-2.0 (see LICENSE-MIT and LICENSE-APACHE).
+
+Third-party material used to check this crate. No third-party code or text is in this repository.
+
+1. mpmath (Python package), version 1.3.0, BSD-3-Clause
+   Used only to compute the reference values of route S. No code of it is in this repository;
+   the generator imports it.
+
+2. numpy (Python package), version 2.3.5, BSD-3-Clause
+   Used only by the generator: the float64 and float32 evaluation of the methods (the tolerance
+   factor k of the fixtures). No code of it is in this repository.
+
+3. scipy (Python package), version 1.16.3, BSD-3-Clause
+   Used only by the generator as route X, a coarse check in double precision (CubicSpline,
+   CubicHermiteSpline, PchipInterpolator, Akima1DInterpolator, RegularGridInterpolator,
+   RectBivariateSpline). Its source was not read. No code of it is in this repository.
+
+4. libm (Rust crate), the only dependency, MIT OR Apache-2.0 (its own licence files ship with
+   the crate).
+
+The methods are textbook numerical analysis and published papers (Fritsch and Carlson 1980,
+Fritsch and Butland 1984, Akima 1970). No source text was read for this repository and no code
+of another interpolation library (scipy, FITPACK) was read (see PROVENANCE.md).
+
+==== knots ====
+
+ricemath-knots
+Copyright (c) 2026 Kevin J. Rice
+Licensed under MIT OR Apache-2.0 (see LICENSE-MIT and LICENSE-APACHE).
+
+Third-party material used to design and check this crate. No third-party code is in this
+repository: the Rust code is written new from the mathematical definitions. No knot table
+(KnotInfo, Knot Atlas or other) is in this repository.
+
+1. The formulas are the definitions of knot and braid invariants as the textbooks and papers
+   give them (the Kauffman bracket state sum, the Alexander matrix, the HOMFLY-PT skein
+   relation, Fox colourings, Dehornoy handle reduction). No text source was read for the
+   seed: the sources are cited in spec/*.yaml as not read.
+
+2. sympy (Python package), version 1.14.0, BSD-3-Clause
+   Used only by the generator, for route S and route X values (determinants, characteristic
+   polynomials, ranks over GF(p)). No code of it is in this repository.
+
+==== materials_optical ====
+
+ricemath-materials-optical
+Copyright (c) 2026 Kevin J. Rice
+Licensed under MIT OR Apache-2.0 (see LICENSE-MIT and LICENSE-APACHE).
+
+Third-party material used to design and check this crate. No third-party code is in this
+repository: the Rust code is written new from the mathematics.
+
+1. refractiveindex.info database (M. N. Polyanskiy), CC0 1.0 (public domain dedication).
+   The 13 records of src/materials.rs follow the layout of its data files (formula numbers,
+   coefficient order C1, C2, ...). Please cite: M. N. Polyanskiy, Refractiveindex.info
+   database of optical constants, Sci. Data 11, 94 (2024), doi:10.1038/s41597-023-02898-2,
+   and the paper of each record (field `references`). The coefficients come from the papers
+   named there; they were typed from memory by the seed author and are checked against the
+   CC0 files before the first publish (PLAN.md, section "Data"). No manufacturer datasheet
+   (the "specs" shelf) is embedded.
+
+2. The dispersion and permittivity models (Sellmeier, Cauchy, Conrady, Herzberger, the
+   refractiveindex.info formulas 1 to 9, Drude, Lorentz, Drude-Lorentz and Brendel-Bormann
+   in the form of Rakic et al. 1998) and the SI defining constants h, c and e, as the seed
+   author recalls the general forms. No book or paper was read for the seed (every citation
+   is read: none).
+
+3. mpmath (Python package), version 1.4.1, BSD-3-Clause
+   Used only to compute the oracle values of the fixtures. No code of it is in this
+   repository; the generator imports it.
+
+4. numpy (Python package), version 2.5.5, BSD-3-Clause, and scipy (Python package), version
+   1.18.1, BSD-3-Clause
+   Called only by the generator for the route X values (numpy float64 and complex128 forms,
+   scipy.special.wofz, scipy.constants). Their source code was not read.
+
+5. libm (Rust crate), the only dependency, MIT OR Apache-2.0 (its own licence files ship with
+   the crate).
+
+==== mie ====
+
+ricemath-mie
+Copyright (c) 2026 Kevin J. Rice
+Licensed under MIT OR Apache-2.0 (see LICENSE-MIT and LICENSE-APACHE).
+
+Third-party material used to design and check this crate. No third-party code is in this
+repository: the Rust code is written new from the mathematical relations.
+
+1. The formulas are the Mie series of a homogeneous sphere, the recurrences of the
+   Riccati-Bessel functions and the Rayleigh limit, as the textbooks give them. No text
+   source was read for the seed. The plan of the crate names Wiscombe (1980) and the Python
+   package miepython (MIT) as sources; both are cited in spec/*.yaml as not read, and no
+   miepython or MIEV0 code was read or copied.
+
+2. mpmath (Python package), version 1.3.0, BSD-3-Clause
+   Used only to compute the oracle values of the fixtures (routes O and S). No code of it is
+   in this repository; the generator imports it.
+
+3. numpy (Python package), version 2.3.5, BSD-3-Clause
+   Used only by the generator, for the route X values and for the float64 and float32
+   mirror of the methods that sets the tolerance factors of the fixtures. No code of it is
+   in this repository.
+
+4. scipy (Python package), version 1.16.3, BSD-3-Clause
+   Used only for the route X values (scipy.special.spherical_jn and spherical_yn). No code
+   of it is in this repository; its source was not read.
+
+5. libm (Rust crate), the only dependency, MIT OR Apache-2.0 (its own licence files ship with
+   the crate).
+
+==== nbody ====
+
+ricemath-nbody
+Copyright (c) 2026 Kevin J. Rice
+Licensed under MIT OR Apache-2.0 (see LICENSE-MIT and LICENSE-APACHE).
+
+Third-party material used to design and check this crate. No third-party code is in this
+repository: the Rust code is written new from the mathematical relations.
+
+1. The formulas are the Newtonian point-mass relations (the pair force with Plummer
+   softening, its potential, momentum, angular momentum, the center of mass, Jacobi
+   coordinates) and the splitting and triple-jump composition of symplectic integrators, as
+   the literature gives them. No text source was read for the seed. The specs cite the paper
+   of Yoshida (1990) and the paper of Rein and Spiegel (2015) named by the plan as not read.
+   No code of an N-body package was read or copied; REBOUND (GPL-3.0) is on the denylist.
+
+2. mpmath (Python package), version 1.4.1, BSD-3-Clause
+   Used only to compute the oracle values of the fixtures (routes O and S). No code of it is
+   in this repository; the generator imports it.
+
+3. numpy (Python package), version 2.5.5, BSD-3-Clause
+   Used only by the generator, for route X values and the float model of the stated
+   operations. No code of it is in this repository.
+
+4. scipy (Python package), version 1.18.1, BSD-3-Clause
+   Used only for route X values (scipy.integrate.solve_ivp). No code of it is in this
+   repository; its source was not read.
+
+5. libm (Rust crate), the only dependency, MIT OR Apache-2.0 (its own licence files ship with
+   the crate).
+
+==== optim_small ====
+
+ricemath-optim-small
+Copyright (c) 2026 Kevin J. Rice
+Licensed under MIT OR Apache-2.0 (see LICENSE-MIT and LICENSE-APACHE).
+
+Third-party material used to design and check this crate. No third-party code is in this
+repository: the Rust code is written new from the mathematics.
+
+1. The methods are golden-section search, Brent's method for a minimum, a downhill bracket
+   search, the Nelder-Mead simplex method, Powell's direction-set method, the Cholesky
+   factorization, finite differences, the Levenberg-Marquardt method with the gain-ratio
+   damping rule and the linearized covariance of least-squares estimates. No text source was
+   read for the seed; the specs cite the papers and books with `read: none`.
+
+2. The plan of the crate names the Rust crate argmin (MIT OR Apache-2.0) for an overlap
+   check. No code of it, of scipy.optimize, of MINPACK or of netlib was read or copied.
+
+3. mpmath (Python package), version 1.4.1, BSD-3-Clause
+   Used only to compute the oracle values of the fixtures (routes O and S). No code of it is
+   in this repository; the generator imports it.
+
+4. numpy (Python package), version 2.5.5, BSD-3-Clause
+   Used only by the generator: the float64 and float32 mirror of the methods that sets the
+   tolerance factors and evaluation counts of the fixtures, and route X values
+   (numpy.linalg.solve). No code of it is in this repository.
+
+5. scipy (Python package), version 1.18.1, BSD-3-Clause
+   Used only for route X values (scipy.optimize). No code of it is in this repository; its
+   source was not read.
+
+6. libm (Rust crate), the only dependency, MIT OR Apache-2.0 (its own licence files ship with
+   the crate).
+
+==== orbit ====
+
+ricemath-orbit
+Copyright (c) 2026 Kevin J. Rice
+Licensed under MIT OR Apache-2.0 (see LICENSE-MIT and LICENSE-APACHE).
+
+Third-party material used to design and check this crate. No third-party code is in this
+repository: the Rust code is written new from the mathematical relations.
+
+1. The formulas are the relations of the two-body problem (conic orbits, Kepler's equation,
+   the universal variable, the f and g functions, vis-viva, the first-order J2 rates) as the
+   astrodynamics textbooks give them. No text source was read for the seed. The plan of the
+   crate names the book of Vallado, Fundamentals of Astrodynamics and Applications, the
+   Lambert paper of Izzo (2015) and the Python package poliastro (MIT) as sources; they are
+   cited in spec/*.yaml as not read, and no poliastro code was read or copied.
+
+2. mpmath (Python package), version 1.4.1, BSD-3-Clause
+   Used only to compute the oracle values of the fixtures (routes O and S). No code of it is
+   in this repository; the generator imports it.
+
+3. numpy (Python package), version 2.5.5, BSD-3-Clause
+   Used only by the generator, for the route X values (float64 of the textbook forms). No
+   code of it is in this repository.
+
+4. scipy (Python package), version 1.18.1, BSD-3-Clause
+   Used only for route X values (scipy.optimize.brentq for the equations, scipy.integrate.
+   solve_ivp for the propagation). No code of it is in this repository; its source was not
+   read.
+
+5. libm (Rust crate), the only dependency, MIT OR Apache-2.0 (its own licence files ship with
+   the crate).
+
+==== padic ====
+
+ricemath-padic
+Copyright (c) 2026 Kevin J. Rice
+Licensed under MIT OR Apache-2.0 (see LICENSE-MIT and LICENSE-APACHE).
+
+Third-party material used to design and check this crate. No third-party code is in this
+repository: the Rust code is written new from the mathematical definitions.
+
+1. The formulas are the definitions of p-adic numbers and functions as the textbooks give them
+   (valuations, Legendre's formula, Kummer's theorem, Hensel's lemma, Newton's method, the
+   Tonelli-Shanks method, the logarithm and exponential series, Morita's gamma, rational
+   reconstruction). No text source was read for the seed: the sources are cited in spec/*.yaml as
+   not read.
+
+2. sympy (Python package), version 1.14.0, BSD-3-Clause
+   Used only by the fixture generator, for route X values (multiplicity, factorial, binomial,
+   mod_inverse, sqrt_mod, nthroot_mod, polynomial_congruence, digits, isprime, prevprime).
+
+3. mpmath (Python package), version 1.3.0, BSD-3-Clause
+   Imported by sympy; its version is recorded in the fixture header. Not called directly.
+
+==== paraxial ====
+
+ricemath-paraxial
+Copyright (c) 2026 Kevin J. Rice
+Licensed under MIT OR Apache-2.0 (see LICENSE-MIT and LICENSE-APACHE).
+
+Third-party material used to design and check this crate. No third-party code is in this
+repository: the Rust code is written new from the mathematical relations.
+
+1. The formulas are textbook relations of paraxial optics: ray transfer matrices, the Gaussian
+   beam and its q parameter, the two-mirror resonator, the lensmaker relation, the cardinal points
+   and the Seidel surface sums. No text source was read for the seed; each is cited in spec/*.yaml
+   as not read (the books of A. E. Siegman, M. Born and E. Wolf, W. T. Welford, and the paper of
+   H. Kogelnik and T. Li).
+
+2. mpmath (Python package), version 1.4.1, BSD-3-Clause
+   Used only to compute the oracle values of the fixtures (routes O and S). No code of it is in
+   this repository; the generator imports it.
+
+3. numpy (Python package), version 2.5.5, BSD-3-Clause
+   Used only by the generator, for route X values and for the float64 and float32 mirror of the
+   methods that sets the tolerance factors of the fixtures. No code of it is in this repository.
+
+4. libm (Rust crate), the only dependency, MIT OR Apache-2.0 (its own licence files ship with
+   the crate).
+
+==== phys_stats ====
+
+ricemath-phys-stats
+Copyright (c) 2026 Kevin J. Rice
+Licensed under MIT OR Apache-2.0 (see LICENSE-MIT and LICENSE-APACHE).
+
+Third-party material used to design and check this crate. No third-party code is in this
+repository: the Rust code is written new from the mathematical relations.
+
+1. The formulas are the Poisson and normal distributions, the likelihood ratio of counting
+   experiments and its asymptotic laws, the Feldman-Cousins ordering rule, the CLs ratio, the
+   on/off likelihood and the up-crossing bound of the look-elsewhere effect, as the literature
+   gives them. No text source was read for the seed. The specs cite the papers that the plan
+   names (Feldman and Cousins 1998; Cowan, Cranmer, Gross and Vitells 2011) and others as not
+   read. No code of a statistics package was read or copied.
+
+2. mpmath (Python package), version 1.4.1, BSD-3-Clause
+   Used only to compute the oracle values of the fixtures (routes O and S). No code of it is
+   in this repository; the generator imports it.
+
+3. numpy (Python package), version 2.5.5, BSD-3-Clause
+   Used only by the generator, for route X values and the float model of the stated
+   operations. No code of it is in this repository.
+
+4. scipy (Python package), version 1.18.1, BSD-3-Clause
+   Used only for route X values (scipy.stats, scipy.optimize.brentq). No code of it is in this
+   repository; its source was not read.
+
+5. libm (Rust crate), the only dependency, MIT OR Apache-2.0 (its own licence files ship with
+   the crate).
+
+==== plates_shells ====
+
+ricemath-plates-shells
+Copyright (c) 2026 Kevin J. Rice
+Licensed under MIT OR Apache-2.0 (see LICENSE-MIT and LICENSE-APACHE).
+
+Third-party material used to design and check this crate. No third-party code is in this
+repository: the Rust code is written new from the mathematics.
+
+1. The methods are the textbook relations of Kirchhoff thin-plate theory and of the membrane
+   and edge-bending theory of thin shells of revolution: the axisymmetric plate equation and its
+   general solution, the Navier double sine series, the Levy single series, the equilibrium of a
+   shell cap and the Laplace equation of a membrane, and the decaying solution of a long
+   cylinder under edge loads. No text source was read for the seed; the specs cite the book of
+   Timoshenko and Woinowsky-Krieger with `read: none`.
+
+2. No code of another plate, shell or finite element program was read or copied. No content of a
+   design code (factors, clauses, tables) is in this repository.
+
+3. mpmath (Python package), version 1.4.1, BSD-3-Clause
+   Used only to compute the oracle values of the fixtures (routes O and S). No code of it is in
+   this repository; the generator imports it.
+
+4. numpy (Python package), version 2.5.5, BSD-3-Clause
+   Used only by the generator: the float64 and float32 mirror of the methods that sets the
+   tolerance factors of the fixtures, and the route X values of the Navier series. No code of it
+   is in this repository.
+
+5. libm (Rust crate), the only dependency, MIT OR Apache-2.0 (its own licence files ship with
+   the crate).
+
+==== psychro ====
+
+ricemath-psychro
+Copyright (c) 2026 Kevin J. Rice
+Licensed under MIT OR Apache-2.0 (see LICENSE-MIT and LICENSE-APACHE).
+
+This repository holds function specifications and test fixtures that were made with the help
+of the following third-party material. Their notices are kept here as their licences require.
+
+1. PsychroLib
+   Repository:  https://github.com/psychrometrics/psychrolib
+   Commit:      3066345dc8cf91bf59134147cf917f982c1fce13 (2023-01-06, latest on master when read)
+   Licence:     MIT (file LICENSE.txt at that commit)
+   Used for:    function names and signatures, constants, equation locators (as cited by the
+                source code), the test values in tests/test_psychrolib_si.py and
+                tests/test_psychrolib_ip.py (fixture route T), and its computed values
+                (fixture route X). No PsychroLib source file is copied into this repository.
+   The notice of PsychroLib, quoted as the licence requires:
+
+     The MIT License (MIT)
+
+     Copyright (c) 2018-2020 The PsychroLib Contributors.
+
+     Permission is hereby granted, free of charge, to any person obtaining a copy
+     of this software and associated documentation files (the "Software"), to deal
+     in the Software without restriction, including without limitation the rights
+     to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+     copies of the Software, and to permit persons to whom the Software is
+     furnished to do so, subject to the following conditions:
+
+     The above copyright notice and this permission notice shall be included in
+     all copies or substantial portions of the Software.
+
+     THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+     IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+     FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+     AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+     LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+     OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+     THE SOFTWARE.
+
+2. ASHRAE Handbook - Fundamentals
+   PsychroLib states in its module header and README:
+     "Copyright (c) 2017 ASHRAE Handbook - Fundamentals for ASHRAE equations and coefficients."
+   The equations and coefficients used here come from that handbook, through PsychroLib.
+   This repository does not copy handbook text, tables or figures. The table values in the
+   fixtures are the ones that PsychroLib already publishes in its MIT-licensed tests. The name
+   "ASHRAE" names a source only. It is not a product name and it does not mean approval.
+   The ASHRAE Handbook was NOT read while writing these specs (see PROVENANCE.md).
+
+3. CoolProp (fixture route M, only if the fixtures in tests/fixtures/coolprop exist)
+   https://github.com/CoolProp/CoolProp, MIT licence. Used as a program that produced
+   reference numbers. No CoolProp source is copied here.
+
+==== qmc ====
+
+ricemath-qmc
+Copyright (c) 2026 Kevin J. Rice
+Licensed under MIT OR Apache-2.0 (see LICENSE-MIT and LICENSE-APACHE).
+
+Third-party material used to design and check this crate. No third-party code is in this
+repository: the Rust code is written new from the mathematical definitions in PLAN.md.
+
+1. The definitions (radical inverse, Halton, Hammersley, lattice rules, Sobol points, nested
+   scrambling, the discrepancies) are those of the quasi-Monte Carlo literature. No text
+   source was read for the seed; spec/*.yaml cite the authors with read: none. The scrambling
+   rules (affine digit permutation, hash-based nested scrambling) and the Sobol direction
+   numbers are this crate's own definitions. The direction numbers of Joe and Kuo are not
+   used and were not read.
+
+2. The constants of mix64 are those of the output step of SplitMix64 (Steele, Lea and Flood,
+   2014) as they are commonly given; no source was read.
+
+3. mpmath (Python package), version 1.3.0, BSD-3-Clause
+   Used only to compute the oracle values of the discrepancy fixtures (route O). No code of
+   it is in this repository; the generator imports it.
+
+4. scipy (Python package), version 1.16.3, BSD-3-Clause
+   Used only to compute the reference values of route X (scipy.stats.qmc: Halton, Sobol,
+   discrepancy). No code of it is in this repository; its source was not read.
+
+5. numpy (Python package), version 2.3.5, BSD-3-Clause
+   Used only by the generator: a second implementation of the hash-based scrambling in
+   uint64, and the float mirror that sets the tolerance factors of the discrepancy rows. No
+   code of it is in this repository.
+
+==== quad ====
+
+ricemath-quad
+Copyright (c) 2026 Kevin J. Rice
+Licensed under MIT OR Apache-2.0 (see LICENSE-MIT and LICENSE-APACHE).
+
+Third-party material used to design and check this crate. Notices are kept as the licences require.
+
+1. QUADPACK (Fortran 77 library) by Robert Piessens, Elise de Doncker-Kapenga,
+   Christoph W. Ueberhuber and David K. Kahaner, from netlib (https://netlib.org/quadpack/)
+   Licence:     public domain (the files carry no licence or copyright text)
+   Used for:    the algorithms of qag, qags, qagi and the epsilon algorithm, the rules dqk15
+                to dqk61 and dqk15i (the order of operations and the error estimate), and
+                the check of the generated node tables against the data statements.
+                No Fortran file is copied into this repository; the Rust code is written new.
+   Files read (downloaded 2026-11-29), sha256:
+     dqag.f      625267148a1282a43ae348282cd8ff2bc794103eef4ed02c6e6f296a097d6809
+     dqage.f     1a66c327d0f5614149561e682809aed23c0e047c60d25d598b2596ded8ab27bd
+     dqagi.f     b95b73b8e101efd13ff4f815538eb5ce22ccccdb9f5f9aa3781de8059949d85f
+     dqagie.f    7cf2ff5c185ddeb930eb106f91e4a19fd0f49fcee9c113da7af621f152be75b2
+     dqags.f     53642bc1c5a0d83a3d2f4ce4d05355ceb6198ea4ae86dab3ddb532a4c671490c
+     dqagse.f    6d1c3ae36964cfd904a5bc5282f4c87431ed2a1fa4531dc25be9ae8041aaecac
+     dqelg.f     1a0cdbaed8ab0b95c56e50e8359ee48282030b178330819b8907f021819923c4
+     dqk15.f     471664a145516508ce6147f1a425d7d3d7f3afe50fd9584ffff020749f534276
+     dqk15i.f    3998968b2c246fa2c5157121b274464969dcfb2b30d6000b8d5680297ab1a65d
+     dqk21.f     4f89799878f42504549e952bf999d5e80e5253096a77dfe074f6353a92cceed7
+     dqk31.f     72017e6f65cd3ee9b49ed067962fd0254d077fa735821929aa46cdba30b75e9d
+     dqk41.f     3cc35dfb473cd7ccd7525307a698bfab99f4e3c509f541fa7afe706e80e92489
+     dqk51.f     a0ff6ad1b7cf30a4454494ed9fc1eddfefdb8fa12e8f0d8c173444616b13b55c
+     dqk61.f     39decfe58e8892e38e58827335306b0ebbf04d6fb4d701f68edbac8857ee0f72
+     dqpsrt.f    5ca2446ce3cfedd1f222fed695c4985cfd034d0586f55da7da2d7342c7fcfcd4
+
+2. scipy (Python package), version 1.16.3, BSD-3-Clause
+   Used for:    computed values in the fixtures (route X: integrate.quad, integrate.tanhsinh,
+                integrate.trapezoid, integrate.simpson) and the even-n rule of
+                integrate.simpson (scipy/integrate/_quadrature.py, read for the formula).
+                No code of it is in this repository; the generator imports it.
+
+3. mpmath (Python package), version 1.3.0, BSD-3-Clause
+   Used only to compute the node tables and the oracle values of the fixtures (route O).
+   No code of it is in this repository; the generator imports it.
+
+4. numpy (Python package), version 2.3.5, BSD-3-Clause
+   Used only by the generator (float64 and float32 arithmetic). No code of it is in this
+   repository.
+
+5. libm (Rust crate), the only dependency, MIT OR Apache-2.0 (its own licence files ship with
+   the crate).
+
+==== sampling ====
+
+ricemath-sampling
+Copyright (c) 2026 Kevin J. Rice
+Licensed under MIT OR Apache-2.0 (see LICENSE-MIT and LICENSE-APACHE).
+
+Third-party material used to design and check this crate. No third-party code is in this
+repository: the Rust code is written new from the mathematical relations.
+
+1. The methods are the published sampling methods that the specs cite (inversion of the
+   distribution function, the ziggurat method, exponential rejection for the normal tail,
+   the gamma method of Marsaglia and Tsang, the alias method, Floyd's subset method,
+   reservoir sampling, weighted reservoir keys, Latin hypercube sampling). No paper was
+   read for the seed: spec/*.yaml cites them as not read.
+
+2. mpmath (Python package), version 1.3.0, BSD-3-Clause
+   Used only to compute the oracle values of the fixtures and the ziggurat table (routes O
+   and S). No code of it is in this repository; the generator imports it.
+
+3. numpy (Python package), version 2.3.5, BSD-3-Clause
+   Used only by the generator, for the float64 and float32 mirror of the methods (route X
+   values and the tolerance factors of the fixtures). No code of it is in this repository.
+
+4. scipy (Python package), version 1.16.3, BSD-3-Clause
+   Called only for route X values (scipy.stats ppf and isf) and the distribution functions
+   of the distribution tests of route S. Its source was not read and no code of it is in
+   this repository.
+
+5. libm (Rust crate), the only dependency, MIT OR Apache-2.0 (its own licence files ship with
+   the crate).
+
+==== sections ====
+
+ricemath-sections
+Copyright (c) 2026 Kevin J. Rice
+Licensed under MIT OR Apache-2.0 (see LICENSE-MIT and LICENSE-APACHE).
+
+Third-party material used to check this crate. No third-party code or text is in this repository.
+
+1. mpmath (Python package), version 1.3.0, BSD-3-Clause
+   Used only to compute the reference values of the fixtures (routes O and S). No code of it
+   is in this repository; the generator imports it.
+
+2. numpy (Python package), version 2.3.5, BSD-3-Clause
+   Used only by the generator: the float64 and float32 evaluation of the formulas (the
+   tolerance factor k of the fixtures) and the coarse polygon check (route X). No code of it
+   is in this repository.
+
+3. libm (Rust crate), the only dependency, MIT OR Apache-2.0 (its own licence files ship with
+   the crate).
+
+The formulas are textbook mechanics of materials and Green's theorem. No source text was read
+for this repository, no table of commercial shapes is copied, and no code of another section
+library was read (see PROVENANCE.md).
+
+==== sequences ====
+
+ricemath-sequences
+Copyright (c) 2026 Kevin J. Rice
+Licensed under MIT OR Apache-2.0 (see LICENSE-MIT and LICENSE-APACHE).
+
+Third-party material used to design and check this crate. No third-party code or data is in
+this repository: the Rust code is written new from the mathematical definitions.
+
+1. The algorithms are the definitions, recurrences and generating functions of the sequences,
+   Massey's algorithm (1969), Fiduccia's method for linear recurrences (1985), the strong
+   probable-prime test and Pollard's rho method, as the textbooks give them. No text source
+   was read for the seed.
+
+2. The On-Line Encyclopedia of Integer Sequences (OEIS), CC BY-SA 4.0. Its A-numbers are named
+   in the documentation as references only. No OEIS data, b-file, text, formula or program is
+   in this repository or was used to make the test values.
+
+3. sympy (Python package), version 1.14.0, BSD-3-Clause
+   Used only by the fixture generator, to compute the reference values of route X and, for
+   some functions, route S. No code of it is in this repository; its source was not read.
+
+4. The Python standard library (math, fractions) computes routes O and S of the fixtures.
+
+==== sky ====
+
+ricemath-sky
+Copyright (c) 2026 Kevin J. Rice
+Licensed under MIT OR Apache-2.0 (see LICENSE-MIT and LICENSE-APACHE).
+
+Third-party material used to design and check this crate. No third-party code is in this
+repository: the Rust code is written new from the stated series and formulas.
+
+1. The formulas are the series and expressions of practical astronomy as the textbooks give
+   them (a short solar series, a truncated lunar series, the IAU 1980 obliquity, the IAU
+   1982 sidereal time, a four-term nutation, the refraction formulas of Bennett and of
+   Saemundsson, and polynomial expressions for delta T). No text source was read for the
+   seed: the coefficients were written in the seed session and are stated in the stub docs
+   and in src/ as the model of the crate. The plan names Astronomy Engine (MIT) as a source;
+   it was not installed, and no code or test data of it was read or copied.
+
+2. mpmath (Python package), version 1.3.0, BSD-3-Clause
+   Used only to compute the oracle values of the fixtures (routes O and S). No code of it is
+   in this repository; the generator imports it.
+
+3. numpy (Python package), version 2.3.5, BSD-3-Clause
+   Used only by the generator, for the route X values (float64 of the textbook forms and a
+   float64 mirror of the solar method). No code of it is in this repository.
+
+4. libm (Rust crate), the only dependency, MIT OR Apache-2.0 (its own licence files ship with
+   the crate).
+
+==== solar ====
+
+ricemath-solar
+Copyright (c) 2026 Kevin J. Rice
+Licensed under MIT OR Apache-2.0 (see LICENSE-MIT and LICENSE-APACHE).
+
+Third-party material used to design and check this crate. No third-party code is in this
+repository: the Rust code is written new from the mathematical relations.
+
+1. The solar position algorithm (SPA) of I. Reda and A. Andreas, Solar Energy 76 (2004). The
+   paper was not read for the seed (it was not on the machine of the seed session). Its
+   periodic term tables are in tools/oracle/spa_terms.py, written from memory and checked by
+   values against item 4. The NREL C code of the SPA was not read, run or copied.
+
+2. The clear-sky, decomposition, transposition, incidence angle and temperature models of
+   Haurwitz; Ineichen and Perez; Erbs, Klein and Duffie; Hay and Davies; Martin and Ruiz; the
+   Fresnel and Beer-Lambert relations; King, Boyson and Kratochvil (Sandia); Faiman; and the
+   PVsyst thermal model, as the solar energy literature gives them. No text of them was read
+   for the seed; spec/*.yaml cites each with read: none. The source of pvlib-python was not
+   read (pvlib is not installed where the fixtures were made).
+
+3. mpmath (Python package), version 1.4.1, BSD-3-Clause
+   Used only to compute the oracle values of the fixtures (routes O and S). No code of it is
+   in this repository; the generator imports it.
+
+4. fluids (Python package), version 1.3.1, MIT
+   Its solar position functions (fluids.optional.spa) were called for the route X values of
+   the solar position fixtures. Its source was not read. No code of it is in this repository.
+
+5. numpy (Python package), version 2.5.5, BSD-3-Clause
+   Used only by the generator, for route X values of the other functions and for the float64
+   and float32 mirror of the methods that sets the tolerance factors. No code of it is in
+   this repository.
+
+6. libm (Rust crate), the only dependency, MIT OR Apache-2.0 (its own licence files ship with
+   the crate).
+
+==== stability ====
+
+ricemath-stability
+Copyright (c) 2026 Kevin J. Rice
+Licensed under MIT OR Apache-2.0 (see LICENSE-MIT and LICENSE-APACHE).
+
+Third-party material used to design and check this crate. No third-party code is in this
+repository: the Rust code is written new from the mathematics.
+
+1. The methods are the textbook relations of elastic stability: the Euler load, the secant
+   formula, the Johnson parabola and the Rankine-Gordon formula, the alignment chart equations
+   of a restrained column, the torsional and flexural-torsional buckling equations, the elastic
+   lateral-torsional buckling moment, the buckling coefficient of a simply supported plate and
+   the moment amplification of a beam-column. No text source was read for the seed; the specs
+   cite the books of Timoshenko and Gere and of Timoshenko and Woinowsky-Krieger with
+   `read: none`.
+
+2. No design code (AISC, ACI, Eurocode, ASCE 7, ISO) was read or used: the crate holds no factor,
+   clause or table of a design standard (owner decision D13).
+
+3. No code of PyNite, OpenSees or another structural program was read or copied.
+
+4. mpmath (Python package), version 1.4.1, BSD-3-Clause
+   Used only to compute the oracle values of the fixtures (routes O and S). No code of it is
+   in this repository; the generator imports it.
+
+5. numpy (Python package), version 2.5.5, BSD-3-Clause
+   Used only by the generator: the float64 and float32 mirror of the methods that sets the
+   tolerance factors of the fixtures, and route X values. No code of it is in this repository.
+
+6. scipy (Python package), version 1.18.1, BSD-3-Clause
+   Used only for route X values (scipy.optimize.brentq). No code of it is in this repository;
+   its source was not read.
+
+7. libm (Rust crate), the only dependency, MIT OR Apache-2.0 (its own licence files ship with
+   the crate).
+
+==== steam ====
+
+ricemath-steam
+Copyright (c) 2026 Kevin J. Rice
+Licensed under MIT OR Apache-2.0 (see LICENSE-MIT and LICENSE-APACHE).
+
+Third-party material used to design and check this crate. No third-party code is in this
+repository: the Rust code is written new from the equations.
+
+1. The equations, coefficients and verification values of the IAPWS releases: IAPWS-IF97
+   (R7-97(2012)), the viscosity (R12-08), the thermal conductivity (R15-11) and the surface
+   tension (R1-76(2014)), as the seed author recalls them. The releases are free documents of
+   the International Association for the Properties of Water and Steam. No release was read
+   for the seed (every citation is read: none). The recalled coefficients and the recalled
+   verification values agree to the printed digits (97 values).
+
+2. mpmath (Python package), version 1.4.1, BSD-3-Clause
+   Used only to compute the oracle values of the fixtures (routes O and S). No code of it is
+   in this repository; the generator imports it.
+
+3. numpy (Python package), version 2.5.5, BSD-3-Clause
+   Used only by the generator, for the float mirror of the methods that sets the tolerance
+   factors of the fixtures. No code of it is in this repository.
+
+4. libm (Rust crate), the only dependency, MIT OR Apache-2.0 (its own licence files ship with
+   the crate).
+
+==== teos10 ====
+
+ricemath-teos10
+Copyright (c) 2026 Kevin J. Rice
+Licensed under MIT OR Apache-2.0 (see LICENSE-MIT and LICENSE-APACHE).
+
+Third-party material used to design and check this crate. No third-party code is in this
+repository: the Rust code is written new from the mathematical definitions of TEOS-10.
+
+1. The Gibbs functions of TEOS-10: the IAPWS releases IAPWS-08 (seawater), IAPWS-09 (the
+   polynomial Gibbs function of liquid water for oceanographic use) and IAPWS-06 (ice Ih), and
+   the TEOS-10 manual (IOC, SCOR and IAPSO, 2010). No text of them was read for the seed: the
+   coefficients were written from memory and checked against the values of the gsw package
+   (PROVENANCE.md). The coefficients are published numbers of these standards.
+
+2. gsw (Python package, the TEOS-10 Gibbs SeaWater toolbox), version 3.6.23, BSD-3-Clause
+   (package metadata). Run unmodified, only to compute the route X values of the fixtures and
+   to check the coefficients. Its source was not read; no code of it is in this repository.
+   The source of GSW-C was not read (its licence forbids modification).
+
+3. mpmath (Python package), version 1.4.1, BSD-3-Clause
+   Used only to compute the oracle values of the fixtures (routes O and S). No code of it is
+   in this repository; the generator imports it.
+
+4. numpy (Python package), version 2.5.5, BSD-3-Clause
+   Used only by the generator (float32 rounding of the inputs, gsw arguments). No code of it
+   is in this repository.
+
+5. libm (Rust crate), the only dependency, MIT OR Apache-2.0 (its own licence files ship with
+   the crate).
+
+==== thinfilm ====
+
+ricemath-thinfilm
+Copyright (c) 2026 Kevin J. Rice
+Licensed under MIT OR Apache-2.0 (see LICENSE-MIT and LICENSE-APACHE).
+
+Third-party material used to design and check this crate. No third-party code is in this
+repository: the Rust code is written new from the mathematical relations.
+
+1. The formulas are textbook relations of the optics of stratified media (Snell's law, the
+   Fresnel coefficients, the Airy formula, the matrix method of Abeles, the incoherent sum of
+   multiple reflections, the two-phase model of ellipsometry, quarter-wave stacks) and the
+   colorimetric equations of the CIE (tristimulus sums, chromaticity, CIELAB). No text source
+   was read for the seed; each is cited in spec/*.yaml as not read. No table of the CIE
+   (colour-matching functions, illuminants) is in this repository: the caller gives them.
+
+2. tmm (Python package, S. J. Byrnes), MIT licence (plan licence check)
+   Named by the plan as prior art. Not installed, not run and not read; no code of it is in
+   this repository.
+
+3. mpmath (Python package), version 1.4.1, BSD-3-Clause
+   Used only to compute the oracle values of the fixtures (routes O and S). No code of it is in
+   this repository; the generator imports it.
+
+4. numpy (Python package), version 2.5.5, BSD-3-Clause
+   Used only by the generator, for route X values and for the float64 and float32 mirror of the
+   methods that sets the tolerance factors of the fixtures. No code of it is in this repository.
+
+5. libm (Rust crate), the only dependency, MIT OR Apache-2.0 (its own licence files ship with
+   the crate).
+
+==== uncertain ====
+
+ricemath-uncertain
+Copyright (c) 2026 Kevin J. Rice
+Licensed under MIT OR Apache-2.0 (see LICENSE-MIT and LICENSE-APACHE).
+
+Third-party material used to design and check this crate. Notices are kept as the licences require.
+
+1. uncertainties (Python package)
+   Repository:  https://github.com/lmfit/uncertainties
+   Tag:         3.2.4 (commit 3045fe423e6d4e8f3f9d4baaa86dfa2376591c70)
+   Licence:     BSD-3-Clause (file LICENSE.txt at that tag)
+   Used for:    the behaviour to match (linear propagation, correlations, derived-variable
+                rules) and computed values for test fixtures (route X). No source file of it
+                is copied into this repository.
+   Its notice, quoted as the licence requires:
+
+     Copyright (c) 2010-2020, Eric O. LEBIGOT (EOL).
+     All rights reserved.
+     
+     Redistribution and use in source and binary forms, with or without modification, are 
+     permitted provided that the following conditions are met:
+     
+         * Redistributions of source code must retain the above copyright notice, this list of 
+     conditions and the following disclaimer.
+         * Redistributions in binary form must reproduce the above copyright notice, this list 
+     of conditions and the following disclaimer in the documentation and/or other materials 
+     provided with the distribution.
+         * The names of its contributors may not be used to endorse or promote products derived 
+     from this software without specific prior written permission.
+     
+     THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS 
+     OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF 
+     MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE 
+     COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, 
+     EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF 
+     SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) 
+     HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR 
+     TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS 
+     SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+2. JCGM 100:2008 (GUM) and JCGM 101:2008 (Monte Carlo supplement)
+   Free documents of the Joint Committee for Guides in Metrology (BIPM). Read for the
+   definitions of standard uncertainty, covariance and the Monte Carlo method. No text is copied.
+
+==== units_glue ====
+
+ricemath-units-glue
+Copyright (c) 2026 Kevin J. Rice
+Licensed under MIT OR Apache-2.0 (see LICENSE-MIT and LICENSE-APACHE).
+
+Third-party material used to design and check this crate. No third-party code is in this
+repository: the Rust code is written new from the definitions.
+
+1. The exact definitions of the SI units and of the non-SI units (SI Brochure, BIPM; NIST
+   Special Publication 811), as the seed author recalls them. No brochure, book or paper was
+   read for the seed (every citation is read: none). No code of a units library (pint,
+   astropy.units, sympy.physics.units, uom or other) was read.
+
+2. mpmath (Python package), version 1.4.1, BSD-3-Clause
+   Used only to compute the oracle values of the fixtures. No code of it is in this
+   repository; the generator imports it.
+
+3. numpy (Python package), version 2.5.5, BSD-3-Clause, and scipy (Python package), version
+   1.18.1, BSD-3-Clause
+   Used only by the generator: the float mirror of the stated method (numpy), and route X
+   (scipy.constants, called for values). Their source code was not read.
+
+4. PyYAML (Python package), version 6.0.3, MIT
+   Used only by tools/glue/gen_signatures.py to read the spec files of other ricemath crates.
+
+5. The spec files of ricemath-psychro, ricemath-fluid-friction and ricemath-ht-hx (same
+   copyright holder), read by tools/glue/gen_signatures.py for the stated argument units.
+
+6. libm (Rust crate), the only dependency, MIT OR Apache-2.0 (its own licence files ship with
+   the crate).
