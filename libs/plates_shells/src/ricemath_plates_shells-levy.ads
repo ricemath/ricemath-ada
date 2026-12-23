@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Levy odd partial sums with exponential ratios that avoid cosh overflow.
 with Interfaces;
 with Ricemath_Plates_Shells.Generic_Float;

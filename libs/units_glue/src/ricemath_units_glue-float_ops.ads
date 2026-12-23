@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Float helpers of the Rust Float trait (src/float.rs) for one real type.
 --  Binary scaling uses the Ada Scaling attribute.
 

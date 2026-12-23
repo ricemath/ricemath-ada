@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Teos10.Numerics.Gibbs;
 with Ricemath_Teos10.Numerics.Properties;
 

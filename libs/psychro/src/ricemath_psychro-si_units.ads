@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  The SI functions: degC, Pa, kg, m, J. Port of src/si.rs and of the part of
 --  src/system.rs that it calls. Each function returns a Value: a number or an
 --  Error, never an exception. Float arithmetic is outside the proofs.

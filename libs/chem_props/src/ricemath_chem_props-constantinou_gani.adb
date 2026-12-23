@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ada.Numerics.Generic_Elementary_Functions;
 --  SPARK_Mode is Off: correlations use float arithmetic.
 

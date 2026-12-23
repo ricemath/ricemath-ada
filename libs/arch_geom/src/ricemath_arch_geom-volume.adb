@@ -1,3 +1,4 @@
+pragma Ada_2022;
 package body Ricemath_Arch_Geom.Volume is
    --  Float arithmetic and elementary functions need SPARK_Mode Off.
    use F;

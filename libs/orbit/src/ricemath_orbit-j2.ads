@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  First-order J2 secular rates and related periods, the port of src/j2.rs.
 --  An error is a value, not an exception.
 --  SPARK_Mode is Off: float arithmetic and math functions are not proved.

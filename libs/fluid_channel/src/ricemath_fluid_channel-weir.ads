@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Fluid_Channel.Flow;
 --  SPARK_Mode is Off: weir functions use float arithmetic and elementary functions.
 --  Port of src/weir.rs. Use one consistent set of units per call. Cd and angle

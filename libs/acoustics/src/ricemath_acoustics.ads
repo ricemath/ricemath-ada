@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Acoustics functions with checked inputs. Ada port of the Rust crate.
 --  An error is a value, not an exception.
 

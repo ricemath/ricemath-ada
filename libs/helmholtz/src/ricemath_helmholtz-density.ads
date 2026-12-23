@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  The density from (p, T) of src/density.rs: the root of p (T, rho) = p of
 --  the asked phase. P in Pa, T in K, the result in mol/m^3.
 --  Errors, in this order: the fluid, then p and t (finite, > 0).

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ada.Numerics;
 with Ricemath_Aero_Basic.Float_Ops;
 with Ricemath_Aero_Basic.Solve;

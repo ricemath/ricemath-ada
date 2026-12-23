@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Static error texts of the Gibbs-region and conductivity packages.
 private package Ricemath_Steam.Core_Texts with SPARK_Mode => On is
    P_Name : aliased constant String := "p";

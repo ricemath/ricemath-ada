@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Descriptive statistics. Part 1: version, error values and enumerations.
 --  An error is a value, not an exception. Texts equal the Rust Display texts.
 

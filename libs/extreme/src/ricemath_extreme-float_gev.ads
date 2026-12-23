@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Extreme.Gev;
 --  Single precision GEV. Float arithmetic is outside SPARK.
 

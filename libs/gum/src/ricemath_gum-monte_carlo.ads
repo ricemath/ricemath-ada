@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Interfaces;
 
 --  Float arithmetic and special values are outside SPARK proof.

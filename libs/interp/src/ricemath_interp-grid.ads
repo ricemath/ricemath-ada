@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  The grid checks, the interval search and the rule for points outside the
 --  grid. A port of src/grid.rs. Every method checks the grid, then the values,
 --  in the order of its parameters, so the first bad input names the error.

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Pressure differences, wind profiles and the power-law flow of a leaky
 --  envelope. The error rules are those of src/power_law.rs.
 

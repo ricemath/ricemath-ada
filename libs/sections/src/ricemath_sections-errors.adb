@@ -1,3 +1,4 @@
+pragma Ada_2022;
 package body Ricemath_Sections.Errors
   with SPARK_Mode => Off  --  String concatenation: no length proof.
 is

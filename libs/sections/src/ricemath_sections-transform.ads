@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Sections.Types;
 with Ricemath_Sections.Libm;
 

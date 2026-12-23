@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  The float helpers that the public functions use (go/float.go is the guide).
 
 generic

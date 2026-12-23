@@ -1,3 +1,4 @@
+pragma Ada_2022;
 generic
 package Ricemath_Fluid_Network.Minor with SPARK_Mode => Off is
    --  Float arithmetic follows the Rust form in SI units.

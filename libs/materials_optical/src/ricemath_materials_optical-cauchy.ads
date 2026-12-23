@@ -1,3 +1,4 @@
+pragma Ada_2022;
 generic
 package Ricemath_Materials_Optical.Cauchy with
     SPARK_Mode => Off --  Models use floating arithmetic and elementary powers.

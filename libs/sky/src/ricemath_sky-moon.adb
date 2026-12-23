@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Sky.Math;
 with Ricemath_Sky.Time;
 with Ricemath_Sky.Parallax;

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Psychro.Si_Units;
 
 --  Port of src/si32.rs for the functions that Si_Units already ports. The

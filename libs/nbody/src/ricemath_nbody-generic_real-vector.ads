@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Fixed operation order, with no fused multiply-add.
 --  All inputs are unchecked. Nonfinite values propagate without a report.
 

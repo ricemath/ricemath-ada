@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Sampling.Uniform;
 
 --  Inversion samplers of src/inversion.rs. Parameter checks run before any

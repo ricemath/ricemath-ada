@@ -1,3 +1,4 @@
+pragma Ada_2022;
 package body Ricemath_Orbit with SPARK_Mode => On is
 
    function To_Text (S : String) return Text is

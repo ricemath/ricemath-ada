@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Plates_Shells.Generic_Float;
 
 package body Ricemath_Plates_Shells.Annular

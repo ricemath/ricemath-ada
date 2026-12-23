@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Caller coefficients only. No property data is included.
 --  SPARK_Mode is Off: correlations use float arithmetic.
 

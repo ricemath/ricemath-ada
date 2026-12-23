@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Ports of the libm functions that the Rust Float trait calls.
 --  The hypot and hypotf code follows libm 0.2.16 (Cargo.lock), which is
 --  derived from musl libc: Copyright (c) 2005-2020 Rich Felker, and others,

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Energy_Basic.Generic_Power_Law;
 --  Power-law functions for Float.
 

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 generic
 package Ricemath_Nbody.Generic_Real.Stages with
     SPARK_Mode => Off  --  Floating arithmetic is not proved.

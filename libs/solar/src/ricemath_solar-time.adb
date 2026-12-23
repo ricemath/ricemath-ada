@@ -1,3 +1,4 @@
+pragma Ada_2022;
 package body Ricemath_Solar.Time
   with SPARK_Mode => Off --  Models use floating arithmetic and error strings.
 is

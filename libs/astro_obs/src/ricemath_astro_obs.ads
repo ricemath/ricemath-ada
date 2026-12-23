@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Ricemath_Astro_Obs: formulas for astronomical observation.
 --  An error is a value, not an exception.
 

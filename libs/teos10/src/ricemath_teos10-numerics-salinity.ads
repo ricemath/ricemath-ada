@@ -1,3 +1,4 @@
+pragma Ada_2022;
 generic
 package Ricemath_Teos10.Numerics.Salinity with SPARK_Mode => Off is
    --  Float arithmetic is outside SPARK.

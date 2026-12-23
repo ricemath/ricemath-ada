@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Colebrook (1939), via fluids/friction.py; algorithm: src/colebrook.rs.
 
 generic

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Parallax: the observer on the Earth ellipsoid and the topocentric right
 --  ascension and declination of a near body. Angles are in radians. Same
 --  checks and same order as src/parallax.rs.

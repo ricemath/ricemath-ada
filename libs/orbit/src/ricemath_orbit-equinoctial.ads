@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Equinoctial port; SPARK Off: float arithmetic/math are not proved.
 with Ricemath_Orbit.Anomaly, Ricemath_Orbit.Types;
 with Ricemath_Orbit.Classical, Ricemath_Orbit.Kepler;

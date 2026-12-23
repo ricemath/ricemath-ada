@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Primality, the next and the previous prime, the first primes and the n-th prime.
 
 with Ricemath_Sequences.Combinatorial;

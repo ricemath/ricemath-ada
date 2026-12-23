@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Algebras.Errors;
 with Ricemath_Algebras.Signatures;
 

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 package body Ricemath_Fluid_Friction.Generic_Laminar is
    use type Values.Number;
    function Laminar (Re : Values.Number) return Values.Result is

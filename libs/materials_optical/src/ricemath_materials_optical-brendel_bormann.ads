@@ -1,3 +1,4 @@
+pragma Ada_2022;
 generic
 package Ricemath_Materials_Optical.Brendel_Bormann with
     SPARK_Mode => Off --  Floating arithmetic and math functions.

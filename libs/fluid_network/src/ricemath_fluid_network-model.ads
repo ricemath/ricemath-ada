@@ -1,3 +1,4 @@
+pragma Ada_2022;
 generic
 package Ricemath_Fluid_Network.Model with SPARK_Mode => Off is
    --  Float arithmetic follows Rust model checks. SI: lengths and heads in m,

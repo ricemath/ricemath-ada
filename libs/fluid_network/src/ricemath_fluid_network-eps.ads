@@ -1,3 +1,4 @@
+pragma Ada_2022;
 generic
    --  One steady solve of the network (the Rust gga_solve with the loss law
    --  of the model). It writes the junction heads and the pipe flows.

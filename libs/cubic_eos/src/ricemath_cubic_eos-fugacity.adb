@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Cubic_Eos.Eos;
 with Ricemath_Cubic_Eos.Mixing;
 

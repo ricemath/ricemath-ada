@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Ports of sqrt, sqrtf, fma and fmaf.
 --
 --  The fma code follows the generic algorithms of the Rust crate "libm"

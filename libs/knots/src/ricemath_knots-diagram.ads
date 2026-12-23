@@ -1,3 +1,4 @@
+pragma Ada_2022;
 generic
 package Ricemath_Knots.Diagram with SPARK_Mode => On is
    package Integer_Results is new Results (Integer);

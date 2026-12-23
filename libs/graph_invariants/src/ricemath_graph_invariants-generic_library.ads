@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Interfaces;
 
 --  The float part of the library, generic over the real type.

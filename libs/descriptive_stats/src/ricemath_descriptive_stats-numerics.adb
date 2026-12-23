@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Descriptive_Stats.Float_Ops;
 with Ricemath_Descriptive_Stats.Sums;
 

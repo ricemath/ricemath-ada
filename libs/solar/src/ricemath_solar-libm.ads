@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Ports of functions of the Rust libm crate 0.2.16 (the Float trait of
 --  src/float.rs calls them). The Ada library gives other bits, so each
 --  function follows the algorithm of the crate.

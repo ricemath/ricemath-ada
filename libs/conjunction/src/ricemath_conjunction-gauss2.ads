@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  The 2-D Gaussian of the encounter plane (port of src/gauss2.rs).
 
 generic

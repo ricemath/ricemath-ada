@@ -1,3 +1,4 @@
+pragma Ada_2022;
 generic
 package Ricemath_Materials_Optical.Optical with
     SPARK_Mode => Off --  Conversions use floating arithmetic and square roots.

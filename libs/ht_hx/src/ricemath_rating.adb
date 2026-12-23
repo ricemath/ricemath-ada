@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Floats;
 with Ricemath_Flow;
 with Ricemath_Shell_Tube;

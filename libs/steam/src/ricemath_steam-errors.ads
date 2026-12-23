@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  An error is a value, not an exception.
 package Ricemath_Steam.Errors
   with SPARK_Mode => Off  --  access to static text is not SPARK

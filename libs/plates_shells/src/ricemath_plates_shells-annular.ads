@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Annular plates with a free inner edge and an outer support.
 
 generic

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Units_Glue.Algebra, Ricemath_Units_Glue.Signature_Data;
 
 generic

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  SPARK_Mode is Off: the solver uses float arithmetic and IEEE special values.
 package body Ricemath_Fluid_Channel.Solve
   with SPARK_Mode => Off

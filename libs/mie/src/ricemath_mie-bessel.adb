@@ -1,3 +1,4 @@
+pragma Ada_2022;
 package body Ricemath_Mie.Bessel is
 
    function "/" (Left, Right : Complex) return Complex is

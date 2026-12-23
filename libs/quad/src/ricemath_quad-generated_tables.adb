@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Generated from src/generated/tables.rs. Do not edit by hand.
 
 package body Ricemath_Quad.Generated_Tables

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Ricemath_Helmholtz: Ada port of the Rust crate ricemath-helmholtz.
 --  Units are molar SI. An error is a value, not an exception.
 

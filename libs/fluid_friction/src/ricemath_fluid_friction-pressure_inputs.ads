@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Static pressure input names keep error values valid after a call.
 
 package Ricemath_Fluid_Friction.Pressure_Inputs

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Root of the Ada port of the Rust crate ricemath-cosmo.
 --  SPARK_Mode On: this unit has no float arithmetic.
 

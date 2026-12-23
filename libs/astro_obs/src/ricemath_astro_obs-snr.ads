@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  CCD signal to noise and its quadratic inverses. Rates use electrons/time
 --  (sky and dark per pixel), noise electrons rms/pixel, exposure time units.
 

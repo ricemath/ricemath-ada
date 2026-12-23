@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Copyright (c) 2026 Kevin J. Rice. MIT OR Apache-2.0.
 --  Lattice reduction and integer matrix forms for small integer matrices.
 --  All values are dimensionless. Matrices are row-major 64-bit integers.

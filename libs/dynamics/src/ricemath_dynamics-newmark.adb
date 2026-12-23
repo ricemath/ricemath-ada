@@ -1,3 +1,4 @@
+pragma Ada_2022;
 package body Ricemath_Dynamics.Newmark
   with SPARK_Mode => Off  --  time-step float arithmetic
 is

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ada.Containers.Generic_Array_Sort;
 with Ada.Unchecked_Conversion;
 

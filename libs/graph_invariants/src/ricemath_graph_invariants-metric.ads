@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Interfaces;
 
 --  Distance functions on bitset graphs. The checked 64-bit sums are not

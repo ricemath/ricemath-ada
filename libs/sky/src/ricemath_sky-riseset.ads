@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Rise, upper transit and set of any body within one UT1 day. The day is
 --  [jd_ut1_start, jd_ut1_start + 1]. Twenty-five hourly samples bracket the
 --  events, and bisection halves each bracket to 2^-30 day. Two crossings

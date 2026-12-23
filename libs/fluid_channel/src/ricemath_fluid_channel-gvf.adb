@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  SPARK_Mode is Off: GVF uses floating-point arithmetic.
 package body Ricemath_Fluid_Channel.Gvf with SPARK_Mode => Off is
    use Flow;

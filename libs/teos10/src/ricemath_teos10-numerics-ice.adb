@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ada.Numerics.Generic_Elementary_Functions;
 with Ricemath_Teos10.Float64;
 with Ricemath_Teos10.Numerics.Properties;

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 package body Ricemath_Mie.Rayleigh is
    use Kernel;
    package F renames Kernel.F;

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Fixed-margin tests for a two by two table.
 with Interfaces;
 

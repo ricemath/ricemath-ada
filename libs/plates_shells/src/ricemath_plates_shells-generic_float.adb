@@ -1,3 +1,4 @@
+pragma Ada_2022;
 package body Ricemath_Plates_Shells.Generic_Float is
 
    function Exp_M1 (X : Real) return Real is

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 package body Ricemath_Plates_Shells.Membrane
   with SPARK_Mode => Off --  Membrane formulas use floating point arithmetic.
 is

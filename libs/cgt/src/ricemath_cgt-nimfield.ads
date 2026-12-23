@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Nimfield: square root, trace, order and logarithm of nimbers below 2**64,
 --  and product, square, power and inverse below 2**128.
 --  Source of truth: src/nimfield.rs of the Rust crate.

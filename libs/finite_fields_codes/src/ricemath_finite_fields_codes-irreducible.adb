@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Finite_Fields_Codes.Field;
 
 package body Ricemath_Finite_Fields_Codes.Irreducible

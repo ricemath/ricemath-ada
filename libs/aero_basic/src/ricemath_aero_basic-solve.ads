@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Root finding (src/solve.rs defines it; go/solve.go guides).
 
 generic

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Fluid_Channel.Critical;
 with Ricemath_Fluid_Channel.Solve;
 --  SPARK_Mode is Off: shared flow checks and conjugate roots use float arithmetic.

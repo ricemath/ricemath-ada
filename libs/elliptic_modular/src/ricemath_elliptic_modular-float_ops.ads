@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  The float helpers of the Rust Float trait (src/float.rs). Math functions
 --  come from Ada.Numerics.Generic_Elementary_Functions: no libm port. A result
 --  can differ from Rust in the last bits; a test compares within the fixture

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Fluid_Channel.Floats;
 package body Ricemath_Fluid_Channel.Expansion with SPARK_Mode => Off is
    use Flow;

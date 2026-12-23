@@ -1,3 +1,4 @@
+pragma Ada_2022;
 generic
 package Ricemath_Materials_Optical.Forms with
     SPARK_Mode => Off --  Models use floating arithmetic and square roots.

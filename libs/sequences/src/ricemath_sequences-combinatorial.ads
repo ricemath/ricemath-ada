@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Exact counting numbers: binomial, Catalan, Bell and Stirling numbers.
 
 with Ricemath_Sequences.Integers; use Ricemath_Sequences.Integers;

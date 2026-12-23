@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Schroeder energy decay with compensated backward integration.
 
 generic

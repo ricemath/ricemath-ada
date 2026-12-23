@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Nelder-Mead uses IEEE arithmetic outside SPARK.
 
 generic

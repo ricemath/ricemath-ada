@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Energy_Basic.Generic_Infiltration;
 with Ricemath_Energy_Basic.Generic_Monthly;
 --  Infiltration and monthly functions for Long_Float.

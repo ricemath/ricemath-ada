@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Sky.Moon;
 package body Ricemath_Sky.Moon_Events with SPARK_Mode => Off is  --  float math
    package M is new Ricemath_Sky.Moon (Real, Sky);

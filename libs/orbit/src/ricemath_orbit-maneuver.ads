@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Orbit transfers and plane changes, the port of src/maneuver.rs.
 --  An error is a value, not an exception.
 --  SPARK_Mode is Off: float arithmetic and math functions are not proved.

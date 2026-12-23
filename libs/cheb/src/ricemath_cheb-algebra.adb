@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Cheb.Checks; use Ricemath_Cheb.Checks;
 
 package body Ricemath_Cheb.Algebra

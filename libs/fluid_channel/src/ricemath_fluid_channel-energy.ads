@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Fluid_Channel.Flow;
 --  SPARK_Mode is Off: energy functions use float arithmetic and elementary functions.
 generic

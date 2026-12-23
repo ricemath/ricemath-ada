@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ada.Numerics.Generic_Elementary_Functions;
 with Ricemath_Cheb.Checks; use Ricemath_Cheb.Checks;
 with Ricemath_Cheb.Points;

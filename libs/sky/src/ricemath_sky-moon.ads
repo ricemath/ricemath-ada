@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Sky.Types;
 with Ricemath_Sky.Frames;
 generic

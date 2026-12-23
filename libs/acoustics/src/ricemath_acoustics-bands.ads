@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Base-10 fractional-octave bands.
 with Interfaces;
 

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Closed-form beam formulas: a port of the Rust crate ricemath-beams.
 
 package Ricemath_Beams is

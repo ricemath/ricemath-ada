@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Circular arcs: the port of src/arc.rs. Lengths use one unit, areas its
 --  square, angles are radians. An error is a value, not an exception.
 

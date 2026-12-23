@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Threshold tools of the peaks-over-threshold method (float math: no SPARK).
 
 generic

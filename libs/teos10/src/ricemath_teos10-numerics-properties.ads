@@ -1,3 +1,4 @@
+pragma Ada_2022;
 private generic
    with
      function Derivative (Ns, Nt, Np : Natural; SA, T, P : Real) return Real;

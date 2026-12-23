@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Error values and model choices shared by both numeric instances.
 
 package Ricemath_Cubic_Eos

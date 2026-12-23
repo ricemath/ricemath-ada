@@ -1,3 +1,4 @@
+pragma Ada_2022;
 package body Ricemath_Fluid_Fittings.Diffuser
   with SPARK_Mode => Off
 is

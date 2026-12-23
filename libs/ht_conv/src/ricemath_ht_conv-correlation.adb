@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Ht_Conv.Float_Ops;
 
 package body Ricemath_Ht_Conv.Correlation is

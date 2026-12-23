@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ada.Numerics, Ricemath_Orbit.Float_Ops, Ricemath_Orbit.Vector;
 package body Ricemath_Orbit.Lambert with SPARK_Mode => Off is
    package O is new Ricemath_Orbit.Float_Ops (Real);

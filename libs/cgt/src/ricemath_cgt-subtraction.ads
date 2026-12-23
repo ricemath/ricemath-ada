@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Subtraction: Grundy values and period of a subtraction game.
 --  Source of truth: src/subtraction.rs. SPARK_Mode is Off: 128-bit masks.
 

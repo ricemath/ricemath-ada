@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Float arithmetic and special values are outside SPARK proof.
 
 generic

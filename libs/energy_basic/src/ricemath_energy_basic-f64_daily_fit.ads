@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Energy_Basic.Generic_Daily;
 with Ricemath_Energy_Basic.Generic_Fit;
 --  Daily and fit functions for Long_Float.

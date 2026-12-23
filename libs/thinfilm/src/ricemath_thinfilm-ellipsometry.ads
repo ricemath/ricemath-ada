@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Ellipsometry uses dimensionless indices and coefficients. All angles are radians.
 with Ricemath_Thinfilm.Plane_Interface, Ricemath_Thinfilm.Stack;
 

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Helpers with the limit at zero as their own branch (float math: no SPARK).
 
 generic

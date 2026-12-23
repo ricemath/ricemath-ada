@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Fluid_Fittings.Nozzle;
 with Ricemath_Fluid_Fittings.Orifice_Plate;
 

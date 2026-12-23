@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Beams.Floats;
 
 package body Ricemath_Beams.Search is

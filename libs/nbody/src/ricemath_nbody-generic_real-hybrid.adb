@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  The operation order is that of src/hybrid.rs, so that results have the
 --  same bits.
 

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 package body Ricemath_Sections.Plastic is
    use Errors;
    use Geometry;

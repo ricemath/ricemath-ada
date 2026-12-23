@@ -1,3 +1,4 @@
+pragma Ada_2022;
 generic
 package Ricemath_Fluid_Network.Inp with SPARK_Mode => Off is
    --  Unit factors use floating point arithmetic.

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Finite_Fields_Codes.Poly;
 
 package Ricemath_Finite_Fields_Codes.Weights

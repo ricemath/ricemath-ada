@@ -1,3 +1,4 @@
+pragma Ada_2022;
 package body Ricemath_Frame.Diagram is
    function Fail3 (F : Error) return Forces_Results.Result
    is (if F.Kind = Invalid_Input

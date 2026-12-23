@@ -1,3 +1,4 @@
+pragma Ada_2022;
 package body Ricemath_Finite_Fields_Codes.Sqfree
   with SPARK_Mode => Off  --  Large values, out loops.
 is

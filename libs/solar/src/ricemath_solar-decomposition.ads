@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Irradiances are W/m2 and zenith is degrees. Indices have no units.
 --  Invalid_Input: nonfinite inputs or stated domain violations, checked
 --  in signature order. No_Value: nonfinite output, unless stated below.

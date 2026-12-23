@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Interfaces;
 with Ricemath_Chem_Props.Dippr;
 with Ricemath_Chem_Props.Nasa;

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Ancillary equations of src/ancillary.rs: the vapor pressure and the
 --  saturated densities as sums of powers of theta = (t_crit - t) / t_crit.
 --  T and T_Crit are in K, P_Crit in Pa, Rho_Crit in mol/m^3.

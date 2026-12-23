@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Algebras.Real_Types;
 
 package Ricemath_Algebras.Float_Types is new

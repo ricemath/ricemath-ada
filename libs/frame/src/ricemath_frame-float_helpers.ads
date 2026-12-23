@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  The helpers of the Rust Float trait that the functions use.
 
 generic

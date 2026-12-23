@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Ht_Conv.Correlation;
 
 package body Ricemath_Ht_Conv.Annulus is

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Cgt.Dyadic_Ops; use Ricemath_Cgt.Dyadic_Ops;
 
 package body Ricemath_Cgt.Surreal

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Energy_Basic.Generic_Rc1;
 with Ricemath_Energy_Basic.Generic_Rc2;
 --  The rc1 and rc2 functions for Float.

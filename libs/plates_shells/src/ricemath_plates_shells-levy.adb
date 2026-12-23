@@ -1,3 +1,4 @@
+pragma Ada_2022;
 package body Ricemath_Plates_Shells.Levy
   with SPARK_Mode => Off --  Plate series use floating point arithmetic.
 is

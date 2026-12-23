@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Air as an ideal gas: sound speed, density, impedance and wavelength. Port of src/air.rs.
 --  Units: kelvin, pascal, kg/m^3, m/s, rayl. Errors are values (Result), not exceptions.
 

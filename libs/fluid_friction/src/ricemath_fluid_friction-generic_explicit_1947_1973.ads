@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  No_Value includes nonpositive/nonfinite results and math domain errors.
 --  Formulas and behavior: src/explicit_1947_1973.rs.
 

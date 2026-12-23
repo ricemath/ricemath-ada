@@ -1,3 +1,4 @@
+pragma Ada_2022;
 package body Ricemath_Activity.Wilson
   with SPARK_Mode => Off
 is

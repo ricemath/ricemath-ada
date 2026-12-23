@@ -1,3 +1,4 @@
+pragma Ada_2022;
 package body Ricemath_Mie.Phase is
    use Shared.Kernel;
    procedure Evaluate

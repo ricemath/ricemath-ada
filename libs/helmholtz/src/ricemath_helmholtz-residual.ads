@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  The residual part of src/residual.rs: the sums of the power, Gaussian
 --  and non-analytic terms, and alphar. Dens (delta) and Tau are dimensionless.
 --  Errors, in this order: the terms, then delta (finite, >= 0), then tau

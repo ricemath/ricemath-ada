@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Extreme.Gpd_Mle;
 --  The Float instance of the Gpd_Mle API.
 

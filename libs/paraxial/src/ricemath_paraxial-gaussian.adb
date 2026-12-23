@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  IEEE floating arithmetic is outside SPARK.
 
 package body Ricemath_Paraxial.Gaussian

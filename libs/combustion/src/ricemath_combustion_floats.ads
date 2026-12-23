@@ -1,3 +1,4 @@
+pragma Ada_2022;
 generic
    type Real is digits <>;
    --  Native floating point math is outside SPARK.

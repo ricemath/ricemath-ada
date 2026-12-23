@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Graph_Invariants.Generic_Library;
 
 --  The instance for Float. SPARK_Mode is Off in the generic unit.

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  The saturation state at a given temperature, from src/saturation.rs.
 --  T in K, densities in mol/m^3, P in Pa.
 --  Errors, in this order: the fluid, t (finite, > 0, < t_crit), rho_l0

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  The two-node thermal model, air and mass (port of the scalar functions
 --  of src/rc2.rs). two_node_simulate and the slice functions are left for a
 --  continuation row.

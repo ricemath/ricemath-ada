@@ -1,3 +1,4 @@
+pragma Ada_2022;
 generic
 package Ricemath_Dynamics.Harmonic with
     SPARK_Mode => Off  --  float arithmetic and math functions

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Infiltration flows and air change rates. Inputs and results use one
 --  consistent unit system; the error rules are those of src/infiltration.rs.
 

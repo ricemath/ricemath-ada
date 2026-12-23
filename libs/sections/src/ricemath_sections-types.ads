@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  The public structs of the Rust crate, generic over the float type.
 
 generic

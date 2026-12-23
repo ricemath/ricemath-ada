@@ -1,3 +1,4 @@
+pragma Ada_2022;
 generic
    type Value_Type is private;
 package Ricemath_Uncertain.Results with SPARK_Mode => On is

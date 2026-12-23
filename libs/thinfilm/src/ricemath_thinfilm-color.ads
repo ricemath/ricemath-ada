@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Colour of a film: CIE tristimulus values of a spectrum with caller weights, chromaticity,
 --  CIELAB, its inverse, LCh and the colour differences. Port of src/color.rs. The crate holds
 --  no colour-matching table and no illuminant table: the caller gives the weights. Every

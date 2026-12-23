@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Monthly degree days from monthly statistics. Temperatures, sigma and
 --  results use one temperature unit; results are degree days of the month.
 

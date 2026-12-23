@@ -1,3 +1,4 @@
+pragma Ada_2022;
 package body Ricemath_Quad.Generic_Floats is
    function Exp_M1 (X : Real) return Real is
       Term     : Real := X;

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Sections.Types;
 
 package Ricemath_Sections.Types_Long_Float is new

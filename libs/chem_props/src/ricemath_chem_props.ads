@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Chemical property correlations. A port of the Rust crate ricemath-chem-props.
 --  An error is a value, not an exception.
 

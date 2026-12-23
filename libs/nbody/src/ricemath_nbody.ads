@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Ada port of the ricemath-nbody crate (see src/ in the repository).
 --  An error is a value, not an exception.
 

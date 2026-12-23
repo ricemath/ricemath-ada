@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ada.Numerics.Generic_Elementary_Functions;
 with Ricemath_Float_Helpers;
 --  Copyright (c) 2026 Kevin J. Rice

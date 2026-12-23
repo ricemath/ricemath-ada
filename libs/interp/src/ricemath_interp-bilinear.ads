@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Bilinear values and first partials on a rectilinear grid.
 with Ricemath_Interp.Grid;
 

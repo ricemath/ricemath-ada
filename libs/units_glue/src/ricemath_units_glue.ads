@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Ricemath_Units_Glue: the error values and the public constants of the crate.
 --  An error is a value, not an exception. The texts equal the Rust Display texts.
 

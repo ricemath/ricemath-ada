@@ -1,3 +1,4 @@
+pragma Ada_2022;
 package body Ricemath_Mie.Efficiency
   with SPARK_Mode => Off
 is

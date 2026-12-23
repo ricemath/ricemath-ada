@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Refraction: atmospheric refraction in radians. Same checks and same order
 --  as src/refraction.rs.
 with Ricemath_Sky.Types;

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  SPARK_Mode is Off: shared flow operations use floating-point arithmetic.
 package body Ricemath_Fluid_Channel.Flow with SPARK_Mode => Off is
    use Shapes;

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  C2 cubic spline slopes with four end conditions.
 with Ricemath_Interp.Grid;
 

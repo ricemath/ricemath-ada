@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ada.Numerics;
 
 package body Ricemath_Acoustics.Levels

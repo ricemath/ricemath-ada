@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Ricemath_Qmc: quasi-Monte Carlo library, Ada port of the Rust crate.
 --  Errors are values, not exceptions.
 

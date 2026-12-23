@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Reader for tests/fixtures/*.tsv, with the rules of tests/common/data.rs:
 --  '#' starts a comment, "function" and a tab start the column line.
 

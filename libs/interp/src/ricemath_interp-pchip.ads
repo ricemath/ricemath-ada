@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Monotone piecewise cubic Hermite slopes. No allocation or work slice is needed.
 with Ricemath_Interp.Grid;
 

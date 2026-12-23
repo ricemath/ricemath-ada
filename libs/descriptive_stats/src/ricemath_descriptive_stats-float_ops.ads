@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Float helpers of the Rust Float trait.
 --  They use the Ada elementary functions. No libm source is ported.
 --  Erfc and ln_gamma are not here: Ada has no such function.

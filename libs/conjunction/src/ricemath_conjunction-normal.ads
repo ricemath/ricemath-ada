@@ -1,3 +1,4 @@
+pragma Ada_2022;
 generic
    type Real is digits <>;
 package Ricemath_Conjunction.Normal with

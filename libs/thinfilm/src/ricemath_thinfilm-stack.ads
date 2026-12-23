@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Coherent stacks (src/stack.rs), ambient to substrate. Indices and powers are dimensionless.
 --  Angle is in radians. Thickness, depth and wavelength share one caller length unit.
 --  Checks: ambient, layers, substrate, wavelength, angle. Invalid_Input names the first failure.

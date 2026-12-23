@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Sampling.Uniform;
 
 --  Normal samplers of src/normal.rs (ziggurat, tail, truncated). Checks run

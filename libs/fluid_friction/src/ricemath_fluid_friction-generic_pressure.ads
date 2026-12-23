@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Single-phase pressure drop; formulas: src/pressure.rs.
 
 generic

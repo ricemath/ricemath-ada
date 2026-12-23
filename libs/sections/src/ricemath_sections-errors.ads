@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  The error values. An error is a value, not an exception.
 
 package Ricemath_Sections.Errors

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Sky.Math;
 package body Ricemath_Sky.Frames
   with SPARK_Mode => Off  --  float order of operations

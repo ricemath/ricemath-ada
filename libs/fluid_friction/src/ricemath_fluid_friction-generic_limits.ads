@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Limit laws and Clamond's solution; formulas: src/limits.rs.
 
 generic

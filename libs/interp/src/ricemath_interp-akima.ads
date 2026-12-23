@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Akima and modified Akima slopes. No allocation or work slice is needed.
 with Ricemath_Interp.Grid;
 

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Graph_Invariants.Charpoly;
 with Ricemath_Graph_Invariants.Independence;
 

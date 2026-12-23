@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Aero_Basic.Float_Ops;
 
 package body Ricemath_Aero_Basic.Linalg

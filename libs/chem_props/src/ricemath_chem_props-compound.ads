@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  The key of a compound: a name, an optional InChIKey and an optional
 --  PubChem CID. A port of src/compound.rs. The unit has no float.
 

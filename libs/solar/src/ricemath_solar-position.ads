@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Solar.Spa_Topocentric;
 
 --  Solar position at a site and simple position formulas. Angles are

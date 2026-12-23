@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Types that depend on the float type: error, options and integral result.
 
 generic

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  NACA 4-digit surface point (src/naca4.rs defines it; go/naca4.go guides).
 --  The thickness and the camber functions come in a later row.
 

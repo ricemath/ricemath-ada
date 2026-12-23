@@ -1,3 +1,4 @@
+pragma Ada_2022;
 package body Ricemath_Cubic_Eos.Float_Ops
   with SPARK_Mode => Off
 is

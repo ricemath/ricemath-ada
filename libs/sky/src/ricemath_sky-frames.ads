@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Frames: the obliquity, the nutation, ecliptic, equatorial, horizontal and
 --  galactic changes, the sidereal time and the angle between two directions.
 --  All angles are in radians. Same checks and same order as src/frames.rs.

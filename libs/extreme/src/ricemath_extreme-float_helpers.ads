@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Elementary functions use Ada math. Float arithmetic is outside SPARK.
 
 generic

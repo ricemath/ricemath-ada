@@ -1,3 +1,4 @@
+pragma Ada_2022;
 package body Ricemath_Psychro
   with SPARK_Mode => On
 is

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Fluid_Friction.Pressure_Inputs;
 
 package body Ricemath_Fluid_Friction.Generic_Pressure is

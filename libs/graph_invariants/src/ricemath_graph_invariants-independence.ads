@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Graph_Invariants.Charpoly;
 
 --  Recursion and checked 128-bit arithmetic are not proved here,

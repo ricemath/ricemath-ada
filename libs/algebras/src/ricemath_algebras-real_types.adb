@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Ada adaptation of libm 0.2.16 ilogb, ilogbf and generic/scalbn.
 --  The MIT notice is in LIBM-LICENSE.txt.
 with Ada.Unchecked_Conversion;

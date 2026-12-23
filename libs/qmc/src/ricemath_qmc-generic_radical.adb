@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Qmc.Generic_Float_Helpers;
 
 package body Ricemath_Qmc.Generic_Radical

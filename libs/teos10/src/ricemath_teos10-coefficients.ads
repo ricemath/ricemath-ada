@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Gibbs function coefficients (binary64).
 
 package Ricemath_Teos10.Coefficients

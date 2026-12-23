@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Helmholtz.Float_Ops;
 
 package body Ricemath_Helmholtz.Density is

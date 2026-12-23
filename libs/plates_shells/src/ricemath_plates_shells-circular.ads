@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Solid circular plates under uniform pressure.
 
 generic

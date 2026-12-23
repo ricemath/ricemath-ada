@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Steam.Core_Texts;
 
 package body Ricemath_Steam.Generic_Region1 is

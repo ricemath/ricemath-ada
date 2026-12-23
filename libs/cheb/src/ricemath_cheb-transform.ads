@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Cheb.Clenshaw;
 
 --  Values at Chebyshev points to coefficients and back (src/transform.rs).

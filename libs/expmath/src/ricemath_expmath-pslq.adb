@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Expmath.Floats;
 
 package body Ricemath_Expmath.Pslq

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Conjunction.Approach;
 
 --  The miss point and combined position covariance on the encounter plane.

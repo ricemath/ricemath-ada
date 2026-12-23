@@ -1,3 +1,4 @@
+pragma Ada_2022;
 generic
 package Ricemath_Materials_Optical.Loader with
     SPARK_Mode => Off --  The reader converts decimal floating values.

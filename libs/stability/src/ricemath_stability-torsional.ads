@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Torsional and flexural-torsional buckling loads of an open section.
 
 generic

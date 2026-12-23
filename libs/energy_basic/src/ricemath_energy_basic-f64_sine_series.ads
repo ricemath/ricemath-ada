@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Energy_Basic.Generic_Series;
 with Ricemath_Energy_Basic.Generic_Sine;
 --  The sine and series functions for Long_Float.

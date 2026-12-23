@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Dynamics.Free;
 
 package body Ricemath_Dynamics.Piecewise

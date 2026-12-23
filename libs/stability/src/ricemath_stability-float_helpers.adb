@@ -1,3 +1,4 @@
+pragma Ada_2022;
 package body Ricemath_Stability.Float_Helpers
   with SPARK_Mode => Off  --  IEEE special values are outside SPARK arithmetic.
 is

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Elastic lateral-torsional buckling of a doubly symmetric beam.
 
 generic

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  GPD maximum likelihood and profile likelihood (float math: no SPARK).
 with Ricemath_Extreme.Likelihood;
 

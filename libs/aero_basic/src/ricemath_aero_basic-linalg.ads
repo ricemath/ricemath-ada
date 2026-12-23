@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Dense linear solve (src/linalg.rs defines it; go/linalg.go guides).
 
 generic

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Graph invariants of small graphs. An error is a value, not an exception.
 --  This unit has no float arithmetic, so SPARK_Mode is On.
 

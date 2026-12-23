@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Beams.Search;
 
 --  Continuous Euler-Bernoulli beams by the general (direct) stiffness method,

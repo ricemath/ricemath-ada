@@ -1,3 +1,4 @@
+pragma Ada_2022;
 package Ricemath_Finite_Fields_Codes.Bch_Decode
   with SPARK_Mode => On
 is

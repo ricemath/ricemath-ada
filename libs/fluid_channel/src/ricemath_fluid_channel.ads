@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  The root package: version, error values and shared constants.
 --  An error is a value (a record with a discriminant), not an exception.
 --  SPARK_Mode is On: this unit has no float arithmetic.

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 generic
 package Ricemath_Teos10.Numerics.Geostrophy with SPARK_Mode => Off is
    type Vector is array (Positive range <>) of Real;

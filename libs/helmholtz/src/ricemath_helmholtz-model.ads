@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  The Fluid record of src/fluid.rs for a solver, and Fluid.check.
 --  Errors, in this order: the eight scalars (finite, > 0), rho_max > rho_crit,
 --  the ideal part (a1, a2, c, each power n and t, each Planck v and theta),

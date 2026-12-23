@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  The float helpers of src/float.rs (the Rust Float trait),
 --  generic over the float type.
 --  The math functions come from Ada.Numerics.Generic_Elementary_Functions.

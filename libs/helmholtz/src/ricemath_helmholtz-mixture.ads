@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  The mixture items of src/mixture.rs: the GERG-2008 and Lemmon-Jacobsen
 --  reducing functions, the mixture Helmholtz energy, and the departure
 --  function. The forms are from recall in the Rust crate (read: none), so

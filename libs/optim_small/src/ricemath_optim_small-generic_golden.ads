@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Golden-section search uses IEEE arithmetic outside SPARK.
 
 generic

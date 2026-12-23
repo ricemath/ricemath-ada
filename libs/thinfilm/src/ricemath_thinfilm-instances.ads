@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  The instances of the generic function packages for Float (f32) and Long_Float (f64).
 
 with Ricemath_Thinfilm.Angles;

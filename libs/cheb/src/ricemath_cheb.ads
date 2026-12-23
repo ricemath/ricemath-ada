@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ada.Strings.Bounded;
 
 --  The public constants, types and errors of the crate

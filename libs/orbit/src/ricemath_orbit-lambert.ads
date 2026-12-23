@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Universal-variable transfers. SPARK is Off: float math is not proved.
 with Interfaces, Ricemath_Orbit.Types, Ricemath_Orbit.Stumpff;
 generic

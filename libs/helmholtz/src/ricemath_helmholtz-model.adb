@@ -1,3 +1,4 @@
+pragma Ada_2022;
 package body Ricemath_Helmholtz.Model is
 
    function Check_Ideal (M : Fluid_Model) return F.Check_Result;

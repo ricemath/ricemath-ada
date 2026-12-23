@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Incoherent layers. Port of src/incoherent.rs. A thick layer has no interference: the
 --  intensities of the multiple reflections add. Internal transmittance a = exp (-4 pi d Im q /
 --  wavelength), q the normal index. Cascade: R = Rf + Tf Tf' Rb a^2 / (1 - Rf' Rb a^2),

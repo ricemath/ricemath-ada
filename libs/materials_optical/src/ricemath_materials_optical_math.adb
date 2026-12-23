@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Interfaces.C;
 
 package body Ricemath_Materials_Optical_Math is

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Steam.Errors;
 with Ricemath_Steam.Generic_Core;
 generic

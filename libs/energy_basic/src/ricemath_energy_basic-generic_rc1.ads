@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  The one-node thermal model 1R1C (port of the scalar functions of
 --  src/rc1.rs). The slice functions rc1_simulate and rc1_heat_for_setpoints
 --  are left for a continuation row.

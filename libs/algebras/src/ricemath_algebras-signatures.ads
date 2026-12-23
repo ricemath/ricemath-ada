@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  The gammas of a Cayley-Dickson algebra, as in src/signature.rs.
 
 package Ricemath_Algebras.Signatures

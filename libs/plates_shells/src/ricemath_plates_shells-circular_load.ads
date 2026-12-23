@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Solid circular plates under a point load and under a load on a disk.
 
 with Ricemath_Plates_Shells.Generic_Float;

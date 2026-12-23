@@ -1,3 +1,4 @@
+pragma Ada_2022;
 package body Ricemath_Aero_Basic.Solve
   with SPARK_Mode => Off
 is

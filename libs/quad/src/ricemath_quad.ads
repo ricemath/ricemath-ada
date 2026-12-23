@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Root package of the Ricemath Quad crate: constants and kinds.
 
 package Ricemath_Quad

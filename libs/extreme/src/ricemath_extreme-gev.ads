@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  GEV with Coles shape xi: positive shape gives a heavy upper tail.
 --  Float arithmetic uses Ada math and is outside SPARK.
 

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Dome membrane resultants, tension positive, in one consistent unit system.
 with Ricemath_Plates_Shells.Generic_Float;
 

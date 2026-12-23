@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  The public constants, structs and enums of the Rust crate, for one float
 --  type. A constant that Rust builds from an f64 is built as Real (C64) from
 --  a Long_Float constant.

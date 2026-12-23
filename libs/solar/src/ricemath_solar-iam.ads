@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Incidence angle modifiers (IAM), without units. The angle of incidence
 --  (Aoi) is in degrees. Every model gives 0 at Aoi >= 90.
 --  Invalid_Input: checks in signature order. No_Value: a nonfinite output.

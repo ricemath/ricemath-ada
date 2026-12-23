@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Sky.Math;
 with Ricemath_Sky.Time;
 package body Ricemath_Sky.Sun with SPARK_Mode => Off is  --  float math

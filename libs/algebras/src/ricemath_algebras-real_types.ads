@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Generic over the float type. Instances: Float and Long_Float.
 
 generic

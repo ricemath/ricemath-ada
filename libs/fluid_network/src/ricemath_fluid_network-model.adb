@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Fluid_Network.Checks;
 with Ricemath_Fluid_Network_Texts;
 

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ada.Strings.Fixed;
 
 package body Ricemath_Finite_Fields_Codes

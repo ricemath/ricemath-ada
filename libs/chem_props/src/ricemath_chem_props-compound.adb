@@ -1,3 +1,4 @@
+pragma Ada_2022;
 package body Ricemath_Chem_Props.Compound
   with SPARK_Mode => On
 is

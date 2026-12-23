@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Sections.Polygon;
 with Ricemath_Sections.Errors;
 

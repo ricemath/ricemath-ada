@@ -1,3 +1,4 @@
+pragma Ada_2022;
 generic
 package Ricemath_Fluid_Network.Tank_Ops with SPARK_Mode => Off is
    --  Float arithmetic follows the Rust tank module. Levels in m, volumes in

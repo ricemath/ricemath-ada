@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Fluid_Channel.Flow;
 --  SPARK_Mode is Off: GVF uses floating-point arithmetic and elementary functions.
 generic

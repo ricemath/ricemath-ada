@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Frame.Float_Helpers;
 
 package body Ricemath_Frame.Model is

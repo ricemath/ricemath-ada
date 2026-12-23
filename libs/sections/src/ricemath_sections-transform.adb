@@ -1,3 +1,4 @@
+pragma Ada_2022;
 package body Ricemath_Sections.Transform is
    use Math;
    function Shift

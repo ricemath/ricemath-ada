@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  The float-generic part of the library. Real is Float or Long_Float.
 --  A constant that Rust builds from an f64 is built as Real (C64) from a
 --  Long_Float constant.

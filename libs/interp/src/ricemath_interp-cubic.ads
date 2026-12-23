@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  The Hermite evaluation and integration used by the spline routines.
 with Ricemath_Interp.Grid;
 

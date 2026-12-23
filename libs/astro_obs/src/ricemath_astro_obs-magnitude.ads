@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  c=(2/5) ln 10; g=5/2. Invalid_Input: nonfinite arguments (in order),
 --  ratio/distance_pc/pixel_area/snr <= 0, or empty magnitudes.
 --  Error names are lower-case arguments. No_Value: nonfinite result.

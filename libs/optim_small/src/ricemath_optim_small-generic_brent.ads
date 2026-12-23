@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Brent search uses IEEE arithmetic outside SPARK.
 
 generic

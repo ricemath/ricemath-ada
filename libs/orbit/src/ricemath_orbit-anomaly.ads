@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Anomaly conversions of an ellipse (0 <= e < 1) and a hyperbola (e > 1),
 --  the port of src/anomaly.rs. An error is a value, not an exception.
 --  SPARK_Mode is Off: float arithmetic and math functions are not proved.

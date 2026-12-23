@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  The airmass of a plane-parallel and of a homogeneous spherical
 --  atmosphere, without refraction. Port of src/airmass.rs.
 --

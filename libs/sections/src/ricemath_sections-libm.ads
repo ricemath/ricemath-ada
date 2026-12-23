@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Float helpers. Math functions use the Ada elementary functions.
 with Ada.Numerics;
 with Ada.Numerics.Generic_Elementary_Functions;

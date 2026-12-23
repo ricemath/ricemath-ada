@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Copyright (c) 2026 Kevin J. Rice
 
 package Ricemath_Teos10

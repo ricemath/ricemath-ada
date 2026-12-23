@@ -1,3 +1,4 @@
+pragma Ada_2022;
 package body Ricemath_Frame.Projection
   with SPARK_Mode => Off
 is

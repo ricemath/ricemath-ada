@@ -1,3 +1,4 @@
+pragma Ada_2022;
 package body Ricemath_Algebras.Errors
   with
     SPARK_Mode => Off

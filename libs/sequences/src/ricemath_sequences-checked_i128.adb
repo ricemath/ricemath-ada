@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Sequences.Integers; use Ricemath_Sequences.Integers;
 
 package body Ricemath_Sequences.Checked_I128

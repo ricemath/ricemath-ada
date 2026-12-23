@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ada.Containers.Indefinite_Vectors;
 with Ricemath_Uncertain.Float_Helpers;
 with Ricemath_Uncertain.Math;

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Interfaces; use Interfaces;
 
 package body Ricemath_Cgt.Subtraction

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Caller coefficient records: one text line each, checked, then evaluated.
 --  A port of src/loader.rs. No property data is included.
 --  SPARK_Mode is Off: numbers are read and correlations use float arithmetic.

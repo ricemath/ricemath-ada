@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Units: W/m2, degrees C, m/s, and optical fractions.
 --  Loss coefficients are W/(m2 K), with wind terms per m/s.
 --  Invalid_Input: nonfinite inputs, negative poa or wind, or conditions below.

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 package body Ricemath_Frame.Linalg is
    function Ldlt_Solve (A, B : in out N.Real_Array) return Error is
       Count   : constant Natural := B'Length;

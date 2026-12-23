@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Extreme.Likelihood;
 --  The Long_Float instance of the Likelihood API.
 

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  SPARK_Mode is Off: weir functions use floating-point arithmetic.
 package body Ricemath_Fluid_Channel.Weir with SPARK_Mode => Off is
    use Flow;

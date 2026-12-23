@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Shared float checks and stable elementary arithmetic.
 with Ada.Numerics.Generic_Elementary_Functions;
 

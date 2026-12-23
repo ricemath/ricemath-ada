@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  A guess of an integer linear recurrence from the first terms of a sequence.
 
 with Ricemath_Sequences.Checked_I128; use Ricemath_Sequences.Checked_I128;

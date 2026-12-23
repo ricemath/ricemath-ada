@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  The airmass of an exponential (isothermal) spherical atmosphere
 --  without refraction. Port of src/chapman.rs.
 --

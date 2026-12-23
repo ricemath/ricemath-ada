@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Extreme.Float_Helpers;
 with Ricemath_Extreme.Special;
 --  Float arithmetic uses Ada math and is outside SPARK.

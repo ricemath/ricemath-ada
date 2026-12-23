@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Transposition to a tilted plane: sky diffuse, ground-reflected and beam
 --  irradiance. Angles are degrees, irradiances are W/m2. Inputs are checked
 --  in argument order. Invalid_Input names the input; No_Value is a

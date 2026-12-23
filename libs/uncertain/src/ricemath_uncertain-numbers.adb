@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Native floating-point arithmetic cannot be proved in SPARK.
 
 package body Ricemath_Uncertain.Numbers

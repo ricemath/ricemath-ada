@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Phys_Stats.Checks;
 
 package body Ricemath_Phys_Stats.Fc_Poisson

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Helpers for 3-vectors, the port of src/vector.rs.
 --  The operations keep the Rust order: no fused operations.
 --  SPARK_Mode is Off: float arithmetic is not proved.

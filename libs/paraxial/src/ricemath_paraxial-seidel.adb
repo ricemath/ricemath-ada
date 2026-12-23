@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Paraxial.Matrix;
 
 package body Ricemath_Paraxial.Seidel

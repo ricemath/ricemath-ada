@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Daily temperatures use one unit; results use degree days of that unit.
 
 generic

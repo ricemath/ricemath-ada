@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Interfaces; use Interfaces;
 
 --  The body has no proof: it walks arrays with wide sums.

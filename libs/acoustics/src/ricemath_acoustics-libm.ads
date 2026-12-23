@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Ports of functions of the Rust crate libm 0.2.16 (f64), so the bits equal the Rust bits.
 --  Origin of Exp: FreeBSD e_exp.c, Copyright (C) 2004 by Sun Microsystems, Inc.
 --  Permission to use, copy, modify, and distribute this software is freely granted,

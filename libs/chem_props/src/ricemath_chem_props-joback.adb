@@ -1,3 +1,4 @@
+pragma Ada_2022;
 package body Ricemath_Chem_Props.Joback is
    function Affine
      (Sum : Real; Offset, Scale : Long_Float; Positive : Boolean := True)

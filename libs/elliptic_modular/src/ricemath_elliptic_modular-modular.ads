@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Elliptic_Modular.Modular_Group;
 
 generic

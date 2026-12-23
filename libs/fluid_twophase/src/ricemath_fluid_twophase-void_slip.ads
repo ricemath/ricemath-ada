@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Fluid_Twophase.Basic;
 --  SPARK_Mode is Off: slip correlations use IEEE floating-point arithmetic.
 

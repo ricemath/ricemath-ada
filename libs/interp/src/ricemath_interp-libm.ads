@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  The two libm functions that the Rust Float trait uses: sqrt and fma.
 --  Both give the correctly rounded result, so the bits equal those of the
 --  Rust crate "libm" 0.2.16 (MIT licence, see the notice in the body).

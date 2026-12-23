@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Interfaces;
 --  Native floating-point sampling cannot be proved in SPARK.
 

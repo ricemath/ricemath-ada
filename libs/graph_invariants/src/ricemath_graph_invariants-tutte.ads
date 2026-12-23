@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Recursion and checked 64-bit sums are not proved here,
 --  so SPARK_Mode is Off.
 

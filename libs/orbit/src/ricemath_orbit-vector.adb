@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Orbit.Float_Ops;
 
 package body Ricemath_Orbit.Vector with SPARK_Mode => Off is

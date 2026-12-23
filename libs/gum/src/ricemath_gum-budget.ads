@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Gum.Dual_Numbers;
 
 --  Float arithmetic and special values are outside SPARK proof.

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Thin-airfoil theory of the NACA 4-digit mean line (src/thin_airfoil.rs
 --  defines it; go/thin_airfoil.go guides).
 

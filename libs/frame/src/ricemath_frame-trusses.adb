@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Frame.Model;
 
 package body Ricemath_Frame.Trusses is

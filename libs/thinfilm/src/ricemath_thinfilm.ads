@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Thin-film optics, Ada port of the Rust crate. An error is a value, not an exception.
 
 package Ricemath_Thinfilm

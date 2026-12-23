@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Roof pitch: the port of src/pitch.rs. A pitch is rise / run.
 --  Angles are radians. Every function returns a Result value:
 --  an error is a value, not an exception.

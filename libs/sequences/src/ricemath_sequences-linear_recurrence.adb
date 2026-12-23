@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Sequences.Euler_Transform;
 
 package body Ricemath_Sequences.Linear_Recurrence

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Uncertain.Numbers;
 --  Native floating-point instance; arithmetic cannot be proved in SPARK.
 

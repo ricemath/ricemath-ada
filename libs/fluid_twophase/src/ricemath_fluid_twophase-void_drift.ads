@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Fluid_Twophase.Checks;
 --  SPARK_Mode is Off: drift-flux functions use IEEE floating-point arithmetic.
 

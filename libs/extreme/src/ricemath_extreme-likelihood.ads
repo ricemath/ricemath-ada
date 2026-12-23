@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Log-likelihood of a sample under GEV or GPD (float math: no SPARK).
 
 generic

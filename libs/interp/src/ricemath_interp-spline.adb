@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Interp.Float_Ops;
 
 package body Ricemath_Interp.Spline

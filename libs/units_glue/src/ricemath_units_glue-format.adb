@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ada.Strings.Fixed; use Ada.Strings.Fixed;
 with Ricemath_Units_Glue.Lookup;
 

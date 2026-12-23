@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Conjunction.Gauss2;
 with Ricemath_Conjunction.Normal;
 

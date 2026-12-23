@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Elastic alignment equations and member stability functions.
 
 generic

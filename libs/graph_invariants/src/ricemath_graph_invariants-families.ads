@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Graph_Invariants.Exact;
 
 --  Exact counts have no Real parameter, as in Rust. SPARK_Mode is On.

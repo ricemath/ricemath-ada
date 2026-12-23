@@ -1,3 +1,4 @@
+pragma Ada_2022;
 package body Ricemath_Cubic_Eos
   with SPARK_Mode => On
 is

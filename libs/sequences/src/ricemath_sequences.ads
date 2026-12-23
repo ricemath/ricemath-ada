@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  The error type of the crate. An error is a value, not an exception.
 --  It has the same three kinds and the same texts as Error in src/error.rs.
 

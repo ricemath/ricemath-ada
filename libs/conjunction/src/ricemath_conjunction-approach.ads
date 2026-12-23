@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Linear encounter and epoch RTN geometry. Positions use L, velocities L/t.
 
 generic

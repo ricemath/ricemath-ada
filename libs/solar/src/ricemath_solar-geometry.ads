@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Sun-surface geometry, air mass, extraterrestrial irradiance, trackers
 --  and row shading. Angles are degrees, pressure is Pa, irradiance W/m2.
 --  Inputs are checked in argument order. An out-of-range or nonfinite

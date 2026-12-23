@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Conjunction analysis. Errors are values, not exceptions.
 
 package Ricemath_Conjunction

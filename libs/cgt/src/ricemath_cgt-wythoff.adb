@@ -1,3 +1,4 @@
+pragma Ada_2022;
 package body Ricemath_Cgt.Wythoff
   with SPARK_Mode => On
 is

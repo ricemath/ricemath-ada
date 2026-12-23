@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Vertex-set helpers shared by the independence and matching units.
 
 package Ricemath_Graph_Invariants.Bits

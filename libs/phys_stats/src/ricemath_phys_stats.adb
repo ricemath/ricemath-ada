@@ -1,3 +1,4 @@
+pragma Ada_2022;
 package body Ricemath_Phys_Stats
   with SPARK_Mode => On
 is

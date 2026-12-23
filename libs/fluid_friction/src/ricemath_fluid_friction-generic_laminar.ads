@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Laminar flow in a round pipe; formula: src/laminar.rs.
 
 generic

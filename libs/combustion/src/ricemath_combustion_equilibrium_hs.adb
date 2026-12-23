@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Combustion_Floats;
 with Ricemath_Combustion_Roots;
 with Ricemath_Combustion_Mixture;

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Nim: the product, square, power and inverse of nimbers below 2**64.
 --  Source of truth: src/nim.rs of the Rust crate.
 

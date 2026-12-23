@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Ht_Conv.Checks;
 with Ricemath_Ht_Conv.Float_Ops;
 

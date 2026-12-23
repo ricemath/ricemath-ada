@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  The value of a Chebyshev series by the Clenshaw recurrence (src/clenshaw.rs).
 --  The error is the last parameter: Kind = Ok on success. Value changes only on success.
 

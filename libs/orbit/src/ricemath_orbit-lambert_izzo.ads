@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Izzo Lambert transfers with zero or more full revolutions. Port of
 --  src/lambert_izzo.rs. SPARK is Off: float math is not proved.
 --  Method: Izzo, Celest. Mech. Dyn. Astron. 121 (2015). No source text was

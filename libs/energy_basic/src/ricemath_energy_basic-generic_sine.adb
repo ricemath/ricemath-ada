@@ -1,3 +1,4 @@
+pragma Ada_2022;
 package body Ricemath_Energy_Basic.Generic_Sine
   with SPARK_Mode => Off  --  Float arithmetic is outside SPARK.
 is

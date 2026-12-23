@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ada.Text_IO;
 
 package body Ricemath_Quad.Generic_Types

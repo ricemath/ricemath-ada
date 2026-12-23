@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  SPARK_Mode is Off: uniform-flow functions use floating-point arithmetic.
 package body Ricemath_Fluid_Channel.Uniform with SPARK_Mode => Off is
    use Flow;

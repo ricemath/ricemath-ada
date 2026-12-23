@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Clear-sky irradiance in W/m2. Zenith is degrees, altitude is metres.
 --  Inputs are checked in signature order, including at night.
 --  No_Value: a nonfinite output.

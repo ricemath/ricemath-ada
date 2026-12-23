@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Fluid_Channel.Floats;
 with Ricemath_Fluid_Channel.Types;
 --  Section geometry from src/section.rs. Use one length unit per call.

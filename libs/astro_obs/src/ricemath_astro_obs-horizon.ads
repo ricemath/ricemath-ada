@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  The zenith distance, the parallactic angle and their rates, from the
 --  hour angle, the declination and the latitude. Port of src/horizon.rs.
 --

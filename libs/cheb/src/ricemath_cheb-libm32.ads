@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Interfaces;
 
 --  Ports of the functions of the libm crate (version 0.2.16 of Cargo.lock) that the Rust

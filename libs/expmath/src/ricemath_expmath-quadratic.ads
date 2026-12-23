@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Copyright (c) 2026 Kevin J. Rice. MIT OR Apache-2.0.
 --  Exact integer functions; the API is independent of float precision.
 with Interfaces;

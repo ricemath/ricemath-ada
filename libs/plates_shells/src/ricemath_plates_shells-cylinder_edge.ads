@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Long thin cylinder under an edge moment and an edge shear force.
 
 with Ricemath_Plates_Shells.Generic_Float;

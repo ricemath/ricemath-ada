@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Asimov significances for expected event counts.
 --  SPARK_Mode is Off: IEEE float arithmetic includes nonfinite values.
 

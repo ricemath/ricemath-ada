@@ -1,3 +1,4 @@
+pragma Ada_2022;
 generic
    type Real is digits <>;
 package Ricemath_Fluid_Fittings.Contraction with SPARK_Mode => Off is

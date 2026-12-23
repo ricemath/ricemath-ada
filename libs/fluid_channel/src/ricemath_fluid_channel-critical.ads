@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Fluid_Channel.Section;
 --  SPARK_Mode is Off: this unit uses float arithmetic and elementary functions.
 generic

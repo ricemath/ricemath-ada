@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  The exact helpers of the Rust Float trait: fabs, copysign, round, sqrt.
 --  IEEE 754 gives one result for each of them, so no libm port is needed.
 --  The other helpers (exp, log, sin and so on) need a libm port: see PLAN.md.

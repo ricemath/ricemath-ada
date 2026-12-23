@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Static error texts remain valid for nested generic instances.
 private package Ricemath_Steam.Region5_Texts with SPARK_Mode => On is
    P_Range : aliased constant String := "p <= 50 MPa";

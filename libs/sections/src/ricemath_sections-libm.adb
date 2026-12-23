@@ -1,3 +1,4 @@
+pragma Ada_2022;
 package body Ricemath_Sections.Libm is
    function Atan2 (Y, X : Real) return Real is
    begin

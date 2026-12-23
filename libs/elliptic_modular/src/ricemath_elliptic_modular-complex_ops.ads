@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  The complex type and its operations (src/complex.rs, src/error.rs).
 --  Same formulas and order of operations as Rust. Each part is a Real.
 

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  GEV and GPD return levels (float math: no SPARK).
 
 generic

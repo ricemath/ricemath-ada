@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Periodic C2 cubic spline slopes from a cyclic tridiagonal system.
 with Ricemath_Interp.Grid;
 

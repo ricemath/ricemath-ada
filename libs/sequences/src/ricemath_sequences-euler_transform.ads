@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  The Euler transform of an i128 sequence and its inverse. Indexes run from
 --  1: A (1) = a_1 and Output (1) = b_1. The transform maps
 --  1 + sum b_n x**n = product of (1 - x**k)**(-a_k).

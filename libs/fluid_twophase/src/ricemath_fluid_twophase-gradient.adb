@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Fluid_Twophase.Float_Helpers;
 --  SPARK_Mode is Off: IEEE floating-point arithmetic.
 

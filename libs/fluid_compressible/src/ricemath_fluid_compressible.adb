@@ -1,3 +1,4 @@
+pragma Ada_2022;
 package body Ricemath_Fluid_Compressible
   with SPARK_Mode => On
 is

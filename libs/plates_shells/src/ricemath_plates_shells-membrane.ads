@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Membrane forces of thin shells of revolution under inner pressure.
 with Ricemath_Plates_Shells.Generic_Float;
 

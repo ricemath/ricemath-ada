@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Powell's method uses IEEE arithmetic outside SPARK.
 
 generic

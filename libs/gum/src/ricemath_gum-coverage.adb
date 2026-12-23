@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ada.Numerics.Generic_Elementary_Functions;
 with Ricemath_Gum.Normal;
 with Ricemath_Gum.Results;

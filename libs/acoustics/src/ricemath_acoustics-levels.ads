@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Sampled pressure levels and exposure levels.
 with Ricemath_Acoustics.Numeric;
 

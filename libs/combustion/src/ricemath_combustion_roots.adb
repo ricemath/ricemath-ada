@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Combustion_Floats;
 
 package body Ricemath_Combustion_Roots is

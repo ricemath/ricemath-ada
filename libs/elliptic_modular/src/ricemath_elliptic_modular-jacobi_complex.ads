@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Elliptic_Modular.Complex_Ops;
 with Ricemath_Elliptic_Modular.Jacobi;
 

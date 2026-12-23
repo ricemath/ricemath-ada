@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  The AB and ST magnitude systems, and the conversion between the flux
 --  density per unit frequency and per unit wavelength. Port of
 --  src/fluxdensity.rs.

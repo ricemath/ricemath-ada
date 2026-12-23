@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Time: the Julian day of a calendar date and back, delta T, the change
 --  between UT1 and TT, the weekday, the ordinal day, Easter and Unix time.
 --  The calendar is the proleptic Gregorian calendar with astronomical year

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Small-radius collision probability over covariance scales and
 --  orientations, after Alfano (port of src/alfano.rs).
 --  With covariance k^2 C:

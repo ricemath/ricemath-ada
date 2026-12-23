@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Fluid_Channel.Solve;
 --  SPARK_Mode is Off: critical flow uses float arithmetic and elementary functions.
 package body Ricemath_Fluid_Channel.Critical

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Ricemath_Interp: piecewise interpolation, a port of the Rust crate.
 --  An error is a value, not an exception.
 

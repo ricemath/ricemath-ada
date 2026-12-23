@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Float operations of the Rust Float trait, for one real type.
 with Ada.Numerics.Generic_Elementary_Functions;
 

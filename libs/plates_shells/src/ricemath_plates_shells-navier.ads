@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Navier double sine series of a simply supported rectangular plate.
 with Interfaces;
 with Ricemath_Plates_Shells.Generic_Float;

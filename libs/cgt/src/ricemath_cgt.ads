@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Ricemath_Cgt: the error values and the public constants of the crate.
 --  Source of truth: src/ of the Rust crate (error, dyadic, thermograph).
 

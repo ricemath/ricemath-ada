@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Hybrid encounter-switching integrators, as src/hybrid.rs. Body 0 is the
 --  central body. Mu: L^3/t^2; Pos and R_Crit: L; Vel: L/t; Dt: t.
 --  Indices of the caller arrays may start at any value.

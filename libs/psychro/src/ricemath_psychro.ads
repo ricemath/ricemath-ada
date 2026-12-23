@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Psychrometric functions for moist air. This package holds the parts that
 --  do not use float arithmetic: the version, the error values and their texts.
 

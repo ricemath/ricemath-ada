@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Fluid_Channel.Flow;
 --  Port of src/shapes.rs (half width C*sqrt(y)) and src/sediment.rs, in consistent units.
 --  SPARK_Mode is Off: the functions use float arithmetic.

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  One film on a substrate: Airy amplitude, reflectance and transmittance. Port of src/film.rs.
 --  Light comes from a lossless ambient (real index) at Angle (radians from the normal), passes
 --  the film and enters the substrate. Thickness and wavelength share one length unit; indices

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 generic
 package Ricemath_Fluid_Network.Demand with SPARK_Mode => Off is
    --  Float arithmetic. Emitter [q, dq/dp]: t = p^(exponent - 1);

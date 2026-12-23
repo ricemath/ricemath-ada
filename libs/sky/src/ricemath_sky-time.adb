@@ -1,3 +1,4 @@
+pragma Ada_2022;
 package body Ricemath_Sky.Time
   with SPARK_Mode => Off  --  float order of operations
 is

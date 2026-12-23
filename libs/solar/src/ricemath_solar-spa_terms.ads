@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  The periodic terms of the solar position algorithm, copied from
 --  src/generated/spa_terms.rs. The replay of the fixtures checks them.
 --  A term (a, b, c) is a*cos(b + c*JME), in 1e-8 rad or 1e-8 AU.

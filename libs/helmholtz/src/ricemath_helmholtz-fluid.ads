@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Types and input checks of src/fluid.rs: the derivative record, the
 --  residual terms and the residual part. Errors are values.
 

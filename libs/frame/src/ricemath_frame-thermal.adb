@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Frame.Element;
 
 package body Ricemath_Frame.Thermal is

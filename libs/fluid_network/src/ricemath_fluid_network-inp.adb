@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ada.Characters.Handling;
 with Ricemath_Fluid_Network_Texts;
 

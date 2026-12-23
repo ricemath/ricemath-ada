@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  The Chan series for the collision probability (port of src/chan.rs).
 
 generic

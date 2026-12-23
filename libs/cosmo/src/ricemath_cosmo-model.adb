@@ -1,3 +1,4 @@
+pragma Ada_2022;
 package body Ricemath_Cosmo.Model
   with SPARK_Mode => Off --  Floating point model and quadrature.
 is

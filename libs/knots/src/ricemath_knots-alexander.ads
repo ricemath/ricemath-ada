@@ -1,3 +1,4 @@
+pragma Ada_2022;
 generic
 package Ricemath_Knots.Alexander with SPARK_Mode => On is
    package Poly_Results is new Results (Laurent_Poly);

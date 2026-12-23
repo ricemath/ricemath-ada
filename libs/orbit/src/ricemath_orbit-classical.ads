@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Conversions between a state and the classical elements, Delaunay
 --  elements and conic point functions, the port of src/classical.rs.
 --  An error is a value, not an exception.

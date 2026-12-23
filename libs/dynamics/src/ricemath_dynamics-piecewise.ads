@@ -1,3 +1,4 @@
+pragma Ada_2022;
 generic
 package Ricemath_Dynamics.Piecewise with
     SPARK_Mode => Off  --  exact time-step float arithmetic

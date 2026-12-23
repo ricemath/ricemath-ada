@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Orbit.Float_Ops; with Ricemath_Orbit.Vector;
 with Ricemath_Orbit.Stumpff; with Ricemath_Orbit.J2;
 with Ricemath_Orbit.Anomaly; with Ricemath_Orbit.Kepler;

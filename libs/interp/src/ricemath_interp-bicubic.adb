@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Interp.Cubic;
 with Ricemath_Interp.Float_Ops;
 with Ricemath_Interp.Spline;

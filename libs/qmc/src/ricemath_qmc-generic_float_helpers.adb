@@ -1,3 +1,4 @@
+pragma Ada_2022;
 package body Ricemath_Qmc.Generic_Float_Helpers
   with SPARK_Mode => Off  --  float arithmetic on a generic float type
 is

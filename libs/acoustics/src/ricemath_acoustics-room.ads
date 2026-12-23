@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Reverberation time, room constant and room modes. Port of src/room.rs.
 with Interfaces;
 with Ricemath_Acoustics.Numeric;

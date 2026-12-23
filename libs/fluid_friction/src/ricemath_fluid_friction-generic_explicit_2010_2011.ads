@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Formulas and behavior: src/explicit_2010_2011.rs.
 --  Math domain errors and invalid factors return No_Value.
 

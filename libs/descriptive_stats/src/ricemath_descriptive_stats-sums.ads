@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Shared compensated sums. Preserve the order of the Rust Sum helper.
 
 generic

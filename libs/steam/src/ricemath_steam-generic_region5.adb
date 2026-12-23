@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Steam.Region5_Texts;
 with Ricemath_Steam.Core_Texts;
 with Ricemath_Steam.Generic_Float;

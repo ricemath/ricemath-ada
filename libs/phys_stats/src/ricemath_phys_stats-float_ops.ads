@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Float helpers of the Rust Float trait, built on
 --  Ada.Numerics.Generic_Elementary_Functions. No libm source is ported.
 --  SPARK_Mode is Off: float arithmetic and NaN values are not provable.

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Paraxial.Real_Math;
 
 package body Ricemath_Paraxial.Beam

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  SPARK_Mode is Off: the standard step uses floating-point arithmetic.
 package body Ricemath_Fluid_Channel.Step with SPARK_Mode => Off is
    use Gvf;

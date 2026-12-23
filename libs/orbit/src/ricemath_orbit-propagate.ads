@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Universal and secular propagation, the port of src/propagate.rs.
 --  SPARK_Mode is Off: float arithmetic and math functions are not proved.
 with Ricemath_Orbit.Types;

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Plate scale and diffraction limit. Port of src/platescale.rs.
 --  Angles in radians; lengths in one common unit. Invalid_Input: a
 --  nonfinite or out-of-range argument, checked in argument order.

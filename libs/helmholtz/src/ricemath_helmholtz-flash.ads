@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  The flash functions of src/flash.rs. P in Pa, T in K, rho in mol/m^3,
 --  h, u in J/mol, s in J/(mol K), quality in 0 .. 1 (molar vapor fraction).
 --  Errors, in this order: the fluid, then the inputs in argument order

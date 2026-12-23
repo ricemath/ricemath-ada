@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  The ziggurat table of src/tables.rs as f64 bits, copied by gen_tables.sh.
 with Interfaces;
 

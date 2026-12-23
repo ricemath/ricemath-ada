@@ -1,3 +1,4 @@
+pragma Ada_2022;
 package body Ricemath_Sequences.Partitions
   with SPARK_Mode => Off  --  Same reason as the spec.
 is

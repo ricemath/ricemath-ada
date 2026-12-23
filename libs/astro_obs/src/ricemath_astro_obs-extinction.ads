@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Atmospheric extinction: magnitudes, transmission, optical depth,
 --  the Langley fit and the wavelength laws. Port of src/extinction.rs.
 

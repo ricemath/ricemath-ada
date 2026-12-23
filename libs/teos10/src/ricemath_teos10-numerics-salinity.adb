@@ -1,3 +1,4 @@
+pragma Ada_2022;
 package body Ricemath_Teos10.Numerics.Salinity
   with SPARK_Mode => Off
 is

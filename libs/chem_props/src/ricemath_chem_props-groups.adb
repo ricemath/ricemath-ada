@@ -1,3 +1,4 @@
+pragma Ada_2022;
 package body Ricemath_Chem_Props.Groups is
    function Group_Sum (Counts, Values : Contributions) return Result is
       Acc     : Real := 0.0;

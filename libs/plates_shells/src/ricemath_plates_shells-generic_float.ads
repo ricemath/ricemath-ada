@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Math for the native Ada port. Elementary functions use the Ada runtime.
 with Ada.Numerics.Generic_Elementary_Functions;
 

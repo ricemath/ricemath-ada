@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Geocentric solar position by the solar position algorithm (periodic
 --  terms of Ricemath_Solar.Spa_Terms). All values are Long_Float (Rust f64).
 --  Angles are degrees, the radius vector is in AU, the equation of time is

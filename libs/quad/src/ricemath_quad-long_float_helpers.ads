@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Quad.Generic_Floats;
 
 package Ricemath_Quad.Long_Float_Helpers is new

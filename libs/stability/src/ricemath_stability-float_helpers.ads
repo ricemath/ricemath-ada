@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Interfaces;
 
 --  Basic Float operations. Constants first round in binary64, as in Rust.

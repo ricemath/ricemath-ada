@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  The generic structs and enums of src/, over a float type.
 --  SPARK_Mode is Off: the unit holds float values and a generic over
 --  digits <> is not proved here.

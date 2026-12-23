@@ -1,3 +1,4 @@
+pragma Ada_2022;
 package body Ricemath_Arch_Geom.Polygon
   with SPARK_Mode => Off
 is

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 package body Ricemath_Chem_Props.Lydersen is
    function Lydersen_Tc (Tb, Sum : Real) return Result is
       B : constant Numeric_Result := N.Check ("tb", Long_Float (Tb));

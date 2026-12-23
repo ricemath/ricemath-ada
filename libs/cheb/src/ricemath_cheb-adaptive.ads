@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Cheb.Transform;
 
 --  Adaptive construction of a Chebyshev series (src/adaptive.rs).

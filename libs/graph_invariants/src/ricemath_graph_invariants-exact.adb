@@ -1,3 +1,4 @@
+pragma Ada_2022;
 package body Ricemath_Graph_Invariants.Exact
   with SPARK_Mode => On
 is

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Combustion; use Ricemath_Combustion;
 
 generic

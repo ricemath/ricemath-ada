@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Quad.Generated_Tables;
 
 package body Ricemath_Quad.Generic_Gauss

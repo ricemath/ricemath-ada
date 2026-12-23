@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Interfaces;
 
 package body Ricemath_Sections.Torsion is

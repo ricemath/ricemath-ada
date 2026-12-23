@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Bracket search uses IEEE arithmetic outside SPARK.
 
 generic

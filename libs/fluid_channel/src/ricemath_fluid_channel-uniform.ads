@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Fluid_Channel.Flow;
 --  SPARK_Mode is Off: uniform-flow functions use float arithmetic and cbrt/sqrt.
 --  Port of src/uniform.rs. Use one consistent set of units per call.

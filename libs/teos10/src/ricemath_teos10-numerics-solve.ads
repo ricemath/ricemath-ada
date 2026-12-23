@@ -1,3 +1,4 @@
+pragma Ada_2022;
 private generic
    with function Eval (X : Real; Residual, Slope : out Real) return Result;
 package Ricemath_Teos10.Numerics.Solve with SPARK_Mode => Off is

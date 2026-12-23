@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  The Berlekamp-Massey algorithm over GF (p): the shortest linear recurrence.
 
 with Ricemath_Sequences.Integers; use Ricemath_Sequences.Integers;

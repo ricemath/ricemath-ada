@@ -1,3 +1,4 @@
+pragma Ada_2022;
 generic
    type Real is digits <>;
    with package N is new Numerics (Real);

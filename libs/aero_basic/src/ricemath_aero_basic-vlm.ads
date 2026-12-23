@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Vortex lattice of one chordwise row (src/vlm.rs defines it; go/vlm.go
 --  guides). Every procedure sets Ok; when Ok is False, E holds the error.
 

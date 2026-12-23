@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Time scales: the Julian day of a calendar date and of a Unix time.
 --  Long_Float only (Rust f64). The Julian day is in days, in the time scale
 --  of the input. Invalid_Input names the input; No_Value is a nonfinite

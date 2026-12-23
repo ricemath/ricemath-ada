@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ada.Numerics.Long_Elementary_Functions;
 with Ada.Unchecked_Conversion;
 

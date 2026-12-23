@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Prandtl lifting line (src/lifting_line.rs defines it; go/lifting_line.go
 --  guides). Every procedure sets Ok; when Ok is False, E holds the error.
 

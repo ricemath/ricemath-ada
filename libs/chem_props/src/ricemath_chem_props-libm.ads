@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Ports of the libm functions that the Rust crate takes from the libm crate
 --  (version 0.2.16). They give the same bits as the Rust functions. The Rust
 --  code computes in f64, so the functions work on Long_Float; a Float is

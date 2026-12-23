@@ -1,3 +1,4 @@
+pragma Ada_2022;
 generic
 package Ricemath_Materials_Optical.Derived with
     SPARK_Mode => Off --  Derived values use floating arithmetic and FMA.

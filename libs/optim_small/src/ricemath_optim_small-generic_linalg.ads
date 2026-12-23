@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Cholesky routines use IEEE arithmetic outside SPARK.
 
 generic

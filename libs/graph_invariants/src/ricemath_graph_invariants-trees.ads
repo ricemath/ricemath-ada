@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Graph_Invariants.Charpoly;
 
 --  Exact modular arithmetic on 128-bit counts; it is not proved here,

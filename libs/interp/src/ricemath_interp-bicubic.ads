@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Tensor not-a-knot cubic splines on a rectilinear grid.
 with Ricemath_Interp.Grid;
 

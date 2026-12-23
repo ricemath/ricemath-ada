@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Two-phase flow correlations. Errors are values, not exceptions.
 
 package Ricemath_Fluid_Twophase

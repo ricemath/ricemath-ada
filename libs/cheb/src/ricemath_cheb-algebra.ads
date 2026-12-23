@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  The sum and the product of Chebyshev series (src/algebra.rs).
 --  Each routine checks its inputs first and changes no output on error.
 --  The error is the last parameter: Kind = Ok on success.

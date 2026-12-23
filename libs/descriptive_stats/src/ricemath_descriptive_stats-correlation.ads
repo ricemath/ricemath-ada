@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Correlation coefficients and Student-t significance tests.
 
 generic

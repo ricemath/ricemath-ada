@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  The saturation state at a given pressure, from src/saturation_p.rs: the
 --  saturation temperature and the two densities. P in Pa, T in K, densities
 --  in mol/m^3.

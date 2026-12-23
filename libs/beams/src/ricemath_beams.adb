@@ -1,3 +1,4 @@
+pragma Ada_2022;
 package body Ricemath_Beams is
    function Invalid (Name, Reason : Text) return Error
    is (Kind => Invalid_Input, Name => Name, Reason => Reason);

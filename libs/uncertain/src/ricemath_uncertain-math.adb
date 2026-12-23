@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Native floating-point derivatives cannot be proved in SPARK.
 
 package body Ricemath_Uncertain.Math

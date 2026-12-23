@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Exact SI algebra; reduced rational factors are positive, offsets may be signed.
 
 generic

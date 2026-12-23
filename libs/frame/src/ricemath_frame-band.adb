@@ -1,3 +1,4 @@
+pragma Ada_2022;
 package body Ricemath_Frame.Band is
    function Invalid (Name, Reason : String) return Error
    is ((Invalid_Input, Name'Length, Reason'Length, Name, Reason));

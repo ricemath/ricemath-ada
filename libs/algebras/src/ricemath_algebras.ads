@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Root package of the Ricemath algebras library.
 
 package Ricemath_Algebras

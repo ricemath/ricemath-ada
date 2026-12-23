@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  The IP functions: degF, psi, lb, ft, Btu. Port of src/ip.rs and of the part
 --  of src/system.rs that it calls. Each function returns a Value: a number or
 --  an Error, never an exception. Float arithmetic is outside the proofs.

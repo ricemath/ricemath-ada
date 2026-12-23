@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Extreme value statistics. Errors are values, not exceptions.
 --  This unit holds no float arithmetic, so SPARK_Mode is On.
 

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  The input checks of src/error.rs (check_slice, check_len, check_min_len).
 
 package Ricemath_Cheb.Checks

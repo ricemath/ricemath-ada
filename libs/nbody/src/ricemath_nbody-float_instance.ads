@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Nbody.Generic_Real;
 
 package Ricemath_Nbody.Float_Instance is new

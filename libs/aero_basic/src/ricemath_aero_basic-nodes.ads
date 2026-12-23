@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Cosine-spaced NACA 4-digit panel nodes (src/nodes.rs defines it;
 --  go/nodes.go guides).
 

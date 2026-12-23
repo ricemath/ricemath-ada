@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Option checks use IEEE comparisons outside SPARK.
 
 generic

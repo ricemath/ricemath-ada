@@ -1,3 +1,4 @@
+pragma Ada_2022;
 private package Ricemath_Steam.Saturation_Texts with SPARK_Mode => On is
    T4 : aliased constant String := "273.15 K <= t <= 647.096 K";
    P4 : aliased constant String := "0.000611212 MPa <= p <= 22.064 MPa";

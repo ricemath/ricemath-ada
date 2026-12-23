@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  NACA 5-digit standard mean line (src/naca5.rs defines it; go/naca5.go
 --  guides). Every procedure sets Ok; when Ok is False, E holds the error.
 --  Naca5_Surface is not here: it needs the NACA4 thickness, which a later

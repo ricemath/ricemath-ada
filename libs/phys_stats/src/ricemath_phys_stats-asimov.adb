@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Phys_Stats.Float_Ops;
 --  SPARK_Mode is Off: IEEE float arithmetic includes nonfinite values.
 

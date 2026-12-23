@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Interfaces;
 with Ada.Numerics.Generic_Elementary_Functions;
 with Ada.Unchecked_Conversion;

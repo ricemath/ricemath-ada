@@ -1,3 +1,4 @@
+pragma Ada_2022;
 generic
    --  The evaluator of the refractiveindex.info formulas, in f64: formula
    --  number, coefficients C1 .. Cn, lambda in um. Rust rounds once to Real.

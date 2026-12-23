@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  The input and result types (src/types.rs), generic over the float type.
 --  SPARK_Mode is Off: the units with float arithmetic are not proved.
 generic

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Shared helpers of the Alfano and Chan packages: the input checks of
 --  src/error.rs, mahalanobis of src/gauss2.rs, and the libm functions that
 --  Ada.Numerics does not give (ln_gamma, expm1, ln1p).

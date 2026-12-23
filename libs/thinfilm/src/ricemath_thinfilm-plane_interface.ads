@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  One plane interface: normal index, Fresnel coefficients, reflectance and transmittance.
 --  Port of src/interface.rs (the word interface is reserved in Ada). Time factor
 --  exp (-i omega t); a medium has the index N = n + i k with n > 0 and k >= 0. The tangential

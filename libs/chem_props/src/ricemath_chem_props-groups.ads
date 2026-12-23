@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  SPARK_Mode is Off: each arithmetic step rounds in the caller type.
 
 generic

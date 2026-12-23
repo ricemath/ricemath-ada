@@ -1,3 +1,4 @@
+pragma Ada_2022;
 package body Ricemath_Solar
   with SPARK_Mode => Off  --  Bounded strings are not in the SPARK subset.
 is

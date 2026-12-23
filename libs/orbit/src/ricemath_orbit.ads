@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Ricemath_Orbit: orbital mechanics, Ada 2022 port of the Rust crate.
 --  This unit has no float arithmetic, so SPARK checks it.
 package Ricemath_Orbit with SPARK_Mode => On, Pure is

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ada.Numerics.Generic_Elementary_Functions;
 
 package body Ricemath_Fluid_Friction.Generic_Colebrook

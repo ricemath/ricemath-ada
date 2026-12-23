@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Mean and variance of the GEV and GPD (float math: no SPARK).
 
 generic

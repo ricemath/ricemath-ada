@@ -1,3 +1,4 @@
+pragma Ada_2022;
 generic
 package Ricemath_Knots.Braids with SPARK_Mode => On is
    type Integer_Array is array (Integer range <>) of Integer;

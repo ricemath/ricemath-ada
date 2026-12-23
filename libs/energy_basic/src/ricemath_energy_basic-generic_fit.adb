@@ -1,3 +1,4 @@
+pragma Ada_2022;
 package body Ricemath_Energy_Basic.Generic_Fit
   with SPARK_Mode => Off --  Rounded arithmetic is outside SPARK.
 is

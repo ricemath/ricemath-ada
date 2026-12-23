@@ -1,3 +1,4 @@
+pragma Ada_2022;
 package body Ricemath_Units_Glue.Signature is
    procedure Arguments
      (Krate, Func, Variant : String;

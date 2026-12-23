@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Illumination: the phase angle, the illuminated fraction and the position
 --  angle of the bright limb of the Moon. Angles are in radians. Same checks
 --  and same order as src/illumination.rs.

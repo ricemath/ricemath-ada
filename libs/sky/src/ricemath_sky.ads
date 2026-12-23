@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Sky position and event functions. This unit holds the version and the
 --  error value. An error is a value, not an exception.
 package Ricemath_Sky

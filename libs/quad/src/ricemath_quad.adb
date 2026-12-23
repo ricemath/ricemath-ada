@@ -1,3 +1,4 @@
+pragma Ada_2022;
 package body Ricemath_Quad
   with SPARK_Mode => Off  --  String building with 'Image
 is

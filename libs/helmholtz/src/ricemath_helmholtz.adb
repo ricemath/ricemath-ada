@@ -1,3 +1,4 @@
+pragma Ada_2022;
 package body Ricemath_Helmholtz
   with SPARK_Mode => On
 is

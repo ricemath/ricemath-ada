@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Close encounters under straight motion. Indices start at zero, as in Rust.
 
 generic

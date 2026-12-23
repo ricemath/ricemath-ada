@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Static error texts remain valid after a local generic instance ends.
 private package Ricemath_Steam.B23_Texts with SPARK_Mode => On is
    T_Name : aliased constant String := "t";

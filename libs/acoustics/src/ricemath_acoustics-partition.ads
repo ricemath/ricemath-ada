@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Transmission loss of a limp partition and plate critical frequency.
 with Ricemath_Acoustics.Numeric;
 

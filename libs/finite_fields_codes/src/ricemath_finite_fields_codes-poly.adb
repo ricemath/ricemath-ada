@@ -1,3 +1,4 @@
+pragma Ada_2022;
 package body Ricemath_Finite_Fields_Codes.Poly
   with SPARK_Mode => On
 is

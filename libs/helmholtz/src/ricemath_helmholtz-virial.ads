@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  The virial coefficients of src/virial.rs. T in K. B in m^3/mol, C in
 --  m^6/mol^2, dB/dT in m^3/(mol K), mu_jt in K/Pa.
 --  Errors, in this order: the fluid, then t (finite, > 0); for the two

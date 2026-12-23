@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Graph_Invariants.Charpoly;
 
 --  Shared u128 arithmetic. Integer callers of either real instance use it.

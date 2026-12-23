@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Critical point and saturation at T with automatic starts, from
 --  src/critical.rs. T in K, densities in mol/m^3, P in Pa.
 --  critical_point errors, in this order: the fluid, t0 (finite, > 0),

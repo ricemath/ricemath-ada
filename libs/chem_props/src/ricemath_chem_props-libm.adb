@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Licence notice. exp and log are ports of the FreeBSD msun files e_exp.c and
 --  e_log.c, through the Rust libm crate 0.2.16 (MIT). The original notice:
 --  Copyright (C) 2004 by Sun Microsystems, Inc. All rights reserved.

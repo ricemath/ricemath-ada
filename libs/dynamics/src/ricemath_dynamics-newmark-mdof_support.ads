@@ -1,3 +1,4 @@
+pragma Ada_2022;
 generic
 package Ricemath_Dynamics.Newmark.Mdof_Support with
     SPARK_Mode => Off  --  matrix float arithmetic and square roots

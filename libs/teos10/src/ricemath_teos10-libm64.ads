@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Ports of the libm 0.2.16 functions exp and log for binary64.
 --  The libm functions come from FreeBSD msun (Sun Microsystems notice):
 --  Copyright (C) 1993, 2004 by Sun Microsystems, Inc. All rights reserved.

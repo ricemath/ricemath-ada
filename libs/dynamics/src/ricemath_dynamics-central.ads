@@ -1,3 +1,4 @@
+pragma Ada_2022;
 generic
 package Ricemath_Dynamics.Central with
     SPARK_Mode => Off  --  time-step float arithmetic

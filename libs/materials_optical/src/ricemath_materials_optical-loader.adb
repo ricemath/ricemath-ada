@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ada.Characters.Handling;
 with Ada.Strings.Fixed;
 with Ada.Strings.Maps;

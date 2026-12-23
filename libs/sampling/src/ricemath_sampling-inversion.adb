@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ada.Numerics;
 with Interfaces;
 with Ricemath_Sampling.Float_Ops;

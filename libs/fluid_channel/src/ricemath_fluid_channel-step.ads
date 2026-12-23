@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Fluid_Channel.Gvf;
 --  SPARK_Mode is Off: the standard step uses floating-point arithmetic and roots.
 generic

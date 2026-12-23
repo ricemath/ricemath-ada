@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Elementary functions and IEEE arithmetic are outside SPARK.
 
 generic

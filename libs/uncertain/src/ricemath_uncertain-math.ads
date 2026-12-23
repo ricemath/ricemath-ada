@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Interfaces;
 with Ricemath_Uncertain.Float_Helpers;
 --  Native floating-point derivatives cannot be proved in SPARK.

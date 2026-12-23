@@ -1,3 +1,4 @@
+pragma Ada_2022;
 generic
 package Ricemath_Fluid_Network.Linalg with SPARK_Mode => Off is
    --  Float arithmetic: LDL^T solves A x = b; n = B'Length. No units.

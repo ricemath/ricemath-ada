@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Topocentric solar position by the solar position algorithm. All values
 --  are Long_Float (Rust f64). Angles are degrees, elevation is metres,
 --  pressure is millibar and temperature is degrees Celsius.

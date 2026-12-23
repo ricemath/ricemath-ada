@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Activity.Float_Ops;
 
 generic

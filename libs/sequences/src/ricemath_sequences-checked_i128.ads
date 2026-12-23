@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Signed 128-bit integers with checked steps; a step that does not fit gives Ok = False.
 
 with Ricemath_Sequences.Euler_Transform;

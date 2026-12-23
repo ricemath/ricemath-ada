@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  The state from (T, rho) of src/state.rs. T in K, rho in mol/m^3, energies
 --  in J/mol, S, Cv, Cp in J/(mol K), W in m/s, Dp_Drho in Pa m^3/mol,
 --  Dp_Dt in Pa/K.

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ada.Unchecked_Conversion;
 
 package body Ricemath_Beams.Floats is

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Optim_Small.Generic_Linalg;
 
 --  Levenberg-Marquardt uses IEEE arithmetic outside SPARK.

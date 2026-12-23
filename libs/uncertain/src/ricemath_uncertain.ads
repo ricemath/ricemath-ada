@@ -1,3 +1,4 @@
+pragma Ada_2022;
 package Ricemath_Uncertain
   with SPARK_Mode => On
 is

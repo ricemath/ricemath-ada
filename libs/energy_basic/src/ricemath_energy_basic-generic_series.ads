@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Degree days from many values: hourly temperatures, the sum of daily
 --  degree days, and temperature bins (port of src/series.rs).
 --  Temperatures and bases use one unit; results are degree days.

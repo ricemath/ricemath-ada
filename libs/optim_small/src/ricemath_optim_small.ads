@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ada.Strings.Bounded;
 
 --  Ricemath_Optim_Small: root package of the crate.

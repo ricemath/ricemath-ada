@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  GPD with Coles shape xi (float math: no SPARK).
 
 generic

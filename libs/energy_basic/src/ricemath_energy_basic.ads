@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ada.Numerics.Generic_Elementary_Functions;
 --  Basic building energy functions. Part 1: the version, the error values
 --  and the shared kinds. An error is a value, not an exception.

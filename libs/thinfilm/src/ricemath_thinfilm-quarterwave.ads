@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Quarter-wave and Bragg design formulas. Port of src/quarterwave.rs. Indices are
 --  dimensionless; a thickness has the length unit of the wavelength. Every function checks
 --  its inputs first, in the order of its arguments.

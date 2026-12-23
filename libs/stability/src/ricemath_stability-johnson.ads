@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Johnson parabola, Rankine-Gordon and Ramberg-Osgood tangent modulus.
 
 generic

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 package body Ricemath_Beams.Influence is
    package N renames Input_Text;
    C2 : constant Long_Float := 2.0;

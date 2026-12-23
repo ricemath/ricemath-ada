@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Elastic buckling coefficients and stress of a rectangular plate.
 
 generic

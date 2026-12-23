@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Secant formula of an eccentrically loaded pinned column, and its inverse.
 
 generic

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Sample L-moments from sorted data (float math: no SPARK).
 
 generic

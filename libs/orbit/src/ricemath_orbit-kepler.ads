@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Kepler's equation and time of flight, the port of src/kepler.rs.
 --  An error is a value, not an exception.
 --  SPARK_Mode is Off: float arithmetic and math functions are not proved.

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Beam-column amplification factors. P is the load over the Euler load.
 
 generic

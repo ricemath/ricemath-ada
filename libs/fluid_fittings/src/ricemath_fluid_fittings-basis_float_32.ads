@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Fluid_Fittings.Basis;
 
 package Ricemath_Fluid_Fittings.Basis_Float_32 is new

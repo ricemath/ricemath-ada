@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Degree days of one day by the single sine and the double sine methods
 --  (port of src/sine.rs). Temperatures use one unit; results are degree days
 --  in that unit.

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Extreme.Float_Helpers;
 with Ricemath_Extreme.Moments;
 with Ricemath_Extreme.Special;

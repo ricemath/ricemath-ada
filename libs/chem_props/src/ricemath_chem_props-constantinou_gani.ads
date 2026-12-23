@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Caller contribution sums only. No group table is included.
 --  SPARK_Mode is Off: correlations use float arithmetic.
 

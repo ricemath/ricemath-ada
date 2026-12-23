@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Float arithmetic is outside the proofs.
 
 package body Ricemath_Psychro.Si_Units_32

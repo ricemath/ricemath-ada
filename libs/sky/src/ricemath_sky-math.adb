@@ -1,3 +1,4 @@
+pragma Ada_2022;
 package body Ricemath_Sky.Math with SPARK_Mode => Off is  --  float order
    Pi_64 : constant Long_Float := 3.141592653589793;
    Tau_64 : constant Long_Float := 2.0 * Pi_64;

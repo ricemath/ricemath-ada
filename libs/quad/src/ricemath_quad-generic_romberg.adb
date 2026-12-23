@@ -1,3 +1,4 @@
+pragma Ada_2022;
 package body Ricemath_Quad.Generic_Romberg
   with SPARK_Mode => Off --  Float arithmetic is not proved in SPARK.
 is

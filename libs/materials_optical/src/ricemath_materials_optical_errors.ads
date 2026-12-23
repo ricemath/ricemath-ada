@@ -1,3 +1,4 @@
+pragma Ada_2022;
 package Ricemath_Materials_Optical_Errors
   with SPARK_Mode => On
 is

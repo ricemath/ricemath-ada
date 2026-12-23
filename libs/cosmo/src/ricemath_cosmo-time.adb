@@ -1,3 +1,4 @@
+pragma Ada_2022;
 package body Ricemath_Cosmo.Time
   with SPARK_Mode => Off --  Floating point time integrals.
 is

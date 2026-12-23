@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Exact integer magnitudes in scalar, list and pair output text.
 
 package Ricemath_Sequences.Integer_Text

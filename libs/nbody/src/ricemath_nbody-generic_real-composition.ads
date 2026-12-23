@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Higher-order symplectic compositions of drift-kick-drift sub-steps.
 --  Each routine advances Pos and Vel by Steps steps of size Dt in place.
 --  Units: mu L^3/t^2, pos and softening L, vel L/t, acc (work) L/t^2, dt t.

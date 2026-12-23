@@ -1,3 +1,4 @@
+pragma Ada_2022;
 package Ricemath_Astro_Obs_Status
   with SPARK_Mode => On
 is

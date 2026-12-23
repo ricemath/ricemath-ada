@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  The float operations that the formulas need (the Rust Float trait).
 --  The math functions come from Ada.Numerics.Generic_Elementary_Functions;
 --  no libm source is ported, so the last bits can differ from Rust.

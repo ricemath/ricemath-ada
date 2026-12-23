@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  SPARK_Mode is Off: geometry uses float arithmetic and elementary functions.
 package body Ricemath_Fluid_Channel.Section
   with SPARK_Mode => Off

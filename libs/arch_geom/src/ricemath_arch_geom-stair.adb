@@ -1,3 +1,4 @@
+pragma Ada_2022;
 package body Ricemath_Arch_Geom.Stair is
    use F;
    --  Float arithmetic and elementary functions need SPARK_Mode Off.

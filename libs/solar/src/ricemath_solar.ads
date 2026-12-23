@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ada.Strings.Bounded;
 
 --  Solar position and irradiance functions. An error is a value, not an

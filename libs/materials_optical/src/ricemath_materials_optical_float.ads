@@ -1,3 +1,4 @@
+pragma Ada_2022;
 pragma SPARK_Mode (Off);
 with Ricemath_Materials_Optical;
 --  Float constants and arithmetic are outside SPARK proof.

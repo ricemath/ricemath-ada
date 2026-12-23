@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Balance-point temperature and degree-day energy (port of src/balance.rs).
 
 generic

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Errors are values, not exceptions. The texts equal the Display text of
 --  the Rust Error in src/error.rs.
 

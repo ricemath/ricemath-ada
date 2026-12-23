@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Plate and shell mechanics. Port of the Rust crate of the same name.
 --  Errors are values, not exceptions.
 

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Darcy friction factor correlations: Ada port of the Rust crate.
 --  An error is a value, not an exception.
 

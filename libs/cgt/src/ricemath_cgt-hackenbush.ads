@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Hackenbush: Blue-Red strings, Green trees and Green graphs.
 --  Source of truth: src/hackenbush.rs of the Rust crate.
 

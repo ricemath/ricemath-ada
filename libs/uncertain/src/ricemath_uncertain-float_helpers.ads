@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Native floating-point functions cannot be proved in SPARK.
 
 generic

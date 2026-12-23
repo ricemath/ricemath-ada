@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Section properties of plane shapes: Ada 2022 port of the Rust crate.
 
 package Ricemath_Sections

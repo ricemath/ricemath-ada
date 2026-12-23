@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Ideal-gas part of src/ideal.rs: alpha0 and its derivatives, and the
 --  generalized sinh and cosh terms. Dens (delta) and Tau are dimensionless.
 --  Errors, in this order: a1, a2, c, each power term (n, t), each

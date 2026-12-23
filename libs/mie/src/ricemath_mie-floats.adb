@@ -1,3 +1,4 @@
+pragma Ada_2022;
 package body Ricemath_Mie.Floats is
    function NaN return Real
    is (Real (From_Bits (16#7FF8_0000_0000_0000#)));

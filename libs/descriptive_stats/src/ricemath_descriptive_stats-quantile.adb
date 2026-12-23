@@ -1,3 +1,4 @@
+pragma Ada_2022;
 package body Ricemath_Descriptive_Stats.Quantile
   with
     SPARK_Mode => Off  --  Floating arithmetic is not modeled by proof tools.

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Optim_Small.Generic_Floats;
 
 package body Ricemath_Optim_Small.Generic_Golden is

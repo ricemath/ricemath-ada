@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Angles of one interface between lossless media: Brewster angle, critical angle and angle
 --  of refraction. Port of src/angles.rs. Angles are in radians from the normal. Indices are
 --  real, finite and greater than 0. Every function checks its inputs first, in the order of

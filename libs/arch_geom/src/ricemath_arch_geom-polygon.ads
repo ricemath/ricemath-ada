@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Polygon area, perimeter, centroid and volume under a plane: the port of
 --  src/polygon.rs. An error is a value, not an exception.
 

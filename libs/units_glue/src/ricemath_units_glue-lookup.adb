@@ -1,3 +1,4 @@
+pragma Ada_2022;
 package body Ricemath_Units_Glue.Lookup is
    use type A.Int128;
    procedure Find_Prefix

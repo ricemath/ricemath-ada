@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Elliptic_Modular.Float_Ops;
 
 package body Ricemath_Elliptic_Modular.Jacobi_Complex

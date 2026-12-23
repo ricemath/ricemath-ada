@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  The binomial transform and its inverse, and the Moebius transform and its
 --  inverse, of i128 sequences. Every term and partial sum is a checked i128
 --  step; the first step that does not fit is Overflow.

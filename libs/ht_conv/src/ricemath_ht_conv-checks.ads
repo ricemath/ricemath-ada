@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Copyright (c) 2026 Kevin J. Rice. MIT OR Apache-2.0.
 --
 --  Shared input check, range test and result step of the one-correlation

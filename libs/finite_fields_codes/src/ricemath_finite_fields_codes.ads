@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Interfaces;
 
 package Ricemath_Finite_Fields_Codes

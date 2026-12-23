@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Fluid_Twophase.Checks;
 
 package body Ricemath_Fluid_Twophase

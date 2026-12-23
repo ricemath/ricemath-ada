@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Decibel arithmetic. Ratios are dimensionless; levels are in dB.
 
 generic

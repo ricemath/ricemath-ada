@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Heat exchanger relations: the version, the error value and the flow arrangement.
 --  An error is a value, not an exception. The texts equal the Display texts of src/error.rs.
 

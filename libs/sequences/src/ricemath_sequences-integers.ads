@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Exact integer helpers for the arithmetic functions. No allocation is used.
 
 package Ricemath_Sequences.Integers

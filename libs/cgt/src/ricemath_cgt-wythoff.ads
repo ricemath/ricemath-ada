@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Interfaces;
 
 --  Exact Wythoff positions. Integer APIs are shared by both Real profiles.

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Ricemath_Mie: Ada port of the ricemath-mie crate. An error is a value, not an exception.
 --  The unit has no float arithmetic, so SPARK is on.
 

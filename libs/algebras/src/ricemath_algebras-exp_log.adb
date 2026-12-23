@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ada.Numerics;
 with Ada.Numerics.Generic_Elementary_Functions;
 with Ricemath_Algebras.Real_Types;

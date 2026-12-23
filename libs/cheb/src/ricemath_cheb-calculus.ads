@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Cheb.Clenshaw;
 
 --  The derivative and the integrals of a Chebyshev series on [A, B] (src/calculus.rs).

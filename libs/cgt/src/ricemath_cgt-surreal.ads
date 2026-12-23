@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Surreal: birthday, simplest number, sign expansion of dyadic numbers.
 --  Source of truth: src/surreal.rs. SPARK_Mode is Off: 128-bit arithmetic.
 

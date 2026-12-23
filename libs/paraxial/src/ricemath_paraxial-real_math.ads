@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Float helpers of the Rust Float trait (sqrt, atan2, hypot).
 --  They use IEEE floating arithmetic outside SPARK.
 

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Errors are values. Each variant of the Rust Error has a kind.
 
 package Ricemath_Algebras.Errors

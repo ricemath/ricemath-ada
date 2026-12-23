@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  The Fibonacci numbers F(n) and the Lucas numbers L(n), exact in u128.
 
 with Ricemath_Sequences.Integers;      use Ricemath_Sequences.Integers;

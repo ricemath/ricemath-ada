@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Frame.Float_Helpers;
 with Ricemath_Frame.Linalg;
 with Ricemath_Frame.Model;

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Frame.Element;
 with Ricemath_Frame.Fixed_End;
 with Ricemath_Frame.Varying;

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Materials_Optical.Checks;
 
 package body Ricemath_Materials_Optical.Catalog is

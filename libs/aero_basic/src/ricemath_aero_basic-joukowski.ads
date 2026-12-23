@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Joukowski airfoil (src/joukowski.rs defines it; go/joukowski.go guides).
 --  The circle has the centre (-mux, muy) and passes through zeta = 1.
 --  Every procedure sets Ok; when Ok is False, E holds the error.

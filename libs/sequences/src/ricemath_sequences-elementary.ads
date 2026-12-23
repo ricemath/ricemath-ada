@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Elementary counting numbers: factorials, derangements, polygonal and
 --  pyramidal numbers. The output type is u128; a u64 caller checks the limit.
 

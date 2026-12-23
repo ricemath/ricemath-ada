@@ -1,3 +1,4 @@
+pragma Ada_2022;
 generic
 package Ricemath_Knots.Colorings with SPARK_Mode => On is
    type Coloring_Count is mod 2**128;

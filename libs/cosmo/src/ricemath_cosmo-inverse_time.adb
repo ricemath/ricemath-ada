@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Cosmo.Inverse;
 with Ricemath_Cosmo.Time;
 

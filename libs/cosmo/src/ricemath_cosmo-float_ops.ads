@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Float helpers use Ada elementary functions and fixture tolerances.
 
 generic

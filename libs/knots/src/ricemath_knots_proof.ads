@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Knots;
 
 package Ricemath_Knots_Proof

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  The operations of the Rust Float trait that the functions use, for one
 --  float type. Sqrt and Mul_Add go through the ports of libm.
 

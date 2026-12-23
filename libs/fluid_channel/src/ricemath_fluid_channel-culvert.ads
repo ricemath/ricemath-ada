@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Fluid_Channel.Floats;
 with Ricemath_Fluid_Channel.Types;
 --  Culverts under outlet control, barrel flowing full (port of src/culvert.rs).

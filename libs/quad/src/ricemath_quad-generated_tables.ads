@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Node and weight tables of the Gauss-Legendre rules and of the
 --  Gauss-Kronrod pairs. The values are the f64 values of
 --  src/generated/tables.rs; the f32 rules convert them to Float.

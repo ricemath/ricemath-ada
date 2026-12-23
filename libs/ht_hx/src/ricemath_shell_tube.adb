@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Floats;
 with Ricemath_Crossflow_Mixed;
 

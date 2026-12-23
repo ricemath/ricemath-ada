@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  The partition numbers p (n) and the numbers q (n) of partitions into
 --  distinct parts, as prefixes. The unit is generic over the output type, so
 --  the same code serves U64 and U128 like the Uint trait of src/partitions.rs.

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Body-order sums. Mu: L^3/t^2; Pos: L; Vel: L/t. Overflow is unchecked.
 
 generic

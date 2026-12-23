@@ -1,3 +1,4 @@
+pragma Ada_2022;
 generic
 package Ricemath_Materials_Optical.Tabulated with
     SPARK_Mode => Off --  Floating arithmetic and logarithms.

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 package body Ricemath_Plates_Shells.Circular
   with SPARK_Mode => Off  --  The closed forms use floating point arithmetic.
 is

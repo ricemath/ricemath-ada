@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ada.Numerics;
 with Ricemath_Orbit.Float_Ops;
 

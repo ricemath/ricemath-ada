@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Teos10.Coefficients;
 
 package body Ricemath_Teos10.Numerics.Gibbs

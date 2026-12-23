@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Ricemath_Aero_Basic: error values and shared types. src/ is the definition.
 --  definition. An error is a value, not an exception.
 

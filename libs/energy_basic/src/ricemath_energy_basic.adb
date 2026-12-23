@@ -1,3 +1,4 @@
+pragma Ada_2022;
 package body Ricemath_Energy_Basic
   with SPARK_Mode => Off  --  Text building uses unconstrained strings.
 is

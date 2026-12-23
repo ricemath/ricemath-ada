@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Root package: the version, the batch kernel name and the plain
 --  enumerations of the Rust crate.
 package Ricemath_Steam

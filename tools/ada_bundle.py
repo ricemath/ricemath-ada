@@ -26,6 +26,17 @@ def ada_tree(clone):
         return {m.name.removeprefix("ada/"): tar.extractfile(m).read() for m in tar if m.isfile()}
 
 
+def ada_2022(data):
+    """A user's compiler reads the specs with the user's switches, so every unit says itself that it is Ada 2022."""
+    text = data.decode()
+    if re.search(r"(?im)^\s*pragma\s+Ada_2022\s*;", text):
+        return data
+    # A file can hold more than one unit (package Naming): each unit that follows the end of another one needs it too.
+    text = re.sub(r"(?m)^(end Ricemath_[\w.]+;\n)(?=\s*(?:--[^\n]*\n\s*)*(?:with|generic|package|pragma|private)\b)",
+                  r"\1\npragma Ada_2022;\n", text)
+    return b"pragma Ada_2022;\n" + text.encode()
+
+
 def main(dest, version, clones):
     dest = pathlib.Path(dest)
     libs, needs, names, naming = [], {}, {}, []
@@ -71,7 +82,7 @@ def main(dest, version, clones):
         for path, data in sorted(sources.items()):
             out = dest / "libs" / name / path
             out.parent.mkdir(parents=True, exist_ok=True)
-            out.write_bytes(data)
+            out.write_bytes(ada_2022(data) if path.endswith((".ads", ".adb")) else data)
 
     dirs = ", ".join(f'"libs/{name}/src"' for name, _, _ in libs)
     rules = "".join(f"      {line}\n" for line in naming)

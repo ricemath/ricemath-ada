@@ -1,3 +1,4 @@
+pragma Ada_2022;
 package body Ricemath_Sections.Fem is
    use Errors;
    use Math;

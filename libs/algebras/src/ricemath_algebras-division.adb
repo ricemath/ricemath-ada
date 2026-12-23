@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Algebras.Real_Types;
 
 package body Ricemath_Algebras.Division is

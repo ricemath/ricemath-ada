@@ -1,3 +1,4 @@
+pragma Ada_2022;
 package body Ricemath_Cgt.Dyadic_Ops
   with SPARK_Mode => Off
 is

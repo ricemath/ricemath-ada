@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Real elliptic integrals. The parameter is m = k**2.
 
 generic

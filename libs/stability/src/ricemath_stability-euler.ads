@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Elastic column buckling in consistent units. Arithmetic uses Real.
 
 generic

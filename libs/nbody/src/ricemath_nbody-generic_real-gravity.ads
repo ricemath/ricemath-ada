@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  The Newtonian point-mass field: accelerations and total energy, in units
 --  of G. Plummer softening eps gives the pair potential
 --  -mu_i mu_j / sqrt (r^2 + eps^2). Indices start at zero, as in Rust.

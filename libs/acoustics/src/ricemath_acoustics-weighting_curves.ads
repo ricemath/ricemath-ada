@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  A, C and Z frequency weightings, SOS filter design and filtering, weighted spectra.
 --  Port of src/weighting.rs. Poles are Long_Float; A and C evaluate in Long_Float and
 --  round once to Real.

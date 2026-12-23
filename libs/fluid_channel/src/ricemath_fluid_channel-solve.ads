@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Fluid_Channel.Floats;
 --  SPARK_Mode is Off: bracketing and Illinois refinement use float arithmetic.
 generic

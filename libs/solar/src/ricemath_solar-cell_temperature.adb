@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Solar.Libm;
 
 package body Ricemath_Solar.Cell_Temperature

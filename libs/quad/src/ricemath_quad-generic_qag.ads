@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Ricemath_Quad.Generic_Floats;
 with Ricemath_Quad.Generic_Gauss;
 with Ricemath_Quad.Generic_Kronrod;

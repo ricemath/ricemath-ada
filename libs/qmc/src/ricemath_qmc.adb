@@ -1,3 +1,4 @@
+pragma Ada_2022;
 package body Ricemath_Qmc
   with SPARK_Mode => Off  --  string building with run-time lengths
 is

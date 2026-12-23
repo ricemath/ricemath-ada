@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Input checks of the Rust crate::error helpers, with the same texts.
 --  SPARK_Mode is Off: IEEE arithmetic includes nonfinite values.
 

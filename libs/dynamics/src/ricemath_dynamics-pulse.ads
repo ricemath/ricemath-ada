@@ -1,3 +1,4 @@
+pragma Ada_2022;
 generic
 package Ricemath_Dynamics.Pulse with
     SPARK_Mode => Off  --  closed-form float arithmetic and math functions

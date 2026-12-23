@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Statistics for counting experiments: errors are values, not exceptions.
 
 package Ricemath_Phys_Stats

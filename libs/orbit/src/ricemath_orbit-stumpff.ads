@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  The Stumpff functions c2 and c3 of the universal-variable formulation,
 --  the port of src/stumpff.rs. An error is a value, not an exception.
 --  SPARK_Mode is Off: float arithmetic and math functions are not proved.

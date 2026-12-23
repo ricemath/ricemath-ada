@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Shared data checks and numerical parts for order and moments.
 
 generic

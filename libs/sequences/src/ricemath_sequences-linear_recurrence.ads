@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  The n-th term of a linear recurrence with constant coefficients, exact and modulo a prime.
 
 with Ricemath_Sequences.Checked_I128; use Ricemath_Sequences.Checked_I128;

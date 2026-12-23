@@ -1,3 +1,4 @@
+pragma Ada_2022;
 generic
 package Ricemath_Knots.Homfly with SPARK_Mode => On is
    package Poly_Results is new Results (Poly2);

@@ -1,3 +1,4 @@
+pragma Ada_2022;
 --  Fits use two passes with centred sums. Arrays may have any lower bound.
 
 generic

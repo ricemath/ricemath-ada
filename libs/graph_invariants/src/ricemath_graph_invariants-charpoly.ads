@@ -1,3 +1,4 @@
+pragma Ada_2022;
 with Interfaces;
 
 --  Exact integer arithmetic only; no floating point operations.
